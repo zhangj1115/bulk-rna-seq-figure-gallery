@@ -8,13 +8,13 @@
 
 **火山图、热图和富集图都画好了，怎么把它们排成一张能回答研究问题的 Figure？**
 
-[![Release v0.1.0](https://img.shields.io/badge/Release-v0.1.0-314555)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/v0.1.0) [![Figures 100](https://img.shields.io/badge/Figures-100-0c766d)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) [![Templates 12](https://img.shields.io/badge/Templates-12-366caa)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) [![Comparisons 8](https://img.shields.io/badge/Comparisons-8-a15a27)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) [![Journals 22](https://img.shields.io/badge/Journals-22-7652a4)](docs/figures.md) [![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)
+[![Release v0.1.0](https://img.shields.io/badge/Release-v0.1.0-314555)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/v0.1.0) [![Figures 105](https://img.shields.io/badge/Figures-105-0c766d)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) [![Templates 12](https://img.shields.io/badge/Templates-12-366caa)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) [![Comparisons 9](https://img.shields.io/badge/Comparisons-9-a15a27)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) [![Journals 24](https://img.shields.io/badge/Journals-24-7652a4)](docs/figures.md) [![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)
 
 [**🌐 打开在线画廊**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)　·　[**🧩 选组图模板**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates)　·　[**🔍 同图型对读**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs)　·　[**📚 论文索引**](docs/figures.md)　·　[**♡ 支持作者**](#support)
 
 </div>
 
-从 **Cell、Nature、Science 及其系列期刊**中选出 100 篇研究论文，每篇精读一张正文组图。打开原图，跟着面板逐步看作者如何提出问题、挑出关键证据，再用另一种数据复核。轮到自己组图时，可以按研究问题选一套排法，改写图题，导出提纲。
+从 **Cell、Nature、Science 及其系列期刊**中选出 105 篇研究论文，每篇精读一张正文组图。打开原图，跟着面板逐步看作者如何提出问题、挑出关键证据，再用另一种数据复核。轮到自己组图时，可以按研究问题选一套排法，改写图题，导出提纲。
 
 > **第一次来？** 有差异分析结果，先看 [从差异到通路](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/pathway)。想解释为什么选某个基因，先读下面这张图。网页无需登录，手机和电脑都能打开。
 
@@ -36,24 +36,31 @@
 
 同样是火山图，[Hoagland 等的 Science 图 4](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-osm)要回答的是哪些变化能在补回 OSM 后恢复。作者把两列火山图并排放，接着用分簇热图比较多组表达模式。**下一格接 qPCR 还是热图，取决于你想复核一个候选，还是追踪一批基因。** [并排对读这两篇 →](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs)
 
+## 🧬 WGCNA 选出模块后，下一格放什么？
+
+[并排看这两张图](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs/wgcna) · 两篇都从 C 图选出相关模块，后续排法取决于你要解释的对象。
+
+- **解释模块与症状的关系**　[Hoffmann 等，Fig. 4](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13818257) 把一个模块拆回 13 份肌腱样本，分别观察肩和髋的组内差异。
+- **解释候选基因的来源**　[Song 等，Fig. 1](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13893719) 用三份名单的交集得到 103 个候选，再用不同筛选条件逐步缩小到 3 个。
+
 ## 🧩 按研究问题选一套排法
 
 点开模板名，先看 **核心版 A–D**。如果确实有额外证据，再切到 **扩展版 A–F**。点任一面板能看到它要回答的问题，点下方的论文案例能直接定位到原图。示意图只展示排版，字母沿用模板自己的顺序。
 
 | 你的研究问题 | 打开模板 | 组图顺序 | 案例 |
 | :--- | :--- | :--- | ---: |
-| 两组之间，哪些功能发生了变化？ | [从差异到通路](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/pathway) | 定义比较 → 找出差异 → 解释功能 | 11 |
-| 几百个差异基因，为什么选这一个？ | [筛选候选基因](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/candidate) | 圈定范围 → 逐层筛选 → 核对候选 | 10 |
+| 两组之间，哪些功能发生了变化？ | [从差异到通路](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/pathway) | 定义比较 → 找出差异 → 解释功能 | 12 |
+| 几百个差异基因，为什么选这一个？ | [筛选候选基因](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/candidate) | 圈定范围 → 逐层筛选 → 核对候选 | 11 |
 | 多个比较里，哪些变化反复出现？ | [共同与特异变化](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/shared) | 对齐方向 → 比较交集 → 还原效应 | 8 |
 | 同一种处理，在两种背景下作用一样吗？ | [双因素与交互](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/context) | 固定对照 → 分层比较 → 核对效应差 | 9 |
-| 干预后，异常表达真的恢复了吗？ | [干预与恢复](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/rescue) | 定义异常 → 判断逆转 → 检查恢复程度 | 3 |
+| 干预后，异常表达真的恢复了吗？ | [干预与恢复](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/rescue) | 定义异常 → 判断逆转 → 检查恢复程度 | 4 |
 | 变化从什么时候开始，又持续了多久？ | [时间轨迹与转折](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/time) | 排好时间 → 区分轨迹 → 解释关键阶段 | 7 |
 | 已经看到表型变化，转录组该怎样接上？ | [从表型寻找解释](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/phenotype) | 量化现象 → 寻找解释 → 回到功能 | 8 |
-| 哪个表达特征跟表型强弱最相关？ | [连续性状与表达](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/trait) | 对齐个体 → 衡量关联 → 拆开特征 | 8 |
+| 哪些基因或模块与表型相关？ | [性状与表达关联](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/trait) | 对齐个体 → 衡量关联 → 拆开特征 | 9 |
 | 组织里的差异，可能来自哪类细胞？ | [组织信号的来源](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/origin) | 定位组织差异 → 提出细胞来源 → 分层核对 | 11 |
 | 我的模型有多像目标细胞或组织？ | [细胞身份与成熟度](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/identity) | 选定参照 → 比较整体 → 检查缺口 | 10 |
 | 转录组提出的线索，能在另一层看到吗？ | [跨层证据衔接](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/omics) | 提出线索 → 配对证据 → 对照方向 | 8 |
-| 换一批样本，原来的结论还成立吗？ | [跨队列复核](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/replicate) | 固定发现 → 换数据复查 → 界定适用范围 | 7 |
+| 换一批样本，原来的结论还成立吗？ | [跨队列复核](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/replicate) | 固定发现 → 换数据复查 → 界定适用范围 | 8 |
 
 每个案例按最值得借鉴的一步归入一套模板。案例数反映本项目的选例分布，不能推断某种排法在全部论文中的使用频率。
 
@@ -63,7 +70,7 @@
 | :--- | :--- | :--- |
 | 一个研究问题 | [组图模板](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) | 数据需求、每格的任务、删减建议和可改写的图题。可复制提纲或下载 Markdown。 |
 | 一张想读懂的论文图 | [组图画廊](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) | 按期刊、问题或图型筛选。点解读步骤定位原图，再点一次回到整版。可复制中文提纲和单图链接。 |
-| 几张待排版的图 | [同图型对读](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) | 对照两篇论文，比较同类图如何承担不同任务。共 8 组，涵盖火山图、热图、PCA、富集分析等。 |
+| 几张待排版的图 | [同图型对读](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) | 对照两篇论文，比较同类图如何承担不同任务。共 9 组，涵盖 WGCNA、火山图、热图、PCA、富集分析等。 |
 
 **读图快捷键**　按 `/` 搜索，多个关键词用空格隔开。打开原图后，按 `←`、`→` 切换，按 `Esc` 关闭。也可拖动、滚轮或双指缩放。
 
@@ -82,18 +89,18 @@
 
 ## 📊 收录范围
 
-论文发表于 2019–2026 年，每篇选一张正文组图，共整理出 **309 步面板解读**。
+论文发表于 2019–2026 年，每篇选一张正文组图，共整理出 **333 步面板解读**。
 
 | 出版系列 | 期刊数 | 正刊组图 | 系列期刊组图 | 合计 |
 | :--- | ---: | ---: | ---: | ---: |
-| Cell Press（含 iScience） | 11 | 3 | 37 | 40 |
-| Nature Portfolio | 7 | 6 | 26 | 32 |
+| Cell Press（含 iScience） | 11 | 3 | 39 | 42 |
+| Nature Portfolio | 9 | 6 | 29 | 35 |
 | Science 系列 | 4 | 2 | 26 | 28 |
-| **合计** | 22 | 11 | 89 | 100 |
+| **合计** | 24 | 11 | 94 | 105 |
 
 收录组织、分选细胞、培养细胞群体等样本的 bulk RNA-seq 结果。仅由单细胞数据汇总得到的组图不计入。混合技术的 Figure 会标出 bulk 面板，包含由这些结果得到的富集分析等。
 
-[**查看 100 篇论文的完整索引 →**](docs/figures.md) 每条都能查到组图解读、论文 DOI、图号、PMC 图注、bulk 面板及文章许可。
+[**查看 105 篇论文的完整索引 →**](docs/figures.md) 每条都能查到组图解读、论文 DOI、图号、PMC 图注、bulk 面板及文章许可。
 
 ## 🚀 在线和离线使用
 

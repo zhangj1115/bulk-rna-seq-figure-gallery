@@ -12,7 +12,7 @@
 
 </div>
 
-Explore **100 figures from 100 papers** in Cell, Nature, Science and their journal families. The gallery includes 309 reading steps, 12 figure templates and 8 side-by-side comparisons. The interactive guide and its downloadable outlines are in **Simplified Chinese**. This page links directly to each template and the original papers.
+Explore **105 figures from 105 papers** in Cell, Nature, Science and their journal families. The gallery includes 333 reading steps, 12 figure templates and 9 side-by-side comparisons. The interactive guide and its downloadable outlines are in **Simplified Chinese**. This page links directly to each template and the original papers.
 
 ## 🔬 Why put the volcano plot in the middle?
 
@@ -26,6 +26,8 @@ Explore **100 figures from 100 papers** in Cell, Nature, Science and their journ
 
 Now [compare two uses of a volcano plot](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs). [Hoagland et al., Science, Fig. 4](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-osm) follow parallel contrasts with a clustered heatmap. Their question concerns patterns across genes, so readers need to see how groups of genes behave together.
 
+[Compare two WGCNA figures](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs/wgcna) to see how one paper returns to individual samples while another narrows a gene list.
+
 ## 🧩 Start with a question
 
 | Research question | Template |
@@ -37,7 +39,7 @@ Now [compare two uses of a volcano plot](https://zhangj1115.github.io/bulk-rna-s
 | How far does expression return toward baseline? | [05 · Intervention and recovery](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/rescue) |
 | When does a response start and how long does it last? | [06 · Time courses](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/time) |
 | Which expression changes might explain a phenotype? | [07 · From phenotype to function](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/phenotype) |
-| Which expression features track a continuous trait? | [08 · Trait associations](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/trait) |
+| Which genes or modules are associated with a trait? | [08 · Trait associations](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/trait) |
 | Which cell types might contribute to a tissue signal? | [09 · Cellular origin](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/origin) |
 | How closely does a model resemble a reference tissue? | [10 · Identity and maturity](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/identity) |
 | Does another measurement support the RNA result? | [11 · Connecting molecular layers](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/omics) |
@@ -53,7 +55,7 @@ To use a specific version offline, choose a [GitHub release](https://github.com/
 
 ## 📚 Sources and credits
 
-The collection covers 22 journals, with one main-text figure per paper. The [source index](docs/figures.md) identifies bulk RNA-seq panels in mixed-method figures and links to DOIs, captions, article licenses and additional credits. Figures based only on aggregated single-cell measurements are excluded.
+The collection covers 24 journals, with one main-text figure per paper. The [source index](docs/figures.md) identifies bulk RNA-seq panels in mixed-method figures and links to DOIs, captions, article licenses and additional credits. Figures based only on aggregated single-cell measurements are excluded.
 
 Please cite the original article and figure number when referring to published results. Original figures are unmodified and remain with the respective rights holders. Check the article license and any separate third-party terms before reuse. This guide is for noncommercial education.
 

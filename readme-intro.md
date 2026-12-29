@@ -14,7 +14,7 @@
 
 </div>
 
-从 **Cell、Nature、Science 及其系列期刊**中选出 100 篇研究论文，每篇精读一张正文组图。打开原图，跟着面板逐步看作者如何提出问题、挑出关键证据，再用另一种数据复核。轮到自己组图时，可以按研究问题选一套排法，改写图题，导出提纲。
+从 **Cell、Nature、Science 及其系列期刊**中选出 105 篇研究论文，每篇精读一张正文组图。打开原图，跟着面板逐步看作者如何提出问题、挑出关键证据，再用另一种数据复核。轮到自己组图时，可以按研究问题选一套排法，改写图题，导出提纲。
 
 > **第一次来？** 有差异分析结果，先看 [从差异到通路](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/pathway)。想解释为什么选某个基因，先读下面这张图。网页无需登录，手机和电脑都能打开。
 
@@ -36,6 +36,13 @@
 
 同样是火山图，[Hoagland 等的 Science 图 4](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-osm)要回答的是哪些变化能在补回 OSM 后恢复。作者把两列火山图并排放，接着用分簇热图比较多组表达模式。**下一格接 qPCR 还是热图，取决于你想复核一个候选，还是追踪一批基因。** [并排对读这两篇 →](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs)
 
+## 🧬 WGCNA 选出模块后，下一格放什么？
+
+[并排看这两张图](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs/wgcna) · 两篇都从 C 图选出相关模块，后续排法取决于你要解释的对象。
+
+- **解释模块与症状的关系**　[Hoffmann 等，Fig. 4](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13818257) 把一个模块拆回 13 份肌腱样本，分别观察肩和髋的组内差异。
+- **解释候选基因的来源**　[Song 等，Fig. 1](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13893719) 用三份名单的交集得到 103 个候选，再用不同筛选条件逐步缩小到 3 个。
+
 ## 🧩 按研究问题选一套排法
 
 点开模板名，先看 **核心版 A–D**。如果确实有额外证据，再切到 **扩展版 A–F**。点任一面板能看到它要回答的问题，点下方的论文案例能直接定位到原图。示意图只展示排版，字母沿用模板自己的顺序。
@@ -52,7 +59,7 @@
 | :--- | :--- | :--- |
 | 一个研究问题 | [组图模板](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) | 数据需求、每格的任务、删减建议和可改写的图题。可复制提纲或下载 Markdown。 |
 | 一张想读懂的论文图 | [组图画廊](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) | 按期刊、问题或图型筛选。点解读步骤定位原图，再点一次回到整版。可复制中文提纲和单图链接。 |
-| 几张待排版的图 | [同图型对读](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) | 对照两篇论文，比较同类图如何承担不同任务。共 8 组，涵盖火山图、热图、PCA、富集分析等。 |
+| 几张待排版的图 | [同图型对读](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) | 对照两篇论文，比较同类图如何承担不同任务。共 9 组，涵盖 WGCNA、火山图、热图、PCA、富集分析等。 |
 
 **读图快捷键**　按 `/` 搜索，多个关键词用空格隔开。打开原图后，按 `←`、`→` 切换，按 `Esc` 关闭。也可拖动、滚轮或双指缩放。
 
@@ -75,7 +82,7 @@
 
 收录组织、分选细胞、培养细胞群体等样本的 bulk RNA-seq 结果。仅由单细胞数据汇总得到的组图不计入。混合技术的 Figure 会标出 bulk 面板，包含由这些结果得到的富集分析等。
 
-[**查看 100 篇论文的完整索引 →**](docs/figures.md) 每条都能查到组图解读、论文 DOI、图号、PMC 图注、bulk 面板及文章许可。
+[**查看 105 篇论文的完整索引 →**](docs/figures.md) 每条都能查到组图解读、论文 DOI、图号、PMC 图注、bulk 面板及文章许可。
 
 ## 🚀 在线和离线使用
 
