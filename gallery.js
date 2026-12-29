@@ -1,6 +1,7 @@
 'use strict';
 const $=id=>document.getElementById(id);
 const paths={
+ heart:'M20.6 5.4a5.6 5.6 0 0 0-7.9 0L12 6.1l-.7-.7a5.6 5.6 0 0 0-7.9 7.9L12 21l8.6-7.7a5.6 5.6 0 0 0 0-7.9Z',
  plan:'M4 3h16v18H4zM4 10h16M13 10v11M7 6.5h7M7 14h3M7 17h3',
  download:'M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5',
  star:'M12 2l3 6.5 7 1-5.1 5 1.2 7-6.1-3.4-6.1 3.4 1.2-7-5.1-5 7-1z',
@@ -46,16 +47,19 @@ edition.onchange=()=>{journal=edition.value;render()};
 $('wallBtn').querySelector('b').textContent=items.length;
 $('pairsBtn').querySelector('b').textContent=PAIRS.length;
 $('plansBtn').querySelector('b').textContent=PLANS.length;
+const publicSite=document.querySelector('link[rel="canonical"]').href;
+const publicLink=hash=>new URL(hash,publicSite).href;
+const activeLayer=()=>document.querySelector('dialog[open]')||document.body;
 let timer;
 function toast(msg){
- const box=$('toast');($('detail').open?$('detail'):document.body).append(box);
+ const box=$('toast');activeLayer().append(box);
  box.innerText=msg;box.hidden=false;clearTimeout(timer);timer=setTimeout(()=>box.hidden=true,1900);
 }
 async function copyText(s,label){
  try{await navigator.clipboard.writeText(s)}
  catch{
   const input=document.createElement('textarea');input.value=s;input.style.cssText='position:fixed;top:0;left:0;opacity:0';
-  ($('detail').open?$('detail'):document.body).append(input);input.select();
+  activeLayer().append(input);input.select();
   let ok=false;try{ok=document.execCommand('copy')}catch{}input.remove();
   if(!ok){window.prompt('请手动复制',s);return}
  }
@@ -172,6 +176,14 @@ $('pairsBtn').onclick=()=>{changePath('#pairs',mode!=='pair');mode='pair';render
 $('plansBtn').onclick=()=>showPlans();
 $('saved').onclick=()=>{const on=mode!=='wall'||!onlySaved;clearFilters();onlySaved=on;render()};
 $('about').onclick=()=>$('intro').showModal();$('introBack').onclick=$('closeAbout').onclick=()=>$('intro').close();
+const supportDialog=$('supportDialog');
+$('support').onclick=$('supportFooter').onclick=()=>supportDialog.showModal();
+$('closeSupport').onclick=()=>supportDialog.close();
+supportDialog.onclose=()=>$('toast').hidden=true;
+$('shareGallery').onclick=()=>{
+ const hash=mode==='plan'?guideHash():mode==='pair'?'#pairs':'';
+ copyText(publicLink(hash),'分享链接');
+};
 $('collapse').onclick=()=>{let hide=$('facets').hidden=!$('facets').hidden;$('collapse').setAttribute('aria-expanded',!hide);$('collapse').innerHTML=(hide?'展开筛选':'收起筛选')+icon(hide?'down':'up')};
 document.querySelectorAll('[data-layout]').forEach(b=>b.onclick=()=>{layout=b.dataset.layout;render()});
 let lastPick='';
@@ -268,9 +280,8 @@ function openDetail(id,step=-1){
  if(location.hash!==directURL.hash)try{history.replaceState(null,'',directURL.href)}catch{}
  const copyLink=$('copyLink');
  if(copyLink){
-  copyLink.hidden=location.protocol==='file:';
   copyLink.title='复制当前组图链接';
-  copyLink.onclick=()=>copyText(directURL.href,'组图链接');
+  copyLink.onclick=()=>copyText(publicLink(directURL.hash),'组图链接');
  }
  $('outline').onclick=copyOutline;$('prev').onclick=()=>browse(-1);$('next').onclick=()=>browse(1);
  $('prev').disabled=$('next').disabled=sequence.length===1;
@@ -298,12 +309,12 @@ document.addEventListener('click',e=>{
  else if(d.r)copyText('c('+find(d.r).palette.map(c=>'"'+c+'"').join(', ')+')','R 配色向量')
  else if(b.closest('#planPage')||b.classList.contains('planFromPaper'))guideAction(b)
 });
-for(const dlg of [detail,$('intro')])dlg.addEventListener('click',e=>{
+for(const dlg of [detail,$('intro'),supportDialog])dlg.addEventListener('click',e=>{
  if(e.target!==dlg)return;
  const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()
 });
 document.addEventListener('keydown',e=>{
- if(e.altKey||e.ctrlKey||e.metaKey||$('intro').open)return;
+ if(e.altKey||e.ctrlKey||e.metaKey||$('intro').open||supportDialog.open)return;
  if(detail.open){
   if(e.key==='ArrowLeft')browse(-1);if(e.key==='ArrowRight')browse(1);
   if(e.key==='+'||e.key==='=')zoom(z*1.4);if(e.key==='-')zoom(z/1.4);if(e.key==='0')focusStep(-1)

@@ -2,6 +2,10 @@
 
 **用研究问题组织一张 Figure。** 浏览论文原图，逐步理解面板间的关系，再按手头的数据选择组图模板。
 
+[在线浏览 100 张组图](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) · [按研究问题选模板](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) · [同图型对读](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs)
+
+如果对你有帮助，欢迎给项目点 Star，或通过网页的「支持作者」分享给同学。[推荐论文或反馈错误](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new)时，请附上论文 DOI 和图号，方便核对。
+
 下载仓库 ZIP 并解压，双击 `index.html` 即可浏览。正文和图片均可离线查看，论文原文需要联网。
 
 要生成方便携带的单文件版本，在项目目录用 Node.js 运行 `node package-offline.mjs`。脚本会检查数据、更新来源表，并在上一级目录生成 `Bulk-RNA-seq-组图指南.html`。
@@ -12,10 +16,10 @@
 - 点击组图看逐步解读。点步骤定位大致区域，再点一次返回整版。拖动平移、滚轮或双指缩放、左右键切换、Esc 关闭。
 - 在「同图型对读」比较两种组图方法。每版底部可复制参考色值和中文提纲。收藏存储在当前浏览器中。
 - 按 Europe PMC、PMC 开放全文和期刊网站的原图、图注核对。收录范围含组织、培养群体、分选细胞等 bulk RNA-seq。单靠单细胞汇总的组图不计入。Bulk 栏包含直接从 bulk 结果派生的富集、映射等分析，混合技术图中的其他读数见逐版解读。
-- 研究问题、阅读顺序、组图建议与证据边界为本站解读。面板框是可关闭的界面标记。原图文件未改动，本版仅供本地非商业学习。下表列文章许可，单独署名的第三方材料适用其各自条款，请核对相应图注。
+- 研究问题、阅读顺序、组图建议与证据边界为本站解读。面板框是可关闭的界面标记。本站供非商业学习交流，原图文件未改动。下表列文章许可，单独署名的第三方材料适用其各自条款，请核对相应图注。
 - 界面参考 [CNS Paper Figure Gallery](https://daydayup-xq.github.io/cns-paper-figure-gallery/)。
 
-## [组图模板](index.html#templates)
+## [组图模板](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates)
 
 先按研究问题选择一套排法，再根据数据切换核心版（A–D）或扩展版（A–F）。示意图只说明版式，不包含实验数据。图题里的方括号供自行改写。草稿仅在本次页面打开期间保留，可复制或下载 Markdown 提纲。原图沿用论文中的面板字母。
 
@@ -23,18 +27,18 @@
 
 | 编号 | 模板 | 研究问题 | 组图顺序 | 案例 |
 |---|---|---|---|---|
-| 01 | [从差异到通路](index.html#templates/pathway) | 两组之间，哪些功能发生了变化？ | 定义比较 → 找出差异 → 解释功能 | 11 |
-| 02 | [筛选候选基因](index.html#templates/candidate) | 几百个差异基因，为什么选这一个？ | 圈定范围 → 逐层筛选 → 核对候选 | 10 |
-| 03 | [共同与特异变化](index.html#templates/shared) | 多个比较里，哪些变化反复出现？ | 对齐方向 → 比较交集 → 还原效应 | 8 |
-| 04 | [双因素与交互](index.html#templates/context) | 同一种处理，在两种背景下作用一样吗？ | 固定对照 → 分层比较 → 核对效应差 | 9 |
-| 05 | [干预与恢复](index.html#templates/rescue) | 干预后，异常表达真的恢复了吗？ | 定义异常 → 判断逆转 → 检查恢复程度 | 3 |
-| 06 | [时间轨迹与转折](index.html#templates/time) | 变化从什么时候开始，又持续了多久？ | 排好时间 → 区分轨迹 → 解释关键阶段 | 7 |
-| 07 | [从表型寻找解释](index.html#templates/phenotype) | 已经看到表型变化，转录组该怎样接上？ | 量化现象 → 寻找解释 → 回到功能 | 8 |
-| 08 | [连续性状与表达](index.html#templates/trait) | 哪个表达特征跟表型强弱最相关？ | 对齐个体 → 衡量关联 → 拆开特征 | 8 |
-| 09 | [组织信号的来源](index.html#templates/origin) | 组织里的差异，可能来自哪类细胞？ | 定位组织差异 → 提出细胞来源 → 分层核对 | 11 |
-| 10 | [细胞身份与成熟度](index.html#templates/identity) | 我的模型有多像目标细胞或组织？ | 选定参照 → 比较整体 → 检查缺口 | 10 |
-| 11 | [跨层证据衔接](index.html#templates/omics) | 转录组提出的线索，能在另一层看到吗？ | 提出线索 → 配对证据 → 对照方向 | 8 |
-| 12 | [跨队列复核](index.html#templates/replicate) | 换一批样本，原来的结论还成立吗？ | 固定发现 → 换数据复查 → 界定适用范围 | 7 |
+| 01 | [从差异到通路](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/pathway) | 两组之间，哪些功能发生了变化？ | 定义比较 → 找出差异 → 解释功能 | 11 |
+| 02 | [筛选候选基因](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/candidate) | 几百个差异基因，为什么选这一个？ | 圈定范围 → 逐层筛选 → 核对候选 | 10 |
+| 03 | [共同与特异变化](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/shared) | 多个比较里，哪些变化反复出现？ | 对齐方向 → 比较交集 → 还原效应 | 8 |
+| 04 | [双因素与交互](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/context) | 同一种处理，在两种背景下作用一样吗？ | 固定对照 → 分层比较 → 核对效应差 | 9 |
+| 05 | [干预与恢复](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/rescue) | 干预后，异常表达真的恢复了吗？ | 定义异常 → 判断逆转 → 检查恢复程度 | 3 |
+| 06 | [时间轨迹与转折](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/time) | 变化从什么时候开始，又持续了多久？ | 排好时间 → 区分轨迹 → 解释关键阶段 | 7 |
+| 07 | [从表型寻找解释](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/phenotype) | 已经看到表型变化，转录组该怎样接上？ | 量化现象 → 寻找解释 → 回到功能 | 8 |
+| 08 | [连续性状与表达](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/trait) | 哪个表达特征跟表型强弱最相关？ | 对齐个体 → 衡量关联 → 拆开特征 | 8 |
+| 09 | [组织信号的来源](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/origin) | 组织里的差异，可能来自哪类细胞？ | 定位组织差异 → 提出细胞来源 → 分层核对 | 11 |
+| 10 | [细胞身份与成熟度](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/identity) | 我的模型有多像目标细胞或组织？ | 选定参照 → 比较整体 → 检查缺口 | 10 |
+| 11 | [跨层证据衔接](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/omics) | 转录组提出的线索，能在另一层看到吗？ | 提出线索 → 配对证据 → 对照方向 | 8 |
+| 12 | [跨队列复核](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/replicate) | 换一批样本，原来的结论还成立吗？ | 固定发现 → 换数据复查 → 界定适用范围 | 7 |
 
 ## 论文、图号与授权
 

@@ -66,14 +66,10 @@ body:has(dialog[open]){overflow:hidden}dialog{padding:0;margin:auto;border:1px s
  .tools #journal,.tools #sort{flex:1 1 97px;width:100px}
  .tools .search{flex:1 0 100%}
  .tools #collapse{margin-left:0}
- .headtools{width:auto;gap:5px}
- .headtools .btn{padding:0 8px}
  .mast .brand p{font-size:11px}
  .wordmark h1{font-size:20px}
  .mast{padding-block:11px}
  .brand-icon{width:39px;height:39px}
- .headtools #about{font-size:0;gap:0}
- .headtools #about .ic{width:16px;height:16px}
  .topline{gap:8px}
  .facet{gap:7px}
 }
@@ -83,17 +79,48 @@ body:has(dialog[open]){overflow:hidden}dialog{padding:0;margin:auto;border:1px s
 
 .headtools .github{font-weight:650;gap:7px;color:var(--ink);flex:none}
 .headtools .github:hover{color:var(--accent);text-decoration:none}
-@media(min-width:531px) and (max-width:625px){
- .headtools #saved{font-size:0;gap:3px}
- .headtools .github{padding-inline:7px;gap:4px}
- .headtools #saved b{font-size:11px}
- .headtools .btn{padding-inline:6px}
- .mast{gap:5px}
- .wordmark h1{font-size:19px}
+:root{--rose:#c72b52;--blush:#fff1f4;--rose-line:#f7b4c3}
+:root.dark{--rose:#ffadbf;--blush:#382431;--rose-line:#783e56}
+.support-btn{color:var(--rose);background:var(--blush);border-color:var(--rose-line)}
+.support-btn:hover{color:var(--rose);border-color:var(--rose)}
+.support-btn:hover .ic,#supportFooter:hover .ic{fill:currentColor}
+#supportFooter{display:inline-flex;align-items:center;gap:5px;color:var(--rose);font-weight:600}
+#supportFooter .ic{width:14px}
+#supportDialog{width:min(436px,92vw);padding:30px 26px 20px;text-align:center;max-height:90dvh}
+#closeSupport{position:absolute;right:12px;top:12px}
+.support-mark{display:grid;place-items:center;margin:0 auto 12px;width:52px;height:52px;border-radius:50%;color:var(--rose);background:var(--blush)}
+.support-mark .ic{width:26px;height:26px;stroke-width:1.7}
+#supportTitle{font-size:21px;letter-spacing:.03em}
+.maintainer{display:inline-block;font:13px/1.8 var(--mono);margin:2px auto}
+#supportText{margin:13px auto 20px;color:var(--sub);line-height:1.85;text-wrap:pretty}
+.support-actions{display:flex;gap:9px;flex-wrap:wrap}
+.support-actions .btn{height:40px;flex:1 0 auto;font-size:13px}
+.support-actions .btn:hover{text-decoration:none}
+.support-actions .icon-external{width:13px;height:13px}
+.support-note{font-size:12.5px;color:var(--sub);border-top:1px solid var(--border);margin-top:20px;padding-top:16px}
+.support-note a{font-weight:600;white-space:nowrap}
+@media(min-width:800px) and (max-width:960px){
+ .codebadge{display:none}
+ .headtools .btn{padding-inline:7px}
+ .headtools #about{font-size:0;gap:0}
+ .mast .brand p{font-size:12px}
+ .wordmark h1{font-size:21px}
+ .brand-icon{width:41px;height:41px}
 }
-@media(max-width:530px){
+@media(max-width:799px){
  .mast .headtools{width:100%}
- .headtools #about{font-size:12px;gap:5px}
  .headtools .square{margin-left:auto}
 }
-@media(max-width:370px){.headtools #about{font-size:0;gap:0}.headtools .btn{padding-inline:6px}}
+@media(max-width:445px){
+ .mast .headtools{gap:5px}
+ .headtools #about{font-size:0;gap:0}
+ .headtools .btn{padding-inline:6px;gap:4px}
+ .headtools .square{width:30px}
+ #supportDialog{padding:24px 18px 17px}
+}
+@media(max-width:380px){
+ .headtools #saved{font-size:0;gap:3px}
+ .headtools #saved b{font-size:11px}
+ .support-actions{flex-direction:column}
+}
+@media(max-width:340px){.headtools .btn{padding-inline:4px}.headtools .github svg{width:14px}}
