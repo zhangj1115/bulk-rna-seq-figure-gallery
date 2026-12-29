@@ -2,16 +2,19 @@
 
 [返回项目首页](../README.md) · [English](../README.en.md) · [在线画廊](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) · [组图模板](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates)
 
-共 105 篇论文，按 12 套组图模板归类。点研究问题看逐格解读，点图号查原始图注。Bulk 一栏标出相关面板，包括由 bulk RNA-seq 数据派生的结果。原图未改动，第三方素材的使用条件以各图注及权利人说明为准。
+共 150 篇 bulk RNA-seq 论文，按 12 套组图模板归类。点研究问题看逐格解读，点图号查原始图注。Bulk 一栏标出相关面板，包括由 bulk RNA-seq 数据派生的结果。原图未改动，第三方素材的使用条件以各图注及权利人说明为准。
 
 Each row links to the gallery entry, article DOI, original figure legend and article license. Figures are unmodified. Check the caption for separate third-party credits and terms.
 
 ## 01 · 从差异到通路
 
-[两组之间，哪些功能发生了变化？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/pathway) · 12 个案例
+[两组之间，哪些功能发生了变化？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/pathway) · 15 个案例
 
 | 组图解读与分类 | 论文与 DOI | 图注 | Bulk 面板 | 文章许可与单独署名 |
 | :--- | :--- | :--- | :--- | :--- |
+| [这张左右分开的散点图很像火山图，为什么不能把最高的点当成最显著的基因？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13883538)<br>通路发现 | Lee et al. · iScience (2026)<br>[10.1016/j.isci.2026.118396](https://doi.org/10.1016/j.isci.2026.118396) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13883538/#fig4) | B–D | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)<br>核对提示　B 的原图注写作火山图。纵轴实为平均标准化计数的对数，请按坐标轴解读。 |
+| [做完火山图和两张富集图，为什么最后还要放热图？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13869781)<br>通路发现 | Xiao et al. · Nature Communications (2026)<br>[10.1038/s41467-026-80155-x](https://doi.org/10.1038/s41467-026-80155-x) | [Fig. 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC13869781/#Fig7) | A–C、D 的样本表达 | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+| [富集图出现了 mRNA 剪接，能把“剪接改变”写进图题吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmid43187718)<br>通路发现 | Chakraborty et al. · Nature Microbiology (2026)<br>[10.1038/s41564-026-02532-y](https://doi.org/10.1038/s41564-026-02532-y) | [Fig. 4](https://www.nature.com/articles/s41564-026-02532-y/figures/4) | a–e | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)<br>[b · Chakraborty, BioRender](https://biorender.com/fywfkxp) |
 | [网络里相邻的基因，在哪些疾病中一起升高？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13848813)<br>多组比较 | van Wijngaarden et al. · Communications Medicine (2026)<br>[10.1038/s43856-026-01880-4](https://doi.org/10.1038/s43856-026-01880-4) | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13848813/#Fig1) | A–D | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
 | [淋巴结病灶的表达差异指向哪种发育程序？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13378589)<br>通路发现 | Wu et al. · Science Advances (2026)<br>[10.1126/sciadv.aec6749](https://doi.org/10.1126/sciadv.aec6749) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13378589/#F4) | A–E | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | [患者细胞偏离对照，集中在哪些功能？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13048245)<br>通路发现 | Zhao et al. · Science Advances (2026)<br>[10.1126/sciadv.aeb1134](https://doi.org/10.1126/sciadv.aeb1134) | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13048245/#F2) | A–D | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -27,10 +30,14 @@ Each row links to the gallery entry, article DOI, original figure legend and art
 
 ## 02 · 筛选候选基因
 
-[几百个差异基因，为什么选这一个？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/candidate) · 11 个案例
+[几百个差异基因，为什么选这一个？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/candidate) · 15 个案例
 
 | 组图解读与分类 | 论文与 DOI | 图注 | Bulk 面板 | 文章许可与单独署名 |
 | :--- | :--- | :--- | :--- | :--- |
+| [两个模块都与胎儿生长有关，为什么还要单独画一张保留度图？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc11648249)<br>候选筛选 | Jin et al. · iScience (2024)<br>[10.1016/j.isci.2024.111423](https://doi.org/10.1016/j.isci.2024.111423) | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC11648249/#fig2) | A–E | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [选中了一个共表达模块，怎样交代为什么还要筛基因？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc8326195)<br>候选筛选 | Chen et al. · iScience (2021)<br>[10.1016/j.isci.2021.102831](https://doi.org/10.1016/j.isci.2021.102831) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC8326195/#fig4) | A–B | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+| [18,843 个基因只有 5 个达到阈值，这张组图还值得放正文吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc7968847)<br>候选筛选 | Chiou et al. · Science Advances (2021)<br>[10.1126/sciadv.abf2283](https://doi.org/10.1126/sciadv.abf2283) | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7968847/#F1) | C–E | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| [在十几种皮肤状态中挑候选，为什么先讲评分再画热图？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13832515)<br>候选筛选 | Liu et al. · iScience (2026)<br>[10.1016/j.isci.2026.118286](https://doi.org/10.1016/j.isci.2026.118286) | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13832515/#fig2) | B–E | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [怎样从一个共表达模块筛到 3 个候选基因？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13893719)<br>候选筛选 | Song et al. · npj Precision Oncology (2026)<br>[10.1038/s41698-026-01703-8](https://doi.org/10.1038/s41698-026-01703-8) | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13893719/#Fig1) | A–O | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
 | [差异长非编码 RNA 有几十个，为什么继续看 LINC-PINT？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc12710707)<br>候选筛选 | Laugero et al. · Science Advances (2025)<br>[10.1126/sciadv.aea2960](https://doi.org/10.1126/sciadv.aea2960) | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12710707/#F1) | A–F | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | [几千个差异基因怎样收窄到 Ino80？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13042203)<br>候选筛选 | Lin et al. · Cell Reports (2026)<br>[10.1016/j.celrep.2026.117027](https://doi.org/10.1016/j.celrep.2026.117027) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13042203/#F4) | A–E、F–G 的皮层部分 | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
@@ -45,10 +52,15 @@ Each row links to the gallery entry, article DOI, original figure legend and art
 
 ## 03 · 共同与特异变化
 
-[多个比较里，哪些变化反复出现？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/shared) · 8 个案例
+[多个比较里，哪些变化反复出现？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/shared) · 13 个案例
 
 | 组图解读与分类 | 论文与 DOI | 图注 | Bulk 面板 | 文章许可与单独署名 |
 | :--- | :--- | :--- | :--- | :--- |
+| [人和小鼠都出现一个蓝色模块，就能说表达程序保守吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc12828385)<br>跨数据验证 | Fang et al. · iScience (2025)<br>[10.1016/j.isci.2025.114542](https://doi.org/10.1016/j.isci.2025.114542) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12828385/#fig4) | A–E | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| [功能改善组的差异基因反而更少，该怎样组织两张火山图？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc12513425)<br>多组比较 | Suleiman et al. · Science Advances (2025)<br>[10.1126/sciadv.ads2905](https://doi.org/10.1126/sciadv.ads2905) | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC12513425/#F3) | A–F | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| [同一干预测了十几种组织，怎样避免排出一整墙火山图？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc11063075)<br>多组比较 | Vetr et al. · Nature Communications (2024)<br>[10.1038/s41467-024-45966-w](https://doi.org/10.1038/s41467-024-45966-w) | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC11063075/#Fig1) | b | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [一张终点火山图，会漏掉哪些中间状态？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13814807)<br>多组比较 | Wang et al. · Scientific Reports (2026)<br>[10.1038/s41598-026-68270-7](https://doi.org/10.1038/s41598-026-68270-7) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13814807/#Fig4) | a–e | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [两张火山图差别很大，为什么还要接一排共表达模块？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmid43138045)<br>多组比较 | Pushett et al. · Cell Reports (2026)<br>[10.1016/j.celrep.2026.118447](https://doi.org/10.1016/j.celrep.2026.118447) | [Fig. 2](https://www.sciencedirect.com/science/article/pii/S2211124726015263#fig2) | A–E | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)<br>核对提示　已对照期刊原图与补充图 S5。完整主图图注尚未取得，解读限于图中可见的比较和已核对的材料。<br>[补充图 S5 图注](https://ars.els-cdn.com/content/image/1-s2.0-S2211124726015263-mmc1.pdf#page=14) |
 | [症状出现前后的差异里，哪些跨阶段保留？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13251834)<br>时间变化 | Li et al. · Science Advances (2026)<br>[10.1126/sciadv.aeb4265](https://doi.org/10.1126/sciadv.aeb4265) | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13251834/#F1) | A–D | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)<br>[BioRender · Li, Y.](https://BioRender.com/d8t1ywf) |
 | [两种转录因子改变了同一批基因吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-foxo1)<br>多组比较 | Doan et al. · Nature (2024)<br>[10.1038/s41586-024-07300-8](https://doi.org/10.1038/s41586-024-07300-8) | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC11062920/#Fig2) | a–f | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [相对两种正常核型，45,X 胎盘都偏低的基因有哪些？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc11830783)<br>候选筛选 | Suntharalingham et al. · Communications Biology (2025)<br>[10.1038/s42003-025-07699-4](https://doi.org/10.1038/s42003-025-07699-4) | [Fig. 9](https://pmc.ncbi.nlm.nih.gov/articles/PMC11830783/#Fig9) | b–i | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -60,10 +72,16 @@ Each row links to the gallery entry, article DOI, original figure legend and art
 
 ## 04 · 双因素与交互
 
-[同一种处理，在两种背景下作用一样吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/context) · 9 个案例
+[同一种处理，在两种背景下作用一样吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/context) · 15 个案例
 
 | 组图解读与分类 | 论文与 DOI | 图注 | Bulk 面板 | 文章许可与单独署名 |
 | :--- | :--- | :--- | :--- | :--- |
+| [同一通路随疾病活动度升高还是降低，为什么合并四组后可能看不出来？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc8060402)<br>多组比较 | Andreoletti et al. · Communications Biology (2021)<br>[10.1038/s42003-021-02000-9](https://doi.org/10.1038/s42003-021-02000-9) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC8060402/#Fig4) | A、B | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [把治疗前后的热图分开画，读者还能认出同一位患者吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc11252308)<br>多组比较 | Le Saux et al. · Nature Communications (2024)<br>[10.1038/s41467-024-47000-5](https://doi.org/10.1038/s41467-024-47000-5) | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC11252308/#Fig1) | A–C | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [基因表达已经画过了，怎样说明可变剪接还值得单独占一排？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc12756580)<br>时间变化 | Farris et al. · iScience (2025)<br>[10.1016/j.isci.2025.114119](https://doi.org/10.1016/j.isci.2025.114119) | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12756580/#fig1) | A–D | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+| [四张火山图并排时，怎样让每一次比较都不可替代？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13882990)<br>多组比较 | Shi et al. · iScience (2026)<br>[10.1016/j.isci.2026.118455](https://doi.org/10.1016/j.isci.2026.118455) | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13882990/#fig3) | A–G | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| [两个年龄段都做了差异分析，怎样看出究竟是哪一组变了？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc9065075)<br>多组比较 | Müller-Eigner et al. · Communications Biology (2022)<br>[10.1038/s42003-022-03339-3](https://doi.org/10.1038/s42003-022-03339-3) | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC9065075/#Fig5) | a–d | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [韦恩图里只在一组显著的基因，能叫作疾病特有反应吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13855890)<br>多组比较 | Ma et al. · Communications Biology (2026)<br>[10.1038/s42003-026-11333-2](https://doi.org/10.1038/s42003-026-11333-2) | [Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC13855890/#Fig6) | A–D | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
 | [去掉 PTBP1 后，基础状态和刺激状态的差异相同吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13658770)<br>多组比较 | Ricketts et al. · Nature Communications (2026)<br>[10.1038/s41467-026-77609-7](https://doi.org/10.1038/s41467-026-77609-7) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13658770/#Fig4) | a–h | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
 | [改变饮食背景后，哪些暴露反应仍然存在？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13274612)<br>多组比较 | Jung et al. · Science Advances (2026)<br>[10.1126/sciadv.aec8681](https://doi.org/10.1126/sciadv.aec8681) | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13274612/#F2) | A–K | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [来源不同的肺泡巨噬细胞怎样共享烟雾应答？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13793613)<br>多组比较 | Hering et al. · Communications Biology (2026)<br>[10.1038/s42003-026-10741-8](https://doi.org/10.1038/s42003-026-10741-8) | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13793613/#Fig3) | b–h | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)<br>[BioRender · 见原图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13793613/#Fig3) |
@@ -76,10 +94,12 @@ Each row links to the gallery entry, article DOI, original figure legend and art
 
 ## 05 · 干预与恢复
 
-[干预后，异常表达真的恢复了吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/rescue) · 4 个案例
+[干预后，异常表达真的恢复了吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/rescue) · 6 个案例
 
 | 组图解读与分类 | 论文与 DOI | 图注 | Bulk 面板 | 文章许可与单独署名 |
 | :--- | :--- | :--- | :--- | :--- |
+| [处理后与模型组有差异，为什么还要画一张与正常组比较的火山图？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc12800341)<br>多组比较 | Angelin et al. · Nature Communications (2025)<br>[10.1038/s41467-025-67134-4](https://doi.org/10.1038/s41467-025-67134-4) | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC12800341/#Fig5) | A–D | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+| [处理后又出现了昼夜差异，方向也回到年轻时了吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13039344)<br>多组比较 | Carpenter et al. · Communications Biology (2026)<br>[10.1038/s42003-026-09818-1](https://doi.org/10.1038/s42003-026-09818-1) | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13039344/#Fig3) | A–C | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [干预后表达下降，等于回到对照水平吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13889730)<br>多组比较 | Bajo-Santos et al. · Communications Medicine (2026)<br>[10.1038/s43856-026-01887-x](https://doi.org/10.1038/s43856-026-01887-x) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13889730/#Fig4) | A–D | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
 | [补回 OSM，哪些表达变化能恢复？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-osm)<br>多组比较 | Hoagland et al. · Science (2025)<br>[10.1126/science.adi8828](https://doi.org/10.1126/science.adi8828) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12541708/#F4) | B–E | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [判断一种干预能否部分恢复表型，需要保留哪几组？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13324789)<br>表型关联 | Alsolami et al. · Communications Biology (2026)<br>[10.1038/s42003-026-10013-5](https://doi.org/10.1038/s42003-026-10013-5) | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13324789/#Fig5) | E–G | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)<br>[BioRender · 见原图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13324789/#Fig5) |
@@ -87,10 +107,14 @@ Each row links to the gallery entry, article DOI, original figure legend and art
 
 ## 06 · 时间轨迹与转折
 
-[变化从什么时候开始，又持续了多久？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/time) · 7 个案例
+[变化从什么时候开始，又持续了多久？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/time) · 11 个案例
 
 | 组图解读与分类 | 论文与 DOI | 图注 | Bulk 面板 | 文章许可与单独署名 |
 | :--- | :--- | :--- | :--- | :--- |
+| [人鼠共有 650 个差异基因，怎样判断重叠主要出现在哪个病程阶段？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc6598981)<br>时间变化 | Czarnewski et al. · Nature Communications (2019)<br>[10.1038/s41467-019-10769-x](https://doi.org/10.1038/s41467-019-10769-x) | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC6598981/#Fig2) | b–e 的小鼠部分 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [两位患者平均表达相近，怎样让读者看到谁波动得更大？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc10545679)<br>时间变化 | Sekita et al. · Nature Communications (2023)<br>[10.1038/s41467-023-41857-8](https://doi.org/10.1038/s41467-023-41857-8) | [Fig. 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC10545679/#Fig8) | a、c–g | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [PCA 已经排出了分化顺序，为什么还需要四组模块曲线？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc6978526)<br>时间变化 | Burke et al. · Nature Communications (2020)<br>[10.1038/s41467-019-14266-z](https://doi.org/10.1038/s41467-019-14266-z) | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC6978526/#Fig2) | a–b | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [早期差异基因少，是反应弱，还是反应出现得更晚？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13834705)<br>时间变化 | Sayed Issa et al. · iScience (2026)<br>[10.1016/j.isci.2026.118307](https://doi.org/10.1016/j.isci.2026.118307) | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13834705/#fig5) | A–C | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
 | [怎样从六条损伤应答轨迹中选出 p57？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc9097776)<br>时间变化 | Lee et al. · Cell Stem Cell (2022)<br>[10.1016/j.stem.2022.04.001](https://doi.org/10.1016/j.stem.2022.04.001) | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC9097776/#fig1) | C–F | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [神经元成熟的转折点，如何从时间序列读出？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-neurons)<br>时间变化 | Ciceri et al. · Nature (2024)<br>[10.1038/s41586-023-06984-8](https://doi.org/10.1038/s41586-023-06984-8) | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10881400/#Fig2) | a–c | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [肝脏损伤早期的促纤维化应答持续多久？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13763935)<br>时间变化 | Wang et al. · Science Advances (2026)<br>[10.1126/sciadv.aej0496](https://doi.org/10.1126/sciadv.aej0496) | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13763935/#F1) | D–H | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)<br>[BioRender · Wang, N. I.](https://BioRender.com/tny8bpd) |
@@ -101,10 +125,13 @@ Each row links to the gallery entry, article DOI, original figure legend and art
 
 ## 07 · 从表型寻找解释
 
-[已经看到表型变化，转录组该怎样接上？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/phenotype) · 8 个案例
+[已经看到表型变化，转录组该怎样接上？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/phenotype) · 11 个案例
 
 | 组图解读与分类 | 论文与 DOI | 图注 | Bulk 面板 | 文章许可与单独署名 |
 | :--- | :--- | :--- | :--- | :--- |
+| [四个肿瘤模型的免疫通路差别很大，怎样让读者看见组织背景和重复样本？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc7411074)<br>多组比较 | Khalsa et al. · Nature Communications (2020)<br>[10.1038/s41467-020-17704-5](https://doi.org/10.1038/s41467-020-17704-5) | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7411074/#Fig1) | e、f | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)<br>核对提示　a 为 Khalsa 等使用 BioRender 绘制的示意图。本文的 bulk RNA-seq 证据在 e、f。 |
+| [三种治疗放进同一张图，怎样避免把基线差异读成治疗效果？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc12223067)<br>表型关联 | Lewis et al. · Nature Communications (2025)<br>[10.1038/s41467-025-60987-9](https://doi.org/10.1038/s41467-025-60987-9) | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12223067/#Fig1) | a–f | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [不同病灶表达不一致，差别主要来自患者还是取样部位？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13882068)<br>多组比较 | Pöllänen et al. · Communications Medicine (2026)<br>[10.1038/s43856-026-01879-x](https://doi.org/10.1038/s43856-026-01879-x) | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13882068/#Fig2) | a、b | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [从小胶质细胞形态，怎样追到信号通路？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-syk)<br>通路发现 | Ennerfelt et al. · Cell (2022)<br>[10.1016/j.cell.2022.09.030](https://doi.org/10.1016/j.cell.2022.09.030) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC9617784/#F4) | C–F | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | [先看到氧化表型，转录组该怎样接着讲？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13440387)<br>表型关联 | Wang et al. · Science Advances (2026)<br>[10.1126/sciadv.aee2483](https://doi.org/10.1126/sciadv.aee2483) | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13440387/#F3) | I–M | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)<br>[BioRender · A, H.](https://BioRender.com/dcf1ofc) |
 | [形态分组能否对应不同的功能依赖？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc12533583)<br>表型关联 | Gong et al. · Science Advances (2025)<br>[10.1126/sciadv.adx0632](https://doi.org/10.1126/sciadv.adx0632) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12533583/#F4) | B–E、G | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
@@ -116,10 +143,14 @@ Each row links to the gallery entry, article DOI, original figure legend and art
 
 ## 08 · 性状与表达关联
 
-[哪些基因或模块与表型相关？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/trait) · 9 个案例
+[哪些基因或模块与表型相关？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/trait) · 13 个案例
 
 | 组图解读与分类 | 论文与 DOI | 图注 | Bulk 面板 | 文章许可与单独署名 |
 | :--- | :--- | :--- | :--- | :--- |
+| [模块里有高连接度基因，怎样再用随访数据检验模块与结局的关系？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc8111681)<br>表型关联 | Dill et al. · iScience (2021)<br>[10.1016/j.isci.2021.102451](https://doi.org/10.1016/j.isci.2021.102451) | [Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC8111681/#fig6) | 整图 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)<br>核对提示　图注对高低组的概括与部分曲线及正文不同。先读红黑线和区间，引用 HR 前复核参照组。 |
+| [一张密密麻麻的富集网络，怎样接到每位参与者的血脂变化上？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc12727815)<br>表型关联 | Barve et al. · Nature Communications (2025)<br>[10.1038/s41467-025-66366-8](https://doi.org/10.1038/s41467-025-66366-8) | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC12727815/#Fig3) | a、b 的转录组部分与 c 的 B 细胞表达特征 | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)<br>核对提示　图注称 7 个标记，括号内只列 6 个。正文另列 CD19。请按正文核对完整名单。 |
+| [模块关联的校正 P 值是 0.061，后面三格还能讲什么？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13573676)<br>表型关联 | Walaas et al. · iScience (2026)<br>[10.1016/j.isci.2026.117408](https://doi.org/10.1016/j.isci.2026.117408) | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13573676/#fig5) | A–D | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [已经做了通路富集，为什么还要接 WGCNA？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13855906)<br>表型关联 | Zhang et al. · npj Precision Oncology (2026)<br>[10.1038/s41698-026-01680-y](https://doi.org/10.1038/s41698-026-01680-y) | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13855906/#Fig3) | a、c、e、h、i | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
 | [与症状相关的模块，在肩和髋都能看到吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13818257)<br>表型关联 | Hoffmann et al. · iScience (2026)<br>[10.1016/j.isci.2026.118280](https://doi.org/10.1016/j.isci.2026.118280) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13818257/#fig4) | B–D | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [肝脏脂质变化对应哪些共表达模块？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-kupffer)<br>表型关联 | Huang et al. · Nature (2025)<br>[10.1038/s41586-025-09190-w](https://doi.org/10.1038/s41586-025-09190-w) | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12367551/#Fig1) | e–g | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)<br>[图 a 示意图由 Mass, E. 使用 BioRender 绘制（2025）。](https://BioRender.com/3ecv7rv) |
 | [哪些基因与神经分化效率相关？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc10025424)<br>时间变化 | Bressan et al. · Cell Genomics (2023)<br>[10.1016/j.xgen.2023.100261](https://doi.org/10.1016/j.xgen.2023.100261) | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10025424/#fig3) | A–J | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -132,10 +163,14 @@ Each row links to the gallery entry, article DOI, original figure legend and art
 
 ## 09 · 组织信号的来源
 
-[组织里的差异，可能来自哪类细胞？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/origin) · 11 个案例
+[组织里的差异，可能来自哪类细胞？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/origin) · 15 个案例
 
 | 组图解读与分类 | 论文与 DOI | 图注 | Bulk 面板 | 文章许可与单独署名 |
 | :--- | :--- | :--- | :--- | :--- |
+| [全血里发现一个共表达模块，怎么分别说明它的功能、细胞来源线索和变化方向？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc8357784)<br>细胞来源 | Beckmann et al. · Nature Communications (2021)<br>[10.1038/s41467-021-24981-1](https://doi.org/10.1038/s41467-021-24981-1) | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8357784/#Fig3) | A–C | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)<br>核对提示　C 的蓝条图例指向上调，正文将 skyblue 的 OR 23.44 归于下调。本页仅把富集关系用于教学，方向待核。 |
+| [六个脑区只有两个做了单核测序，怎样把结论准确落到细胞类型？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc12663429)<br>细胞来源 | Song et al. · Nature Communications (2025)<br>[10.1038/s41467-025-66504-2](https://doi.org/10.1038/s41467-025-66504-2) | [Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC12663429/#Fig6) | b、c 及 f 的 bulk 列 | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+| [同一张图里，为什么需要两次交代取样设计？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13808878)<br>细胞来源 | Dhupar et al. · Scientific Reports (2026)<br>[10.1038/s41598-026-76299-x](https://doi.org/10.1038/s41598-026-76299-x) | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808878/#Fig5) | D、E | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [痰样本里看到的克隆更少，能直接说多样性更低吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13817767)<br>细胞来源 | Ntayi et al. · iScience (2026)<br>[10.1016/j.isci.2026.118310](https://doi.org/10.1016/j.isci.2026.118310) | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13817767/#fig1) | B–N，O–Q 部分 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [组织里的差异信号，可能来自哪些细胞？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-cilia)<br>通路发现 | Pelaz et al. · Nature (2026)<br>[10.1038/s41586-026-10874-0](https://doi.org/10.1038/s41586-026-10874-0) | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13558064/#Fig5) | e–g、i–l | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)<br>[图 d、h、o、r 的图标由 Pelaz, S. 使用 BioRender 绘制（2026）。](https://biorender.com/evoeh1p) |
 | [代谢异常伴随的脂肪组织变化，哪些也能在巨噬细胞中看到？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13785046)<br>细胞来源 | Aznar et al. · Nature Metabolism (2026)<br>[10.1038/s42255-026-01639-0](https://doi.org/10.1038/s42255-026-01639-0) | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13785046/#Fig2) | f、k–l | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [ZBTB7A 相关的组织变化由哪类细胞贡献？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc12210276)<br>细胞来源 | Fulton et al. · Neuron (2025)<br>[10.1016/j.neuron.2025.05.023](https://doi.org/10.1016/j.neuron.2025.05.023) | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC12210276/#F3) | K–M | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -167,10 +202,15 @@ Each row links to the gallery entry, article DOI, original figure legend and art
 
 ## 11 · 跨层证据衔接
 
-[转录组提出的线索，能在另一层看到吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/omics) · 8 个案例
+[转录组提出的线索，能在另一层看到吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/omics) · 13 个案例
 
 | 组图解读与分类 | 论文与 DOI | 图注 | Bulk 面板 | 文章许可与单独署名 |
 | :--- | :--- | :--- | :--- | :--- |
+| [RNA 和蛋白的显著名单只剩两个同向交集，还能怎样组织一张有说服力的 Figure？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc12857411)<br>跨数据验证 | Bu et al. · iScience (2026)<br>[10.1016/j.isci.2026.114639](https://doi.org/10.1016/j.isci.2026.114639) | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12857411/#fig2) | A–C、G–H 转录端 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [早期 RNA 升高，晚期蛋白却降低，两组读数怎么放在一起？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13826996)<br>跨数据验证 | Pathoulas et al. · Science Advances (2026)<br>[10.1126/sciadv.aeg6821](https://doi.org/10.1126/sciadv.aeg6821) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13826996/#F4) | A–C | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| [同一批基因在 RNA 和蛋白层面不同步，先展示哪一层？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc12396305)<br>跨数据验证 | Na et al. · iScience (2025)<br>[10.1016/j.isci.2025.113272](https://doi.org/10.1016/j.isci.2025.113272) | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12396305/#fig2) | A 左侧、D 的 mRNA 曲线 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [两种组学几乎没有交集，还值得放进主图吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13874436)<br>跨数据验证 | Restrepo et al. · npj Precision Oncology (2026)<br>[10.1038/s41698-026-01672-y](https://doi.org/10.1038/s41698-026-01672-y) | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13874436/#Fig3) | B 中的 RNA、C | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+| [两类细胞各有一张热图，怎样说明它们之间有什么联系？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13820704)<br>跨数据验证 | Dion-Albert et al. · Nature Communications (2026)<br>[10.1038/s41467-026-79439-z](https://doi.org/10.1038/s41467-026-79439-z) | [Fig. 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC13820704/#Fig7) | b–e、f 的表达端 | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
 | [怎样从呼吸链相关表达差异追到 NAD⁺ 水平？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc11922016)<br>跨数据验证 | Fang et al. · Science Advances (2025)<br>[10.1126/sciadv.adr8648](https://doi.org/10.1126/sciadv.adr8648) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC11922016/#F4) | A–C | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | [衰老相关转录变化与哪些染色质变化一致？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13632734)<br>跨数据验证 | Wang et al. · Science Advances (2026)<br>[10.1126/sciadv.aeg1622](https://doi.org/10.1126/sciadv.aeg1622) | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13632734/#F1) | A–D、F–G、I–J 联合分析 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | [ACSS2 相关表达变化，怎样接到糖代谢和收缩表型？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13510649)<br>跨数据验证 | Zhang et al. · Science Advances (2026)<br>[10.1126/sciadv.aef6065](https://doi.org/10.1126/sciadv.aef6065) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13510649/#F4) | A–C、J | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -182,10 +222,15 @@ Each row links to the gallery entry, article DOI, original figure legend and art
 
 ## 12 · 跨队列复核
 
-[换一批样本，原来的结论还成立吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/replicate) · 8 个案例
+[换一批样本，原来的结论还成立吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/replicate) · 13 个案例
 
 | 组图解读与分类 | 论文与 DOI | 图注 | Bulk 面板 | 文章许可与单独署名 |
 | :--- | :--- | :--- | :--- | :--- |
+| [同一套基因评分画了三条 ROC，哪一条真正复核了临床应答？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc12765840)<br>跨数据验证 | Jin et al. · Cell Reports Medicine (2025)<br>[10.1016/j.xcrm.2025.102461](https://doi.org/10.1016/j.xcrm.2025.102461) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12765840/#fig4) | A–C、E–F 的 RF8 评分 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| [发现组有三个脑区，复核组只测了一两个，怎样证明分群仍有依据？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13486859)<br>跨数据验证 | Lee et al. · iScience (2026)<br>[10.1016/j.isci.2026.117038](https://doi.org/10.1016/j.isci.2026.117038) | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13486859/#fig2) | A–J | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| [从外周血找到的应答基因，在肿瘤样本中画出生存曲线，能复核到哪一步？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc12375241)<br>跨数据验证 | Semitekolou et al. · iScience (2025)<br>[10.1016/j.isci.2025.112804](https://doi.org/10.1016/j.isci.2025.112804) | [Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC12375241/#fig6) | A–D | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| [同一队列换一种分组方法，生存曲线还支持原来的判断吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13848867)<br>跨数据验证 | Fang et al. · npj Systems Biology and Applications (2026)<br>[10.1038/s41540-026-00820-1](https://doi.org/10.1038/s41540-026-00820-1) | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13848867/#Fig3) | D、H | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+| [四种鱼的表达量尺度不同，怎样让读者看出共同的左右偏向？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13818946)<br>跨数据验证 | Takeuchi et al. · iScience (2026)<br>[10.1016/j.isci.2026.117858](https://doi.org/10.1016/j.isci.2026.117858) | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13818946/#fig2) | A、C | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [显著基因重叠少，两种测序结果就不一致吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13841537)<br>跨数据验证 | Ng et al. · iScience (2026)<br>[10.1016/j.isci.2026.118291](https://doi.org/10.1016/j.isci.2026.118291) | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13841537/#fig3) | D | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [肿瘤中随年龄变化的基因，在正常结肠里也会变吗？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13863461)<br>跨数据验证 | Porter et al. · Nature Medicine (2026)<br>[10.1038/s41591-026-04721-y](https://doi.org/10.1038/s41591-026-04721-y) | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13863461/#Fig5) | e–f | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
 | [体外诱导的星形胶质反应，与患者组织有多相似？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13526774)<br>跨数据验证 | Pervaiz et al. · Communications Biology (2026)<br>[10.1038/s42003-026-10323-8](https://doi.org/10.1038/s42003-026-10323-8) | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13526774/#Fig1) | A–B、C–E含对照 | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
@@ -194,3 +239,6 @@ Each row links to the gallery entry, article DOI, original figure legend and art
 | [EZHIP 相关祖细胞特征能否跨模型重现？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc12284272)<br>跨数据验证 | Jawhar et al. · Nature Communications (2025)<br>[10.1038/s41467-025-61558-8](https://doi.org/10.1038/s41467-025-61558-8) | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12284272/#Fig4) | a、c–f | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
 | [两组干预共有的表达特征，能在患者哪些细胞中找到？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc12302006)<br>跨数据验证 | Rahman et al. · Immunity (2025)<br>[10.1016/j.immuni.2025.05.003](https://doi.org/10.1016/j.immuni.2025.05.003) | [Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC12302006/#F6) | A–C | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
 | [一个治疗前后比较，为什么要放两张富集图？](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc12749967)<br>多组比较 | Papagiannis et al. · Nature Communications (2025)<br>[10.1038/s41467-025-66590-2](https://doi.org/10.1038/s41467-025-66590-2) | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12749967/#Fig2) | a–c | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+## 扩展对照
+
+[Wang 等，Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13830796/#Fig1) · [组图解读](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-pmc13830796) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · 人肝表达芯片与小鼠单细胞，不计入 bulk RNA-seq。

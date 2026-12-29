@@ -10,21 +10,37 @@ import {buildReadme} from './docs/build-readme.mjs';
 process.chdir(dirname(fileURLToPath(import.meta.url)));
 const read=f=>readFileSync(f,'utf8');
 const releases=parseReleases(read('CHANGELOG.md'));
-const dataset=['papers.js','stories.js','more.js','templates.js','sketches.js','planner.js','figure-design.js','studio.js'].map(read).join('\n');
-const [records,stories,pairs,areas,plans,examples,sketch,trimNotes]=runInNewContext(dataset+';[PAPERS,STORIES,PAIRS,REGIONS,PLANS,PLAN_CASES,panelSketch,PLAN_TRIM]');
+const dataset=['papers.js','stories.js','more.js','study-tags.js','study-filters.js','templates.js','sketches.js','planner.js','figure-design.js','studio.js'].map(read).join('\n');
+const [records,stories,pairs,areas,plans,examples,sketch,trimNotes,companions,studies,facets]=runInNewContext(dataset+';[PAPERS,STORIES,PAIRS,REGIONS,PLANS,PLAN_CASES,panelSketch,PLAN_TRIM,COMPANIONS,STUDIES,STUDY_FACETS]');
 const all=Object.values(records);
+const figures=[...all,...Object.values(companions)];
 assert.equal(all.length,stories.length);
-for(const attr of ['pmc','doi','src','id','source'])assert.equal(new Set(all.map(x=>x[attr])).size,all.length,attr);
+assert.deepEqual(Object.keys(studies).sort(),Object.keys(records).sort(),'主图和研究标签的 ID 需要一一对应');
+for(const [id,study] of Object.entries(studies)){
+ for(const field of ['material','condition','contrast'])assert.ok(study[field]?.trim(),id+' '+field);
+ for(const field of ['species','background','design'])assert.ok(facets[field].includes(study[field]),id+' '+field);
+ const designs=[study.design,...study.also];
+ assert.ok(designs.every(d=>facets.design.includes(d))&&new Set(designs).size===designs.length,id+' 设计标签');
+}
+for(const attr of ['doi','src','id','source'])assert.equal(new Set(figures.map(x=>x[attr])).size,figures.length,attr);
+const pmcs=figures.map(x=>x.pmc).filter(Boolean);
+assert.equal(new Set(pmcs).size,pmcs.length);
 for(const attr of ['q','id','finding','lesson','limit'])assert.equal(new Set(stories.map(x=>x[attr])).size,stories.length,attr);
 const plates={},hashes=new Set();
-for(const x of all){
+for(const x of figures){
  for(const attr of ['title','author','date','journal','fig','anchor','lic','width','height'])assert.ok(x[attr],x.id+' '+attr);
- assert.ok(/^10\./.test(x.doi)&&/^PMC\d+/.test(x.pmc)&&/^https:\/\//.test(x.source));
+ assert.ok(/^10\./.test(x.doi)&&/^https:\/\//.test(x.source));
+ if(x.pmc)assert.match(x.pmc,/^PMC\d+$/);
+ else {
+  assert.match(x.pmid,/^\d+$/);
+  assert.match(x.caption,/^https:\/\//);
+ }
+ if(x.lic==='pending'||x.reviewPending)assert.ok(read('index.html').includes('release preview-note'),x.id+' 请在正式发布前核对'+(x.reviewPending||'图片许可'));
  const ext=x.src.split('.').pop(),bytes=readFileSync(x.src);
  hashes.add(createHash('sha256').update(bytes).digest('hex'));
  plates[x.id]=['image/'+(ext==='jpg'?'jpeg':ext),bytes.toString('base64')];
 }
-assert.equal(hashes.size,all.length);
+assert.equal(hashes.size,figures.length);
 let steps=0;
 for(const st of stories){
  assert.ok(records[st.id]&&st.sample&&st.bulk&&st.topic&&st.route&&st.need&&st.steps.length>=3,st.id);
@@ -61,7 +77,7 @@ function unpackImages(data){
    const raw=atob(b64);bytes=new Uint8Array(raw.length);
    for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
   }
-  PAPERS[id].src=URL.createObjectURL(new Blob([bytes],{type:mime}));
+  (PAPERS[id]||COMPANIONS[id]).src=URL.createObjectURL(new Blob([bytes],{type:mime}));
  }
 }
 const embedded='('+unpackImages.toString()+')('+JSON.stringify(plates)+');';
@@ -77,4 +93,4 @@ const preview=page.match(/class="release preview-note"><h3>(v[0-9.]+)</);
 const suffix=preview?'-'+preview[1]+'-预览':'';
 writeFileSync('../Bulk-RNA-seq-组图指南'+suffix+'.html',html);
 const site=html.match(/<link rel="canonical" href="(https:[^"]+)">/)[1];
-buildReadme({records,stories,pairs,plans,examples,sketch,steps,site,tag:releases[0].tag});
+buildReadme({records,stories,pairs,plans,examples,sketch,steps,site,preview:!!preview,tag:releases[0].tag});

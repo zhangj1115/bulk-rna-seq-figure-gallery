@@ -8202,3 +8202,5284 @@ STORIES.push(
  need:'三组表达结果、配对样本信息、基因分簇表、各簇的 GO 富集结果和所用背景基因集。'
 }
 );
+
+// R1 · 2026-12-29
+Object.assign(PAPERS,{
+  "pmid43138045": {
+    "id": "pmid43138045",
+    "title": "Mutant Huntingtin disrupts global DNA methylation in human iPSC-derived cerebral organoids",
+    "author": "Pushett",
+    "year": 2026,
+    "date": "2026-12-22",
+    "doi": "10.1016/j.celrep.2026.118447",
+    "pmc": null,
+    "pmid": "43138045",
+    "journal": "Cell Reports",
+    "short": "Cell Reports",
+    "family": "Cell",
+    "fig": 2,
+    "anchor": "fig2",
+    "lic": "by-nc-nd",
+    "width": 3218,
+    "height": 4151,
+    "src": "figures/pmid43138045.jpg",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S2211124726015263-gr2_lrg.jpg",
+    "palette": [
+      "#ee746c",
+      "#46bd54",
+      "#6ba6ff",
+      "#a9cce2",
+      "#566b35"
+    ],
+    "caption": "https://www.sciencedirect.com/science/article/pii/S2211124726015263#fig2"
+  },
+  "pmid43187718": {
+    "id": "pmid43187718",
+    "title": "Ageing-related gut microbial metabolites alter RNA splicing and chromatin accessibility in the mouse brain",
+    "author": "Chakraborty",
+    "year": 2026,
+    "date": "2026-12-14",
+    "doi": "10.1038/s41564-026-02532-y",
+    "pmc": null,
+    "pmid": "43187718",
+    "journal": "Nature Microbiology",
+    "short": "Nat Microbiol",
+    "family": "Nature",
+    "fig": 4,
+    "anchor": "Fig4",
+    "lic": "by-nc-nd",
+    "width": 1640,
+    "height": 1750,
+    "src": "figures/pmid43187718.png",
+    "source": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41564-026-02532-y/MediaObjects/41564_2026_2532_Fig4_HTML.png",
+    "palette": [
+      "#090684",
+      "#6861ad",
+      "#b9bada",
+      "#13b8bb",
+      "#ce49c9"
+    ],
+    "caption": "https://www.nature.com/articles/s41564-026-02532-y/figures/4"
+  },
+  "pmc13817767": {
+    "id": "pmc13817767",
+    "title": "Transcriptome derived T cell receptor repertoires reveal compartmental variation and shared CDR3 features",
+    "author": "Ntayi",
+    "year": 2026,
+    "date": "2026-11-21",
+    "doi": "10.1016/j.isci.2026.118310",
+    "pmc": "PMC13817767",
+    "pmid": "43115921",
+    "journal": "iScience",
+    "short": "iScience",
+    "family": "Cell",
+    "fig": 1,
+    "anchor": "fig1",
+    "lic": "by",
+    "width": 1600,
+    "height": 1779,
+    "src": "figures/pmc13817767.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817767.1/gr1.webp",
+    "palette": [
+      "#007e7f",
+      "#c2292a",
+      "#3560bc",
+      "#dbeef4",
+      "#f8c992"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13817767/#fig1"
+  },
+  "pmc13848867": {
+    "id": "pmc13848867",
+    "title": "Multi-omics analysis reveals extracellular matrix influences glioma progression via remodeling the immune microenvironment",
+    "author": "Fang",
+    "year": 2026,
+    "date": "2026-08-28",
+    "doi": "10.1038/s41540-026-00820-1",
+    "pmc": "PMC13848867",
+    "pmid": "43155134",
+    "journal": "npj Systems Biology and Applications",
+    "short": "npj Syst Biol Appl",
+    "family": "Nature",
+    "fig": 3,
+    "anchor": "Fig3",
+    "lic": "by-nc-nd",
+    "width": 1600,
+    "height": 863,
+    "src": "figures/pmc13848867.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13848867.1/41540_2026_820_Fig3_HTML.webp",
+    "palette": [
+      "#c74540",
+      "#2f9189",
+      "#ecb8aa",
+      "#96c4c3",
+      "#3c5156"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13848867/#Fig3"
+  },
+  "pmc13818946": {
+    "id": "pmc13818946",
+    "title": "Cross-species RNA sequencing identifies candidate lateralized genes in teleost brains",
+    "author": "Takeuchi",
+    "year": 2026,
+    "date": "2026-10-09",
+    "doi": "10.1016/j.isci.2026.117858",
+    "pmc": "PMC13818946",
+    "pmid": "43116186",
+    "journal": "iScience",
+    "short": "iScience",
+    "family": "Cell",
+    "fig": 2,
+    "anchor": "fig2",
+    "lic": "by",
+    "width": 1600,
+    "height": 3042,
+    "src": "figures/pmc13818946.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13818946.1/gr2.webp",
+    "palette": [
+      "#00b0e6",
+      "#c0e1fa",
+      "#2e68aa",
+      "#9c9c9c",
+      "#292c35"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13818946/#fig2"
+  }
+});
+STORIES.push(...[
+  {
+    "id": "pmid43138045",
+    "batchId": "R1-05",
+    "topic": "多组比较",
+    "q": "两张火山图差别很大，为什么还要接一排共表达模块？",
+    "bulk": "A–E",
+    "sample": "人源脑类器官 · 72Q、HTT 敲除和同基因背景校正对照",
+    "tags": [
+      "WGCNA",
+      "火山图",
+      "MDS",
+      "小提琴图",
+      "共表达",
+      "通路富集",
+      "类器官"
+    ],
+    "route": "三组概览 → 同参照比较 → 模块分布 → 功能富集",
+    "finding": "看 B、C，72Q 和 HTT 敲除组各自与校正对照相比，显著基因的数量看起来相差很大。再看 D，两组却有同向变化的模块。哪一层证据更适合回答你的问题？",
+    "steps": [
+      [
+        "A",
+        "先看三组样本整体有多像",
+        "图 A 用多维尺度分析（MDS）展示样本。沿横轴看携带 72 次 CAG 重复的 72Q 组，和另两组拉开了距离。HTT 敲除组（KO）与对照有重叠。下一步问两种条件各自改变了哪些基因。",
+        [
+          0,
+          0,
+          36,
+          22
+        ]
+      ],
+      [
+        "B–C",
+        "让两种模型共用同一个参照",
+        "B 比较 72Q 与校正对照，C 比较 HTT-KO 与校正对照。B 中着色点更多，C 中 HTT 很突出。两图纵轴范围不同，读效应大小要看横轴的 logFC。",
+        [
+          36,
+          0,
+          64,
+          22
+        ]
+      ],
+      [
+        "D",
+        "用三组分布区分共同与特有变化",
+        "看 skyblue3，72Q 和 KO 的模块特征值都高于对照。再看 lightsteelblue1，72Q 低于另两组，KO 与对照标为 NS。逐个模块读散点与比较括号，NS 不能证明两组等效。",
+        [
+          0,
+          22,
+          100,
+          22
+        ]
+      ],
+      [
+        "E",
+        "把功能词接回对应的模块",
+        "在右侧找回 skyblue3，可见中枢神经系统与脑发育条目。再看 floralwhite 的神经元分化条目。E 中模块顺序和 D 不同，要按模块名对应。",
+        [
+          0,
+          44,
+          100,
+          56
+        ]
+      ]
+    ],
+    "omissions": [
+      "读者会直接比较两张火山图，无法先判断组内离散和组间分离。",
+      "缺 C 就无法判断 72Q 的模式是否也出现在敲除组。两次各自对照的显著性也不能替代两模型间的直接比较。",
+      "只看富集词，读者分不清是两组同向偏移，还是某一组变化更突出。",
+      "只能说一组基因协同变化，无法交代为什么要继续追问神经发育。"
+    ],
+    "lesson": "三组样本概览 → 两个同参照比较 → 重点模块的逐样本分布 → 按模块展示功能。若重点是共同变化，保留 D 的三组散点和 E 中对应条目。其余模块可以放补图，S5 就补列了另外 16 个未显著模块。",
+    "need": "样本表达谱、两组差异表、模块特征值、基因归属与功能注释",
+    "limit": "可以说两个模型在部分发育相关模块上有同向变化。不能据此断言机制相同，也不能用整体表达确认具体的细胞来源。",
+    "reviewNote": "已对照期刊原图与补充图 S5。完整主图图注尚未取得，解读限于图中可见的比较和已核对的材料。",
+    "basis": "已核期刊原图、摘要及补充图 S5、S6。S5 将 72Q、HTT-KO 和同基因背景对照的 WGCNA 对应到 Fig. 2，S6 把单细胞分析对应到 Fig. 3。Crossref 正式版许可与作者所在大学的出版记录一致。主图完整图注仍待核对，暂不填样本量、统计检验或建网参数。",
+    "refs": [
+      [
+        "大学出版记录",
+        "https://cris.huji.ac.il/en/publications/mutant-huntingtin-disrupts-global-dna-methylation-in-human-ipsc-d/"
+      ],
+      [
+        "Crossref 正式版许可",
+        "https://api.crossref.org/works/10.1016/j.celrep.2026.118447"
+      ],
+      [
+        "补充图 S5 图注 · 第 14 页",
+        "https://ars.els-cdn.com/content/image/1-s2.0-S2211124726015263-mmc1.pdf#page=14"
+      ],
+      [
+        "PubMed · 43138045",
+        "https://pubmed.ncbi.nlm.nih.gov/43138045/"
+      ]
+    ],
+    "credit": "补充图 S5 图注",
+    "creditURL": "https://ars.els-cdn.com/content/image/1-s2.0-S2211124726015263-mmc1.pdf#page=14"
+  },
+  {
+    "id": "pmid43187718",
+    "batchId": "R1-11",
+    "topic": "通路发现",
+    "q": "富集图出现了 mRNA 剪接，能把“剪接改变”写进图题吗？",
+    "bulk": "a–e",
+    "sample": "小鼠脑组织 · TMAO 急性暴露与溶剂对照",
+    "tags": [
+      "可变剪接",
+      "GSEA",
+      "通路富集",
+      "火山图",
+      "标志基因"
+    ],
+    "route": "通路方向 → 细胞标记 → 剪接事件",
+    "finding": "先读 c，再读 e。c 讨论剪接相关基因的表达方向，e 检验具体剪接事件。两格回答的问题不同，图题的依据也不同。",
+    "steps": [
+      [
+        "a–b",
+        "用一条通路示范如何回到基因",
+        "a 用 Hallmark 集合概览表达变化。b 把上调基因放到糖酵解路径上，展示具体环节。这是代谢支线，关注剪接时可以先跳到 c。",
+        [
+          0,
+          0,
+          100,
+          34
+        ]
+      ],
+      [
+        "c",
+        "从负向富集中提出可检验的问题",
+        "在 Reactome 结果底部找到 mRNA splicing。负向富集提示相关基因在表达排序中偏向下调端。下一步应查看同一基因内不同剪接形式的使用比例。",
+        [
+          0,
+          34,
+          49,
+          34
+        ]
+      ],
+      [
+        "d",
+        "分清标记基因和细胞数量",
+        "作者借单细胞参考确定标记基因，再统计每类标记中有多少在脑组织 bulk 里下调。神经元标记超过 15%。横轴是细胞类别，纵轴是下调标记的比例。",
+        [
+          49,
+          34,
+          51,
+          34
+        ]
+      ],
+      [
+        "e",
+        "把统计单位换成剪接事件",
+        "每个点是一个事件。横轴 ΔPSI 采用盐水组减 TMAO 组，负值表示 TMAO 组包含比例更高。初筛 126 个事件，更严格过滤后保留 44 个。注意事件数与基因数不同。",
+        [
+          0,
+          68,
+          100,
+          32
+        ]
+      ]
+    ],
+    "omissions": [
+      "损失了从通路名回到具体表达基因的示范。只讲剪接时，这两格可以移到补图。",
+      "读者会看到一批差异事件，却不清楚作者为什么从许多转录变化中追问剪接。",
+      "失去信号可能偏向哪类细胞的线索。它不能替代 e，也无法说明神经元数量减少。",
+      "关于剪接，图题只能说相关基因集负向富集。要说具体剪接形式的使用发生了变化，需要这一格或等价的事件证据。"
+    ],
+    "lesson": "处理与样本数 → 剪接通路提示 → 事件级差异 → 代表事件的读段连接图。聚焦剪接时把 c 和 e 排在一起。代表事件可借鉴原文扩展数据 Fig. 3a，a–b 的代谢支线和 d 的细胞背景按图题取舍。",
+    "need": "基因排序、通路富集表、细胞标记、剪接事件及 ΔPSI",
+    "limit": "支持急性暴露条件下小鼠脑组织出现差异剪接事件。无法直接推及人体衰老，也不能把这些变化归到某一种细胞。",
+    "basis": "核对期刊 Fig. 4 图注、结果与剪接分析方法。成年雄鼠脑组织，氧化三甲胺（TMAO）对溶剂对照，每组初始 4 只，TMAO 组质控后剔除 1 只。b 的示意图由 M. Chakraborty 使用 BioRender 绘制。图注未另列许可限制，整图按论文 CC BY-NC-ND 4.0 原样展示。",
+    "refs": [
+      [
+        "结果与方法",
+        "https://www.nature.com/articles/s41564-026-02532-y#Fig4"
+      ],
+      [
+        "b 的 BioRender 署名",
+        "https://biorender.com/fywfkxp"
+      ],
+      [
+        "PubMed · 43187718",
+        "https://pubmed.ncbi.nlm.nih.gov/43187718/"
+      ]
+    ],
+    "credit": "b · Chakraborty, BioRender",
+    "creditURL": "https://biorender.com/fywfkxp"
+  },
+  {
+    "id": "pmc13817767",
+    "batchId": "R1-03",
+    "topic": "细胞来源",
+    "q": "痰样本里看到的克隆更少，能直接说多样性更低吗？",
+    "bulk": "B–N，O–Q 部分",
+    "sample": "人源 · 诱导痰、支气管肺泡灌洗液与外周血，部分配对",
+    "tags": [
+      "去卷积",
+      "箱线图",
+      "TCR",
+      "多样性"
+    ],
+    "route": "检出分母 → 原始多样性 → 等深比较 → 细胞组成",
+    "finding": "先看 E 的检出率，再把 K–M 的原始观察和 H–J 的同深度比较放在一起。样本中能读出多少条受体序列，会影响能观察到的克隆数。",
+    "steps": [
+      [
+        "A–B",
+        "先区分总读数与有效信号",
+        "A 交代取材和 T 细胞受体（TCR）重建。B 显示痰样本的总测序读数并不低。下一问是其中到底能恢复多少条有效受体序列。",
+        [
+          0,
+          0,
+          100,
+          15
+        ]
+      ],
+      [
+        "C–G",
+        "先报告哪些样本能进入分析",
+        "C、D 看总体 TCR 回收，E–G 转向受体 β 链（TRB）。E 中 BAL 为 53/54，血液为 24/24，痰为 30/90。样本分母随分析改变，不能沿用 A 的起始数。",
+        [
+          24,
+          15,
+          76,
+          20
+        ]
+      ],
+      [
+        "K–N",
+        "先读未经等深处理的表观差异",
+        "K–M 对比实际观察到的丰富度、多样性与不均匀程度，N 补充克隆排序。它们同时受可恢复序列数量影响。现在回到上方 H–J，看看控制深度后还剩多少差异。",
+        [
+          24,
+          54,
+          76,
+          20
+        ]
+      ],
+      [
+        "H–J",
+        "在相同观察量下重新比较",
+        "统一到每份 100 条有效 TRB 观察后，BAL 和血液各有 14 份合格。三项对比的校正 P 值均约 0.175。痰未进入这一步，不能把结论扩到三个部位。",
+        [
+          49,
+          35,
+          51,
+          19
+        ]
+      ],
+      [
+        "O–Q",
+        "给回收差异补充细胞背景",
+        "呼吸道样本的 T 细胞比例来自表达去卷积，血液使用独立 CyTOF 测量。读 O–Q 时重新看横轴次序和样本数，血液此处为 90 份。",
+        [
+          24,
+          74,
+          76,
+          26
+        ]
+      ]
+    ],
+    "omissions": [
+      "无法判断检出量的差异是不是和总测序读数一起变化，也看不出三类样本的来源。",
+      "痰样本大量未检出的事实会被隐藏。后续分析只看到能检出的那部分，结论范围会被误读。",
+      "只剩标准化结果，读者很难理解最初为什么会怀疑三个部位存在差异。",
+      "只凭原始丰富度就可能把回收深度造成的差别解释成组织间的生物学差异。",
+      "失去解释回收差异的一条线索。但不同测量平台的数值也不能当作同批样本的一一验证。"
+    ],
+    "lesson": "取样与原始读数 → 检出率及分母 → 原始多样性 → 等深比较。主图把 E、K 与 H 相邻放置，直接比较检出率、观察到的丰富度和等深丰富度。若细胞组成不是研究重点，可将 O–Q 放入补图。",
+    "need": "测序读数、TRB 检出分母、克隆计数、等深结果和细胞组成",
+    "limit": "统一观察量后，合格的 BAL 和血液样本中未检出明确差异。这不能证明两者等效，也不能判定痰的真实多样性更低。",
+    "basis": "核对正文、图注与原图。血液、支气管肺泡灌洗液（BAL）、诱导痰取样有部分重合。正文另报配对分析，BAL 与血液有 9 对。H–J 各 14 份不能当成 14 对。",
+    "refs": [
+      [
+        "结果与配对分析",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13817767/"
+      ],
+      [
+        "PubMed · 43115921",
+        "https://pubmed.ncbi.nlm.nih.gov/43115921/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc13848867",
+    "batchId": "R1-08",
+    "topic": "跨数据验证",
+    "q": "同一队列换一种分组方法，生存曲线还支持原来的判断吗？",
+    "bulk": "D、H",
+    "sample": "人胶质瘤 · TCGA 整体 RNA 测序配合 GEO 芯片队列",
+    "tags": [
+      "生存曲线",
+      "ssGSEA",
+      "跨队列"
+    ],
+    "route": "同队列换切点 → 跨平台核对 → 检查异质性",
+    "finding": "纵向看每个队列的两种分法，横向再看其他队列。最重要的取舍是把未显著的结果也留下。原计划关注的 Fig. 1 用空间数据建网，这里改选 Fig. 3。",
+    "steps": [
+      [
+        "D",
+        "先在 TCGA 读最优切点",
+        "右上角 D 以细胞外基质（ECM）基因集的 ssGSEA 得分分组，用生存数据寻找最佳切点。曲线旁的 log-rank P 值为 0.08，不能因局部有距离就判断有明确差异。",
+        [
+          75,
+          0,
+          25,
+          49
+        ]
+      ],
+      [
+        "H",
+        "回到同一批人，用中位数分组",
+        "H 延用 TCGA 的评分，按方法段给出的中位数划组，图中 log-rank P 值为 0.37。D 和 H 都未达 0.05。比较的是同一批人的两种分法。",
+        [
+          75,
+          49,
+          25,
+          51
+        ]
+      ],
+      [
+        "A、E",
+        "用合并的芯片数据观察敏感性",
+        "回到第一列。合并 GEO 的最优切点结果为 P = 0.038，中位数分组为 P = 0.73。数据驱动选取的最优切点使结果看起来更强，应标清切点来源。",
+        [
+          0,
+          0,
+          25,
+          100
+        ]
+      ],
+      [
+        "B、C、F、G",
+        "拆开合并队列，保留不一致",
+        "GSE83300 的两行 P 值为 0.021 和 0.074，GSE74187 为 0.11 和 0.28。合并列与分列共享样本，不能把它们当三次独立复现。",
+        [
+          25,
+          0,
+          50,
+          100
+        ]
+      ]
+    ],
+    "omissions": [
+      "少了探索性分组的结果，无法在同一队列内检查分组规则的影响。",
+      "没有同队列的另一种切法，就看不出结论对阈值的依赖。H 也不能充当一个新的外部队列。",
+      "最容易看出的阈值敏感性会被隐藏。只保留上排容易造成结果稳定的印象。",
+      "只看合并结果，会错过各来源数据之间的不一致，也容易重复计算支持证据。"
+    ],
+    "lesson": "固定评分定义 → 同一队列更换切点 → 另一队列按同一规则复核 → 报告调整后的效应与区间。保留 D 和 H 成对展示。若篇幅紧，芯片队列可在补图完整列出，主文说明结果随切点变化。原文的调整分析见补充图 4。",
+    "need": "逐人 ECM 评分、切点定义、随访时间、事件状态和队列来源",
+    "limit": "这些结果不足以证明 ECM 评分是稳定的独立预后指标。D 与 H 同源，不能视为两次验证。本例不计入 bulk WGCNA。",
+    "basis": "Methods 指明 WGCNA 使用 GSE237183，GEO 将其列为 10x Visium 空间转录组。Fig. 3 中 GSE83300 与 GSE74187 均为表达芯片，按 GEO 的实验平台标注。TCGA 的 D、H 是此处的 bulk RNA-seq 证据。",
+    "refs": [
+      [
+        "Fig. 1 与建网方法",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13848867/#Fig1"
+      ],
+      [
+        "GSE237183",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE237183"
+      ],
+      [
+        "GSE83300",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE83300"
+      ],
+      [
+        "GSE74187",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74187"
+      ],
+      [
+        "PubMed · 43155134",
+        "https://pubmed.ncbi.nlm.nih.gov/43155134/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc13818946",
+    "batchId": "R1-15",
+    "topic": "跨数据验证",
+    "q": "四种鱼的表达量尺度不同，怎样让读者看出共同的左右偏向？",
+    "bulk": "A、C",
+    "sample": "慈鲷、斑马鱼、青鳉和刺鱼 · 左右端脑与后脑",
+    "tags": [
+      "箱线图",
+      "跨物种",
+      "配对比较",
+      "示意图"
+    ],
+    "route": "脑区定位 → 左右表达 → 跨物种比方向",
+    "finding": "一列固定一个物种，一行固定一个基因。先在各物种内部读左、右差值，再横向检查方向。保留没有显著差异的物种，才能看清共同模式的边界。",
+    "steps": [
+      [
+        "B、D",
+        "先确认哪一块组织在比较",
+        "B 的蓝色区域是端脑，D 标出后脑。先固定脑区再看左右，别把两个区域的不同方向当成同一个组织里的矛盾。",
+        [
+          0,
+          18,
+          100,
+          8
+        ]
+      ],
+      [
+        "A",
+        "用一个基因示范横向读法",
+        "每列内从 L 读到 R。ankrd52a 在斑马鱼、青鳉和刺鱼端脑呈右侧较高的趋势，慈鲷标为 ns。灰点代表样本，蓝线连接两侧均值。",
+        [
+          0,
+          0,
+          100,
+          18
+        ]
+      ],
+      [
+        "C 上",
+        "沿同一行检查四种鱼",
+        "看后脑的 ddc 与 ntn1b，各列多数向右下倾斜，表示左侧较高。注意 ddc 的刺鱼和 ntn1b 的斑马鱼标为 †，图注给出的范围是 0.05 < P < 0.1。",
+        [
+          0,
+          26,
+          100,
+          33
+        ]
+      ],
+      [
+        "C 下",
+        "主动保留不符合简单概括的列",
+        "在 hepacama 和 tspan11 两行回看最右侧刺鱼，都是 ns。图中星号对应名义 P 值，单物种检验做多重校正后没有基因通过阈值。",
+        [
+          0,
+          59,
+          100,
+          32
+        ]
+      ]
+    ],
+    "omissions": [
+      "看不出两批候选基因对应的解剖位置，跨物种比较失去共同参照。",
+      "缺少一个简单的端脑例子，读者很难在进入下方多行矩阵前掌握方向与统计标记的区别。",
+      "只剩总体候选名单，无法分辨方向是否在物种之间重复，也看不见证据较弱的例子。",
+      "容易把部分物种同向的候选写成所有物种都成立的结论。"
+    ],
+    "lesson": "解剖定位 → 单个代表基因 → 同列顺序的候选矩阵 → 关键候选的独立定位。把脑区示意提前，让代表基因和一个例外同屏出现。其余候选可移入补图，不能有选择地删掉不显著的物种。",
+    "need": "脑区与侧别、个体编号、同源基因、逐物种表达和校正结果",
+    "limit": "这是跨物种候选模式。合并检验不能替代各物种的多重校正，也不能证明所有物种具有同一种机制。",
+    "basis": "原文方法与图注明确左右脑区分开取材。同一条鱼贡献左右组织，图中的蓝线连接两侧均值。慈鲷纳入 15 条，斑马鱼、青鳉和刺鱼各 6 条。未把图中连线解作个体配对轨迹。",
+    "refs": [
+      [
+        "后续细胞定位 · Fig. 3",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13818946/#fig3"
+      ],
+      [
+        "PubMed · 43116186",
+        "https://pubmed.ncbi.nlm.nih.gov/43116186/"
+      ]
+    ]
+  }
+]);
+Object.assign(REGIONS,{
+  "pmc13817767": {
+    "A–B": [
+      [
+        0,
+        0,
+        100,
+        15
+      ],
+      [
+        0,
+        15,
+        24,
+        20
+      ]
+    ],
+    "C–G": [
+      [
+        24,
+        15,
+        76,
+        20
+      ],
+      [
+        0,
+        35,
+        49,
+        19
+      ]
+    ],
+    "K–N": [
+      [
+        24,
+        54,
+        76,
+        20
+      ],
+      [
+        0,
+        74,
+        24,
+        26
+      ]
+    ],
+    "H–J": [
+      [
+        49,
+        35,
+        51,
+        19
+      ],
+      [
+        0,
+        54,
+        24,
+        20
+      ]
+    ]
+  },
+  "pmc13818946": {
+    "B、D": [
+      [
+        0,
+        18,
+        100,
+        8
+      ],
+      [
+        0,
+        91,
+        100,
+        9
+      ]
+    ]
+  },
+  "pmc13830796": {
+    "B–C": [
+      [
+        34,
+        0,
+        66,
+        21
+      ],
+      [
+        0,
+        21,
+        100,
+        25
+      ]
+    ]
+  }
+});
+const COMPANIONS = {
+  "pmc13830796": {
+    "id": "pmc13830796",
+    "title": "Causal genetics prioritizes therapeutic targets and blood signatures in primary biliary cholangitis",
+    "author": "Wang",
+    "year": 2026,
+    "date": "2026-08-21",
+    "doi": "10.1038/s41540-026-00817-w",
+    "pmc": "PMC13830796",
+    "pmid": "43126915",
+    "journal": "npj Systems Biology and Applications",
+    "short": "npj Syst Biol Appl",
+    "family": "Nature",
+    "fig": 1,
+    "anchor": "Fig1",
+    "lic": "by-nc-nd",
+    "width": 1600,
+    "height": 2287,
+    "src": "figures/pmc13830796.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13830796.1/41540_2026_817_Fig1_HTML.webp",
+    "palette": [
+      "#6ccfbe",
+      "#f17476",
+      "#2c4889",
+      "#c8716a",
+      "#8ac6dc"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830796/#Fig1",
+    "topic": "跨平台对照",
+    "q": "论文写了 bulk，为什么这张图不能计入 RNA-seq 图库？",
+    "bulk": "无",
+    "sample": "原发性胆汁性胆管炎 · A–C 人肝表达芯片，D–G 小鼠单细胞",
+    "tags": [
+      "表达芯片",
+      "单细胞对照",
+      "去卷积",
+      "热图",
+      "PCA"
+    ],
+    "route": "人肝总体信号 → 组成估计 → 小鼠细胞参照",
+    "finding": "本例用于比较取样与检测平台，不计入 bulk RNA-seq。这张图值得学的是从组织信号追问细胞来源。回到数据记录，研究用的是人肝表达芯片和小鼠单细胞测序。组织整体取样不等于采用 RNA 测序。",
+    "steps": [
+      [
+        "A",
+        "从人肝整体表达看分组",
+        "PCA 展示疾病组和对照组在表达空间中的位置。它可以引出组间差异，但从散点形状无法知道数据来自芯片还是 RNA-seq。",
+        [
+          0,
+          0,
+          34,
+          21
+        ]
+      ],
+      [
+        "B–C",
+        "把整体差异拆成组织组成假设",
+        "B 用 ESTIMATE 概括免疫与基质相关信号，C 通过 CIBERSORT 估计细胞组成。C 是经过缩放的热图，颜色不能直接读成百分比。",
+        [
+          34,
+          0,
+          66,
+          21
+        ]
+      ],
+      [
+        "D–E",
+        "先提醒读者已更换物种和平台",
+        "D 给出标记基因，E 呈现单细胞分群。从这里起换成小鼠模型，需重新交代样本来源和细胞如何命名。",
+        [
+          0,
+          46,
+          100,
+          22
+        ]
+      ],
+      [
+        "F–G",
+        "把组成概览与逐类比较分开",
+        "F 展示细胞组成，G 便于逐类对比。这里描述的是小鼠单细胞数据中的细胞占比，不能把每个细胞当作一只独立的动物。",
+        [
+          0,
+          68,
+          100,
+          32
+        ]
+      ]
+    ],
+    "omissions": [
+      "后面的免疫评分缺少整体样本分布这一背景。仅凭 PCA 同样无法确定分组差异的原因。",
+      "读者会从总体分离直接跳到细胞群，看不出为什么要追问细胞来源。",
+      "缺少细胞标签的依据，也更容易把两批材料误认成同一批患者。",
+      "只剩细胞身份图，看不到组间构成有什么差别。若只能留一格比较，优先保留 G。"
+    ],
+    "lesson": "人组织整体信号 → 组成估计 → 标明物种和平台切换 → 细胞群对照。可借鉴跨数据讲述的顺序，尤其要在 C 与 D 之间写清样本切换。F 与 G 信息接近，想让读者比较具体细胞类型时可以只留 G。",
+    "need": "芯片表达矩阵、组成估计、小鼠单细胞注释与样本来源",
+    "limit": "仅作筛选反例，不占新增名额。这里的动物单细胞结果不能作为同一批患者组织的直接验证。",
+    "basis": "Methods 给出人肝 GSE159676、血液 GSE119600，GEO 的实验类型均为 Expression profiling by array。Fig. 1 的后半来自小鼠单细胞数据。全篇所列的人体整体表达数据没有找到合格的 bulk RNA-seq 组图。",
+    "refs": [
+      [
+        "人肝 GSE159676",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159676"
+      ],
+      [
+        "血液 GSE119600",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE119600"
+      ],
+      [
+        "小鼠 GSE186333",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE186333"
+      ],
+      [
+        "PubMed · 43126915",
+        "https://pubmed.ncbi.nlm.nih.gov/43126915/"
+      ]
+    ],
+    "companion": true
+  }
+};
+
+// R1 · 追加 10 篇，按原图标注 bulk 证据
+Object.assign(PAPERS,{
+  "pmc13855906": {
+    "id": "pmc13855906",
+    "title": "HIF-associated progression-prone state precedes relapse and nominates STEAP2 as a candidate vulnerability in resected NSCLC",
+    "author": "Zhang",
+    "year": 2026,
+    "date": "2026-08-31",
+    "doi": "10.1038/s41698-026-01680-y",
+    "pmc": "PMC13855906",
+    "pmid": "43167306",
+    "journal": "npj Precision Oncology",
+    "short": "npj Precis Oncol",
+    "family": "Nature",
+    "fig": 3,
+    "anchor": "Fig3",
+    "lic": "by-nc-nd",
+    "width": 1600,
+    "height": 2185,
+    "src": "figures/pmc13855906.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855906.1/41698_2026_1680_Fig3_HTML.webp",
+    "palette": [
+      "#f36c73",
+      "#756bff",
+      "#f2aaae",
+      "#aadbfd",
+      "#a9ffa2"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13855906/#Fig3"
+  },
+  "pmc13882068": {
+    "id": "pmc13882068",
+    "title": "Multi-omic profiling reveals antibody-drug conjugate targetability in ovarian cancer",
+    "author": "Pöllänen",
+    "year": 2026,
+    "date": "2026-09-08",
+    "doi": "10.1038/s43856-026-01879-x",
+    "pmc": "PMC13882068",
+    "pmid": "43206490",
+    "journal": "Communications Medicine",
+    "short": "Commun Med",
+    "family": "Nature",
+    "fig": 2,
+    "anchor": "Fig2",
+    "lic": "by",
+    "width": 1600,
+    "height": 1142,
+    "src": "figures/pmc13882068.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882068.1/43856_2026_1879_Fig2_HTML.webp",
+    "palette": [
+      "#f08180",
+      "#82a2a1",
+      "#16425c",
+      "#fbc9c7",
+      "#ce274d"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13882068/#Fig2"
+  },
+  "pmc13855890": {
+    "id": "pmc13855890",
+    "title": "Patient iPSC-derived proximal tubule-on-a-chip model captures flow-responsive epithelial phenotypes associated with ADPKD",
+    "author": "Ma",
+    "year": 2026,
+    "date": "2026-12-10",
+    "doi": "10.1038/s42003-026-11333-2",
+    "pmc": "PMC13855890",
+    "pmid": "43167288",
+    "journal": "Communications Biology",
+    "short": "Commun Biol",
+    "family": "Nature",
+    "fig": 6,
+    "anchor": "Fig6",
+    "lic": "by-nc-nd",
+    "width": 1600,
+    "height": 1185,
+    "src": "figures/pmc13855890.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855890.1/42003_2026_11333_Fig6_HTML.webp",
+    "palette": [
+      "#4981b0",
+      "#e77b2e",
+      "#39441e",
+      "#edd6bb",
+      "#3b5368"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13855890/#Fig6"
+  },
+  "pmc13874436": {
+    "id": "pmc13874436",
+    "title": "Intra-tumoral epigenetic heterogeneity and aberrant molecular clocks in hepatocellular carcinoma",
+    "author": "Restrepo",
+    "year": 2026,
+    "date": "2026-09-04",
+    "doi": "10.1038/s41698-026-01672-y",
+    "pmc": "PMC13874436",
+    "pmid": "43193526",
+    "journal": "npj Precision Oncology",
+    "short": "npj Precis Oncol",
+    "family": "Nature",
+    "fig": 3,
+    "anchor": "Fig3",
+    "lic": "by-nc-nd",
+    "width": 1600,
+    "height": 1015,
+    "src": "figures/pmc13874436.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874436.1/41698_2026_1672_Fig3_HTML.webp",
+    "palette": [
+      "#25b9d9",
+      "#da2626",
+      "#dcffff",
+      "#c4a7f8",
+      "#4926ff"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13874436/#Fig3"
+  },
+  "pmc13820704": {
+    "id": "pmc13820704",
+    "title": "Pericytes modulate brain vascular integrity in social stress in mice and human depression",
+    "author": "Dion-Albert",
+    "year": 2026,
+    "date": "2026-11-30",
+    "doi": "10.1038/s41467-026-79439-z",
+    "pmc": "PMC13820704",
+    "pmid": "43113639",
+    "journal": "Nature Communications",
+    "short": "Nat Commun",
+    "family": "Nature",
+    "fig": 7,
+    "anchor": "Fig7",
+    "lic": "by-nc-nd",
+    "width": 1600,
+    "height": 2160,
+    "src": "figures/pmc13820704.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13820704.1/41467_2026_79439_Fig7_HTML.webp",
+    "palette": [
+      "#f9bc7e",
+      "#f03237",
+      "#3952a2",
+      "#b4b7dd",
+      "#f27272"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13820704/#Fig7"
+  },
+  "pmc13832515": {
+    "id": "pmc13832515",
+    "title": "The transcriptomic analysis demonstrates the expression characteristics of long noncoding RNAs in various skin diseases",
+    "author": "Liu",
+    "year": 2026,
+    "date": "2026-11-24",
+    "doi": "10.1016/j.isci.2026.118286",
+    "pmc": "PMC13832515",
+    "pmid": "43135753",
+    "journal": "iScience",
+    "short": "iScience",
+    "family": "Cell",
+    "fig": 2,
+    "anchor": "fig2",
+    "lic": "by",
+    "width": 1600,
+    "height": 1964,
+    "src": "figures/pmc13832515.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832515.1/gr2.webp",
+    "palette": [
+      "#97c4c5",
+      "#fcc8c5",
+      "#e51a1d",
+      "#e59f00",
+      "#1e90ff"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13832515/#fig2"
+  },
+  "pmc13834705": {
+    "id": "pmc13834705",
+    "title": "Transient IL-4 stimulation durably activates an alternative macrophage program and modulates the inflammatory response",
+    "author": "Sayed Issa",
+    "year": 2026,
+    "date": "2026-11-26",
+    "doi": "10.1016/j.isci.2026.118307",
+    "pmc": "PMC13834705",
+    "pmid": "43141193",
+    "journal": "iScience",
+    "short": "iScience",
+    "family": "Cell",
+    "fig": 5,
+    "anchor": "fig5",
+    "lic": "by-nc-nd",
+    "width": 1600,
+    "height": 2054,
+    "src": "figures/pmc13834705.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13834705.1/gr5.webp",
+    "palette": [
+      "#c03c2d",
+      "#2880b9",
+      "#eee1d1",
+      "#ce8b82",
+      "#91c0e0"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834705/#fig5"
+  },
+  "pmc13814807": {
+    "id": "pmc13814807",
+    "title": "Beyond binary: mapping the evolution of melanoma across a discrete gradient of acquired chemoresistance",
+    "author": "Wang",
+    "year": 2026,
+    "date": "2026-08-30",
+    "doi": "10.1038/s41598-026-68270-7",
+    "pmc": "PMC13814807",
+    "pmid": "43116698",
+    "journal": "Scientific Reports",
+    "short": "Sci Rep",
+    "family": "Nature",
+    "fig": 4,
+    "anchor": "Fig4",
+    "lic": "by",
+    "width": 1600,
+    "height": 1558,
+    "src": "figures/pmc13814807.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814807.1/41598_2026_68270_Fig4_HTML.webp",
+    "palette": [
+      "#ff6247",
+      "#6495ed",
+      "#49c26e",
+      "#a2da38",
+      "#430155"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814807/#Fig4"
+  },
+  "pmc13869781": {
+    "id": "pmc13869781",
+    "title": "Estrogen receptor α modulates T cell-mediated alloimmune responses in murine cardiac transplantation",
+    "author": "Xiao",
+    "year": 2026,
+    "date": "2026-12-14",
+    "doi": "10.1038/s41467-026-80155-x",
+    "pmc": "PMC13869781",
+    "pmid": "43187619",
+    "journal": "Nature Communications",
+    "short": "Nat Commun",
+    "family": "Nature",
+    "fig": 7,
+    "anchor": "Fig7",
+    "lic": "by-nc-nd",
+    "width": 1599,
+    "height": 1122,
+    "src": "figures/pmc13869781.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869781.1/41467_2026_80155_Fig7_HTML.webp",
+    "palette": [
+      "#6adaf4",
+      "#eb8b89",
+      "#6dcf97",
+      "#6160ad",
+      "#b9cb41"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13869781/#Fig7"
+  },
+  "pmc13808878": {
+    "id": "pmc13808878",
+    "title": "Microplastics inhibit macrophage bioenergetics impairing homeostatic function and immune responsiveness",
+    "author": "Dhupar",
+    "year": 2026,
+    "date": "2026-11-09",
+    "doi": "10.1038/s41598-026-76299-x",
+    "pmc": "PMC13808878",
+    "pmid": "43116705",
+    "journal": "Scientific Reports",
+    "short": "Sci Rep",
+    "family": "Nature",
+    "fig": 5,
+    "anchor": "Fig5",
+    "lic": "by",
+    "width": 1386,
+    "height": 2363,
+    "src": "figures/pmc13808878.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13808878.1/41598_2026_76299_Fig5_HTML.webp",
+    "palette": [
+      "#d89ca3",
+      "#975c5b",
+      "#eff79b",
+      "#4e558e",
+      "#7e88b9"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808878/#Fig5"
+  }
+});
+STORIES.push(...[
+  {
+    "id": "pmc13855906",
+    "batchId": "R1-02",
+    "topic": "表型关联",
+    "q": "已经做了通路富集，为什么还要接 WGCNA？",
+    "bulk": "a、c、e、h、i",
+    "sample": "人源 · 非小细胞肺癌切除标本，按随访转移状态分层",
+    "tags": [
+      "WGCNA",
+      "热图",
+      "通路富集",
+      "相关性",
+      "森林图",
+      "共表达",
+      "多组学"
+    ],
+    "route": "临床分层 → 通路评分与结局 → 模块关联 → 模块富集 → 组织标记",
+    "finding": "预定义基因集回答“已知通路出现什么变化”，共表达分析追问“从这批样本出发，哪些基因一起变化并与分组相关”。这两种分析可以相互补充。",
+    "steps": [
+      [
+        "a–b",
+        "让样本和临床注释先对齐",
+        "读 a 顶部的分组和突变条，再看 RNA 热图。b 展示蛋白组，要按分组和功能块对照，不能把两张热图的每一列直接视为同一患者。",
+        [
+          0,
+          0,
+          36,
+          55
+        ]
+      ],
+      [
+        "c–f",
+        "将分子名单归纳为可比的过程",
+        "c、d 分别对 RNA 和蛋白做通路评分，e、f 另看免疫相关特征。逐行看缺氧等预先定义的过程。免疫特征是估计值，不能直接读成细胞计数。",
+        [
+          36,
+          0,
+          64,
+          55
+        ]
+      ],
+      [
+        "g",
+        "把通路与随访结局连接起来",
+        "在森林图找到缺氧评分，文中报告 HR 1.69，95% CI 1.45–1.96。森林图提供效应和区间，热图颜色不提供这些信息。",
+        [
+          0,
+          55,
+          43,
+          24
+        ]
+      ],
+      [
+        "h–i",
+        "从相关模块回到模块成员",
+        "沿 h 的 Magenta 行看不同表型列，再读 i 的富集结果。模块中也出现缺氧相关条目。EM 与其两个亚组有样本重叠，不能当成三次复现。",
+        [
+          43,
+          55,
+          38,
+          24
+        ]
+      ],
+      [
+        "j–k",
+        "用组织读数核对选定标记",
+        "看 CA9 与 HIF-1α 的代表性染色及右侧定量。多个视野汇总为患者级数值，每个点是一位患者。",
+        [
+          0,
+          79,
+          81,
+          21
+        ]
+      ]
+    ],
+    "omissions": [
+      "只看到通路均值，读者无法判断样本异质性和临床分层。",
+      "缺少从大量分子变化走向特定通路的理由。",
+      "只能说各组评分有差别，不能从图中读出与随访结局的关联强度。",
+      "只剩预定义的通路结果，看不到从共表达结构出发能否找到相似的生物过程。",
+      "没有组织层面的标记证据。保留这两格也不能把一个标记的结果推广到整个模块。"
+    ],
+    "lesson": "以 WGCNA 为主时，把 h 和 i 挨着排，主图保留 c 或 g 作参照。蛋白组和免疫估计的全套结果可移入补图。",
+    "need": "分层信息、表达矩阵、通路评分、随访结局、模块特征值与成员基因",
+    "limit": "同一批转录组的两种分析提供互补解释，仍然缺少独立队列复现。不能由这些面板推断缺氧导致转移。",
+    "basis": "方法段写明用标准化转录组数据建网。Fig. 3 用整体转录组和蛋白组，Fig. 4 另做单细胞分析。NM 是随访未出现远处转移，EM 是随访中曾出现远处转移，ES_M 和 LS_M 是 EM 内的时间分组。",
+    "refs": [
+      [
+        "全文与方法",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13855906/"
+      ],
+      [
+        "PubMed · 43167306",
+        "https://pubmed.ncbi.nlm.nih.gov/43167306/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc13882068",
+    "batchId": "R1-01",
+    "topic": "多组比较",
+    "q": "不同病灶表达不一致，差别主要来自患者还是取样部位？",
+    "bulk": "a、b",
+    "sample": "人源 · 卵巢癌患者的附件区与转移灶，按患者配对",
+    "tags": [
+      "配对比较",
+      "散点图",
+      "方差分解",
+      "堆叠柱状图"
+    ],
+    "route": "说明配对关系 → 分解总体变异 → 画同一患者的双部位散点 → 检查例外",
+    "finding": "先把总变异分成患者间、患者内和未解释的部分，再回到同一患者的两个部位，看一个病灶的表达能否代表另一个。",
+    "steps": [
+      [
+        "a",
+        "同一靶标读两行，先分清变异来源",
+        "左侧堆叠条把患者间、患者内和残差分开。许多靶标的患者间成分比患者内成分大，灰绿色残差也应保留。每行是方差比例。",
+        [
+          0,
+          0,
+          31,
+          100
+        ]
+      ],
+      [
+        "b 上",
+        "回到同一患者的配对表达",
+        "用 FOLR1 一格示范。横轴为附件区，纵轴为转移灶，颜色区分转移部位。虚线根据附件区估计边际均值划分象限，重点看两侧一高一低的点。",
+        [
+          31,
+          0,
+          69,
+          37
+        ]
+      ],
+      [
+        "b 下",
+        "检查同一种取样判断能否跨靶标使用",
+        "按相同坐标规则比较 F3、NECTIN4、EGFR 和 CD22。四角百分比描述配对观测分布。红斜线是相对高低表达的区分，不能当回归线。",
+        [
+          31,
+          37,
+          69,
+          32
+        ]
+      ]
+    ],
+    "omissions": [
+      "只剩散点时，很难概括整批样本的变异主要处在哪一层。",
+      "方差比例无法说明一对具体样本是否会被分到相反的表达区间。",
+      "只展示一个靶标容易把个例误当成所有靶标的规律。"
+    ],
+    "lesson": "主图保留变异来源和一个代表性靶标，再放一个不一致情况较多的靶标，其他完整配对图移入补图。",
+    "need": "患者编号、取样部位和阶段、逐样本表达、方差组分",
+    "limit": "配对点对应取样组合。图中的表达分界没有直接给出临床用药阈值或疗效预测。",
+    "basis": "图注和方法区分诊断时与间歇性减瘤术（IDS）标本。此图采用组织 bulk 表达，后续图另做单细胞异质性分析。",
+    "refs": [
+      [
+        "全文与方法",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13882068/"
+      ],
+      [
+        "PubMed · 43206490",
+        "https://pubmed.ncbi.nlm.nih.gov/43206490/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc13855890",
+    "batchId": "R1-06",
+    "topic": "多组比较",
+    "q": "韦恩图里只在一组显著的基因，能叫作疾病特有反应吗？",
+    "bulk": "A–D",
+    "sample": "人源 · 多囊肾与对照的近端小管器官芯片，分别比较流动与静态条件",
+    "tags": [
+      "韦恩图",
+      "箱线图",
+      "通路富集",
+      "双因素设计"
+    ],
+    "route": "两个组内比较 → 同向重叠 → 共同功能 → 两侧差异与交互检验",
+    "finding": "先分清每个比较的参照，再分别看共同与各自入选的基因。两份列表的差集只能说明筛选结果不同，判断响应强弱还需要直接比较效应。",
+    "steps": [
+      [
+        "A 左",
+        "先分上调、下调，再求交集",
+        "WT 和 ADPKD 分别做流动相对静态的比较。上调交集 111，下调交集 149。分开画能避免把相反响应误称为共同变化。",
+        [
+          0,
+          0,
+          30,
+          49
+        ]
+      ],
+      [
+        "A 右",
+        "提醒读者这里换了比较对象",
+        "MTOR 与 LRP5 箱线图比较流动条件下的两条细胞系。它们没有同时展示静态条件，单看这两格无法判定哪条细胞系响应更大。",
+        [
+          30,
+          0,
+          26,
+          49
+        ]
+      ],
+      [
+        "B",
+        "先说明两组共享哪些功能主题",
+        "图中用并排色条展示两条细胞系共同富集的功能，长度编码基因数。相同功能条目并不意味着成员名单完全相同。",
+        [
+          56,
+          0,
+          44,
+          49
+        ]
+      ],
+      [
+        "C–D",
+        "两边都展示，读清横轴",
+        "C、D 各自展开单侧入选的上调基因富集。C 可见细胞外基质条目。这两格横轴为调整后 P 值的负对数，不能与 B 中的基因数直接比长短。",
+        [
+          0,
+          49,
+          100,
+          51
+        ]
+      ]
+    ],
+    "omissions": [
+      "后续富集无法追溯到具体的比较方向与基因集合。",
+      "缺少具体基因的分布例子。若篇幅有限，可以移到补图，但要保留比较条件。",
+      "读者只看到分歧，无法判断模型之间保留了哪些共同反应。",
+      "只看到一侧的结果，会忽视另一侧也有自己的富集条目。"
+    ],
+    "lesson": "保留 A 左和 B。若要主张疾病背景改变了流动反应，另画两组变化量之差和区间，并报告交互检验。",
+    "need": "两条细胞系各自的效应量与显著性、基因集交集、功能富集结果",
+    "limit": "独立装置不是独立患者。单个患者来源细胞系的差异不能外推到所有患者。",
+    "basis": "人源近端小管器官芯片（PToC），检测平台为 RNA-seq。一个 ADPKD 患者来源细胞系和一个非同基因背景 WT 系，每组 3 个独立装置。",
+    "refs": [
+      [
+        "全文与方法",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13855890/"
+      ],
+      [
+        "PubMed · 43167288",
+        "https://pubmed.ncbi.nlm.nih.gov/43167288/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc13874436",
+    "batchId": "R1-07",
+    "topic": "跨数据验证",
+    "q": "两种组学几乎没有交集，还值得放进主图吗？",
+    "bulk": "B 中的 RNA、C",
+    "sample": "人源 · 9 位肝细胞癌患者的匹配肿瘤区域，共 39 次区域比较",
+    "tags": [
+      "甲基化",
+      "相关性",
+      "多组学",
+      "配对比较"
+    ],
+    "route": "配准区域 → 两侧各画差异规模 → 中间标交集分母 → 对可计算的行再报告相关性",
+    "finding": "把同一个区域比较在两端排成同一行，中间一列专门显示重叠。即使交集很少，也能直接回答转录变化是否与甲基化变化同步。",
+    "steps": [
+      [
+        "A",
+        "先把每一行的比较单位讲清楚",
+        "左侧按患者和区域对比排列，正反两侧表示启动子甲基化的不同变化方向。同一患者可出现多行。",
+        [
+          0,
+          0,
+          45,
+          100
+        ]
+      ],
+      [
+        "C",
+        "在同一行寻找 RNA 证据",
+        "右侧是匹配区域的差异表达概况。比如 H3.a 行两端都有变化，但两边的总数不能说明是同一批基因。",
+        [
+          56,
+          0,
+          44,
+          100
+        ]
+      ],
+      [
+        "B",
+        "最后读中间的交集和相关性",
+        "39 次区域比较中，32 次没有检出重叠，只有 3 次有足够的交集用于计算变化量相关。注意区分无重叠和相关系数为零。",
+        [
+          45,
+          0,
+          11,
+          100
+        ]
+      ]
+    ],
+    "omissions": [
+      "看不到哪些区域出现较多甲基化变化，也很难判断小交集是否源于一侧名单太短。",
+      "只有启动子差异，无法判断转录层是否同步。",
+      "只对照两张条形图，很容易把两侧同时有变化误读成逐基因对应。"
+    ],
+    "lesson": "保留无交集行和无法计算的标记。两侧的全部散点缩略图可移入补图，主图把行名与比较方向放大。",
+    "need": "患者与区域配对表、甲基化和表达差异表、基因交集及可计算的相关系数",
+    "limit": "有限重叠描述的是当前检测范围和阈值下的结果，不排除其他调控关系。",
+    "basis": "作者用匹配的肿瘤区域对照 RRBS 启动子甲基化与 RNA-seq。39 次区域比较来自 9 位患者。",
+    "refs": [
+      [
+        "全文与方法",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13874436/"
+      ],
+      [
+        "PubMed · 43193526",
+        "https://pubmed.ncbi.nlm.nih.gov/43193526/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc13820704",
+    "batchId": "R1-04",
+    "topic": "跨数据验证",
+    "q": "两类细胞各有一张热图，怎样说明它们之间有什么联系？",
+    "bulk": "b–e、f 的表达端",
+    "sample": "人源 · 抑郁症相关研究中的内皮细胞和周细胞，另有人血清及小鼠读数",
+    "tags": [
+      "热图",
+      "相关性",
+      "通路富集",
+      "多组学",
+      "示意图"
+    ],
+    "route": "标出两处取样 → 分别展示两类细胞 → 比对暴露路线 → 跨层关联 → 干预复核",
+    "finding": "读 a 把处理来源和受体细胞分开，再看 b–f。从 j 开始换到干预验证，m 开始又换到血清读数。每次换材料都应重新标注。",
+    "steps": [
+      [
+        "a",
+        "先画清谁接受了什么材料",
+        "内皮细胞接触不同来源的血清，再把内皮细胞分泌物用于周细胞。时间线标出两处转录组取样。",
+        [
+          0,
+          0,
+          100,
+          12
+        ]
+      ],
+      [
+        "b–e",
+        "每张热图都交代细胞身份",
+        "b、c 展示内皮细胞的功能富集与基质相关基因。d 换到周细胞。e 对比的是周细胞直接接触血清和接触内皮分泌物两种路径，交集标出 COL1A1 和 TGFB1。",
+        [
+          0,
+          12,
+          100,
+          28
+        ]
+      ],
+      [
+        "f–i",
+        "把关联与具体读数分开",
+        "f 把周细胞基因变化与分泌蛋白相关起来，只显示筛选后的连线。g 画出假设，h 与 i 分别展示蛋白与转录读数。",
+        [
+          0,
+          40,
+          100,
+          18
+        ]
+      ],
+      [
+        "j–l",
+        "用干预结果限制结论",
+        "先看 k 确认干预效果，再读 l。作者报告 CXCL8 一项为 P = 0.078，不能写成该项已显著下降。",
+        [
+          0,
+          58,
+          100,
+          20
+        ]
+      ],
+      [
+        "m–q",
+        "标清再次转换的数据来源",
+        "m 转到小鼠，n–q 展示人血清与症状或诊断分组的关系。它们提供研究背景，无法替代前面的细胞证据。",
+        [
+          0,
+          78,
+          100,
+          22
+        ]
+      ]
+    ],
+    "omissions": [
+      "两张红蓝热图可能被误读成同一批细胞的前后测量。",
+      "会失去两种暴露路径的比较，无法解释为何要追踪这些基因。",
+      "热图与候选分子之间缺少连接，选定 IL-8 的理由不清楚。",
+      "会把相关性与功能支持混在一起。",
+      "减少跨材料的背景信息。若图题只谈细胞层面的信号传递，这组适合另排。"
+    ],
+    "lesson": "保留 a 和 c–e，缩小功能概览，将血清分层与分类曲线独立成图。",
+    "need": "细胞与材料来源、两组表达矩阵、分泌蛋白丰度、相关性及干预读数",
+    "limit": "分泌物与转录信号的相关性不足以证明唯一的跨细胞传递机制。",
+    "basis": "人源内皮细胞和周细胞分别做转录组分析。此处将 b–e 和 f 的表达端列为主要 bulk 证据。后面的单分子读数、干预及跨物种测量另列。",
+    "refs": [
+      [
+        "全文与方法",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13820704/"
+      ],
+      [
+        "PubMed · 43113639",
+        "https://pubmed.ncbi.nlm.nih.gov/43113639/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc13832515",
+    "batchId": "R1-09",
+    "topic": "候选筛选",
+    "q": "在十几种皮肤状态中挑候选，为什么先讲评分再画热图？",
+    "bulk": "B–E",
+    "sample": "人源 · 19 种皮肤状态，覆盖 478 份组织 RNA-seq 数据",
+    "tags": [
+      "热图",
+      "箱线图",
+      "长非编码RNA",
+      "评分"
+    ],
+    "route": "定义评分 → 对照总体分布 → 跨疾病热图 → 代表基因分布",
+    "finding": "先解释“特异”如何定义，再看它在全体基因中是否常见。全局热图给出比较背景，局部箱线图让读者检查代表基因的分布。",
+    "steps": [
+      [
+        "A",
+        "把筛选规则放在名单前面",
+        "先在每种皮肤状态内概括表达，再计算疾病特异性分数 DS。图示从分布较广到集中在某种状态，分数由 0 向 1 增大。",
+        [
+          0,
+          0,
+          100,
+          20
+        ]
+      ],
+      [
+        "B",
+        "给分数找一个参照分布",
+        "比较长非编码 RNA 与蛋白编码基因的 DS 分布。曲线在右侧的差异说明高分现象出现得有多普遍。",
+        [
+          0,
+          20,
+          35,
+          28
+        ]
+      ],
+      [
+        "C",
+        "保留其他疾病作为参照",
+        "沿列顶颜色看皮肤状态，再顺着虚线分别找到瘢痕疙瘩和鳞状细胞癌相关区块。缩放后的颜色适合看相对模式。",
+        [
+          35,
+          20,
+          65,
+          54
+        ]
+      ],
+      [
+        "D–E",
+        "回到具体样本的表达范围",
+        "D 看瘢痕疙瘩的代表基因，E 看鳞状细胞癌相关基因。比较每格的中位数和分布宽度，各格纵轴尺度不同。",
+        [
+          0,
+          48,
+          35,
+          26
+        ]
+      ]
+    ],
+    "omissions": [
+      "无法判断候选靠高表达入选，还是靠分布集中入选。",
+      "读者只有一条人为选择的阈值，看不到候选在总体中的位置。",
+      "只留下病例与健康对照的箱线图，无法支撑相对其他皮肤状态的特异性。",
+      "看不到缩放热图背后的个体离散程度与实际表达范围。"
+    ],
+    "lesson": "优先保留 A、C 和一个代表基因。需要强调某类 RNA 整体更具特异性时，B 也要保留。",
+    "need": "状态标签、疾病特异性评分、基因类型及逐样本表达量",
+    "limit": "这些图支持当前样本集合中的表达特异性，不能直接确定诊断性能或细胞来源。",
+    "basis": "研究整合 19 种皮肤状态下的 478 份 RNA-seq 数据。Fig. 2 讨论组织表达，后文另外使用单细胞参照。",
+    "refs": [
+      [
+        "全文与方法",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13832515/"
+      ],
+      [
+        "PubMed · 43135753",
+        "https://pubmed.ncbi.nlm.nih.gov/43135753/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc13834705",
+    "batchId": "R1-12",
+    "topic": "时间变化",
+    "q": "早期差异基因少，是反应弱，还是反应出现得更晚？",
+    "bulk": "A–C",
+    "sample": "小鼠 · 骨髓来源巨噬细胞，短暂与持续刺激，4 和 24 小时",
+    "tags": [
+      "火山图",
+      "散点图",
+      "通路富集",
+      "时间比较"
+    ],
+    "route": "条件与时间矩阵 → 逐基因效应量对照 → 分类汇总",
+    "finding": "把火山图当作入口。下面的效应量散点才把两个条件的同一个基因直接配在一起，帮助读者区分方向和幅度。",
+    "steps": [
+      [
+        "A",
+        "横向比条件，纵向比时间",
+        "左列为短暂刺激与对照比较，右列为持续刺激与对照比较。上排 4 小时，下排 24 小时。左上到左下，过阈值的基因数明显增加。",
+        [
+          0,
+          0,
+          100,
+          50
+        ]
+      ],
+      [
+        "B",
+        "让同一个基因在两种条件下相遇",
+        "横轴持续、纵轴短暂。看红色上调基因拟合斜率从约 0.45 到 0.83，后期更接近对角线。蓝色下调基因仍有幅度差异。",
+        [
+          0,
+          50,
+          35,
+          50
+        ]
+      ],
+      [
+        "C",
+        "从效应幅度回到功能类别",
+        "先看持续刺激下的上调与下调基因分别富集哪些功能，再看条末标记的比例。比例按作者的比较标准计算，条长编码富集显著性。",
+        [
+          35,
+          50,
+          65,
+          50
+        ]
+      ]
+    ],
+    "omissions": [
+      "看不到每个时间点、每个条件的独立比较以及筛选门槛。",
+      "只数显著基因，无法分辨同向但幅度较小与完全不同的响应。",
+      "无法判断哪些功能类别中的成员更常表现出相似幅度。"
+    ],
+    "lesson": "如果主图只能放两格，优先保留 B 与 C，四张完整火山图可作为补充，主文仍须写明参照和时间。",
+    "need": "各时间与条件的效应量、显著性及配对的基因标识、功能富集表",
+    "limit": "两个时间点提示后期幅度更接近。它们不足以定位响应起点、峰值，或证明两种条件等效。",
+    "basis": "小鼠骨髓来源巨噬细胞。原文声明数据为 bulk RNA-seq，GEO 为 GSE322520。表达分析只有两个时间点。",
+    "refs": [
+      [
+        "全文与方法",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834705/"
+      ],
+      [
+        "PubMed · 43141193",
+        "https://pubmed.ncbi.nlm.nih.gov/43141193/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc13814807",
+    "batchId": "R1-13",
+    "topic": "多组比较",
+    "q": "一张终点火山图，会漏掉哪些中间状态？",
+    "bulk": "a–e",
+    "sample": "小鼠 · B16 黑色素瘤细胞，多个有序条件及各组重复",
+    "tags": [
+      "PCA",
+      "热图",
+      "火山图",
+      "多组比较"
+    ],
+    "route": "单样本 PCA → 按组排序的热图 → 同参照差异计数 → 代表对比",
+    "finding": "固定各组顺序，一边看总体表达模式，一边看每个重复的位置。端点比较可以解释最远两组，不能概括整个梯度。",
+    "steps": [
+      [
+        "a",
+        "先看完整梯度",
+        "每列是一个条件的平均表达，按基因逐行标准化。图中 6,598 个基因至少在一组成对比较中入选。先找主要在中间组变化的色块。",
+        [
+          0,
+          0,
+          47,
+          57
+        ]
+      ],
+      [
+        "b–c",
+        "把单一对比放回多组背景",
+        "b 只呈现 0 对 1000 的对比。c 以 0 为共同参照，分别汇总各组上调和下调数量。不同组的数量变化未必单调。",
+        [
+          47,
+          0,
+          53,
+          57
+        ]
+      ],
+      [
+        "d–e",
+        "重新展示每个重复",
+        "d 用样本间距离显示相似性，e 用 PCA 展开组间位置。图上连线帮助追踪组别顺序，不能当作同一细胞的运动轨迹。",
+        [
+          0,
+          57,
+          100,
+          43
+        ]
+      ]
+    ],
+    "omissions": [
+      "无法看到端点相近、但中间明显偏离的表达模式。",
+      "从全局热图看不出每次比较的方向和筛选规模，也不知道端点选择的含义。",
+      "组均值掩盖组内离散，读者无法检查重复是否支持这些状态。"
+    ],
+    "lesson": "若主要问题是中间状态，把 e 提到前面并保留 a。终点火山图 b 可以移到补图。",
+    "need": "条件顺序、样本表达矩阵、各组相对同一参照的差异表",
+    "limit": "这组图描述不同状态的表达变化，不能仅凭 PCA 连线推出时间轨迹或因果顺序。",
+    "basis": "B16 小鼠黑色素瘤细胞。热图使用每组 3 个重复的均值，样本距离图和 PCA 展示单个样本。梯度分组不等于时间追踪。",
+    "refs": [
+      [
+        "全文与方法",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814807/"
+      ],
+      [
+        "PubMed · 43116698",
+        "https://pubmed.ncbi.nlm.nih.gov/43116698/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc13869781",
+    "batchId": "R1-10",
+    "topic": "通路发现",
+    "q": "做完火山图和两张富集图，为什么最后还要放热图？",
+    "bulk": "A–C、D 的样本表达",
+    "sample": "小鼠 · 分选的移植物浸润 T 细胞，WT 4 份、KO 5 份",
+    "tags": [
+      "火山图",
+      "通路富集",
+      "气泡图",
+      "热图",
+      "单细胞对照"
+    ],
+    "route": "比较方向 → 富集主题 → 交集规则 → 分功能的逐样本热图",
+    "finding": "前面两张富集图把很多基因概括成几个词。最后一格把跨数据选出的基因放回逐个样本，展示同方向变化是否普遍。",
+    "steps": [
+      [
+        "A",
+        "先锁定比较方向",
+        "火山图比较 KO 与 WT。看左侧的下调基因，记住它们在后续 GO 分析中是输入名单。",
+        [
+          0,
+          0,
+          45,
+          53
+        ]
+      ],
+      [
+        "B–C",
+        "两个数据库给出两种视角",
+        "B 是下调基因的 GO 气泡图，横轴为基因比例。C 是 KEGG 条形图，注意轴上基因数量及方向。两格都从表达结果出发。",
+        [
+          45,
+          0,
+          55,
+          53
+        ]
+      ],
+      [
+        "D",
+        "按功能分块，回到九个样本",
+        "左侧色条组织功能，右侧每列是一个 WT 或 KO 样本。基因来自 bulk 与单细胞两次比较中共同下调的集合。读同一行内的个体差异。",
+        [
+          45,
+          53,
+          55,
+          47
+        ]
+      ]
+    ],
+    "omissions": [
+      "看不到上调与下调的总体关系，也无法追溯富集名单。",
+      "缺少功能解释。如果篇幅有限，可保留最贴近研究问题的一张，将另一张完整结果放补图。",
+      "只剩抽象通路和交集名单，失去判断结果是否集中在个别样本的机会。"
+    ],
+    "lesson": "把共用的入选条件写到 D 上方，直接标明两份数据分别比较什么。若版面紧张，合并 B 和 C 的解释。",
+    "need": "差异表、GO 与 KEGG 富集、单细胞候选集及 bulk 逐样本表达",
+    "limit": "两种实验的比较条件和细胞总体不同，重叠支持方向相似，无法据此断定它们是同一种作用。",
+    "basis": "移植物浸润 T 细胞分选后进行 bulk RNA-seq，WT 4 份、KO 5 份。D 的入选还参考另一种条件下的单细胞表达比较。",
+    "refs": [
+      [
+        "全文与方法",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13869781/"
+      ],
+      [
+        "PubMed · 43187619",
+        "https://pubmed.ncbi.nlm.nih.gov/43187619/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc13808878",
+    "batchId": "R1-14",
+    "topic": "细胞来源",
+    "q": "同一张图里，为什么需要两次交代取样设计？",
+    "bulk": "D、E",
+    "sample": "小鼠 · 环境颗粒暴露后的肺巨噬细胞，分选后测序",
+    "tags": [
+      "示意图",
+      "流式细胞术",
+      "通路富集",
+      "IPA"
+    ],
+    "route": "组织背景 → 重新标明测序样本 → 两组各对共同参照 → 比较可比的效应",
+    "finding": "上半部回答颗粒分布在哪里，下半部回答特定细胞的表达如何变化。两次读数的材料与时间范围不同，中间的取样示意图最值得保留。",
+    "steps": [
+      [
+        "A–B",
+        "用组织读数明确背景",
+        "A 交代观察部位和时间，B 展开不同组织的流式检测与定量。先看最左侧的肺，再看其他组织。这里的纵轴不是转录本表达量。",
+        [
+          0,
+          0,
+          100,
+          46
+        ]
+      ],
+      [
+        "C",
+        "在换材料时重画一次流程",
+        "C 重新交代取样，明确一周后分选肺巨噬细胞再做 RNA 测序。上面的多个时间点没有全部进入下方转录组比较。",
+        [
+          0,
+          46,
+          100,
+          15
+        ]
+      ],
+      [
+        "D–E",
+        "同一参照下并列两组通路结果",
+        "D、E 是不同粒径组各自相对对照的 IPA 结果。先读每张图的横轴范围和零点，再找共同条目。两边色标范围也不同。",
+        [
+          0,
+          61,
+          100,
+          39
+        ]
+      ]
+    ],
+    "omissions": [
+      "失去选择肺部细胞作为后续研究对象的背景证据。",
+      "容易把 D、E 错当成多个器官的组织 RNA-seq 或一整条时间序列。",
+      "单侧结果无法显示不同条件下的共同主题与差别。"
+    ],
+    "lesson": "主图保留 C 和 D–E。若只讲细胞表达，B 可收窄到肺部读数，其他器官作为补充。",
+    "need": "取样时间、组织检测结果、细胞分选来源及各组的通路分析",
+    "limit": "两个相对对照的分析没有直接检验两种粒径的差异。通路推断也不能替代细胞功能测量。",
+    "basis": "图注 A、B 为颗粒检测，C 说明细胞分选及转录组来源。正文明确分选后的肺巨噬细胞采用 bulk RNA-seq。",
+    "refs": [
+      [
+        "全文与方法",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808878/"
+      ],
+      [
+        "PubMed · 43116705",
+        "https://pubmed.ncbi.nlm.nih.gov/43116705/"
+      ]
+    ]
+  }
+]);
+Object.assign(REGIONS,{
+  "pmc13855906": {
+    "h–i": [
+      [
+        43,
+        55,
+        38,
+        24
+      ],
+      [
+        81,
+        55,
+        19,
+        29
+      ]
+    ]
+  },
+  "pmc13882068": {
+    "b 下": [
+      [
+        31,
+        37,
+        69,
+        32
+      ],
+      [
+        76,
+        69,
+        24,
+        31
+      ]
+    ]
+  },
+  "pmc13832515": {
+    "D–E": [
+      [
+        0,
+        48,
+        35,
+        26
+      ],
+      [
+        0,
+        74,
+        100,
+        26
+      ]
+    ]
+  },
+  "pmc13869781": {
+    "B–C": [
+      [
+        45,
+        0,
+        55,
+        53
+      ],
+      [
+        0,
+        53,
+        45,
+        47
+      ]
+    ]
+  }
+});
+
+// R2 · 15 篇，保留原图与逐步解读的面板对应关系
+Object.assign(PAPERS,{
+  "pmc11252308": {
+    "id": "pmc11252308",
+    "title": "Immunomic longitudinal profiling of the NeoPembrOv trial identifies drivers of immunoresistance in high-grade ovarian carcinoma",
+    "author": "Le Saux",
+    "year": 2024,
+    "date": "2024-07-16",
+    "doi": "10.1038/s41467-024-47000-5",
+    "pmc": "PMC11252308",
+    "pmid": "39013886",
+    "journal": "Nature Communications",
+    "short": "Nat Commun",
+    "family": "Nature",
+    "fig": 1,
+    "anchor": "Fig1",
+    "lic": "by",
+    "width": 647,
+    "height": 993,
+    "src": "figures/pmc11252308.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11252308.1/41467_2024_47000_Fig1_HTML.jpg",
+    "palette": [
+      "#b6aad2",
+      "#f2ab97",
+      "#fce0dc",
+      "#71c9dd",
+      "#736caf"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11252308/#Fig1"
+  },
+  "pmc8326195": {
+    "id": "pmc8326195",
+    "title": "Network analysis identifies DAPK3 as a potential biomarker for lymphatic invasion and colon adenocarcinoma prognosis",
+    "author": "Chen",
+    "year": 2021,
+    "date": "2021-07-09",
+    "doi": "10.1016/j.isci.2021.102831",
+    "pmc": "PMC8326195",
+    "pmid": "34368650",
+    "journal": "iScience",
+    "short": "iScience",
+    "family": "Cell",
+    "fig": 4,
+    "anchor": "fig4",
+    "lic": "by-nc-nd",
+    "width": 736,
+    "height": 1291,
+    "src": "figures/pmc8326195.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8326195.1/gr4.jpg",
+    "palette": [
+      "#eecaca",
+      "#bda1a0",
+      "#7d65bd",
+      "#4028b4",
+      "#4e416c"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8326195/#fig4"
+  },
+  "pmc13573676": {
+    "id": "pmc13573676",
+    "title": "Uninflamed colonic tissue harbors humoral activity linked to anti-TNF therapy non-response in ulcerative colitis",
+    "author": "Walaas",
+    "year": 2026,
+    "date": "2026-09-08",
+    "doi": "10.1016/j.isci.2026.117408",
+    "pmc": "PMC13573676",
+    "pmid": "42741376",
+    "journal": "iScience",
+    "short": "iScience",
+    "family": "Cell",
+    "fig": 5,
+    "anchor": "fig5",
+    "lic": "by",
+    "width": 1600,
+    "height": 1910,
+    "src": "figures/pmc13573676.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13573676.1/gr5.webp",
+    "palette": [
+      "#a7d055",
+      "#fdd92d",
+      "#f0494b",
+      "#8d9fcb",
+      "#f5a1a4"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13573676/#fig5"
+  },
+  "pmc10545679": {
+    "id": "pmc10545679",
+    "title": "Multifaceted analysis of cross-tissue transcriptomes reveals phenotype–endotype associations in atopic dermatitis",
+    "author": "Sekita",
+    "year": 2023,
+    "date": "2023-10-02",
+    "doi": "10.1038/s41467-023-41857-8",
+    "pmc": "PMC10545679",
+    "pmid": "37783685",
+    "journal": "Nature Communications",
+    "short": "Nat Commun",
+    "family": "Nature",
+    "fig": 8,
+    "anchor": "Fig8",
+    "lic": "by",
+    "width": 726,
+    "height": 1020,
+    "src": "figures/pmc10545679.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10545679.1/41467_2023_41857_Fig8_HTML.jpg",
+    "palette": [
+      "#bdd7ee",
+      "#ffad19",
+      "#b36ab1",
+      "#b45b4b",
+      "#8facbc"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545679/#Fig8"
+  },
+  "pmc6978526": {
+    "id": "pmc6978526",
+    "title": "Dissecting transcriptomic signatures of neuronal differentiation and maturation using iPSCs",
+    "author": "Burke",
+    "year": 2020,
+    "date": "2020-01-23",
+    "doi": "10.1038/s41467-019-14266-z",
+    "pmc": "PMC6978526",
+    "pmid": "31974374",
+    "journal": "Nature Communications",
+    "short": "Nat Commun",
+    "family": "Nature",
+    "fig": 2,
+    "anchor": "Fig2",
+    "lic": "by",
+    "width": 799,
+    "height": 341,
+    "src": "figures/pmc6978526.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6978526.1/41467_2019_14266_Fig2_HTML.jpg",
+    "palette": [
+      "#fcfaca",
+      "#a7d6a0",
+      "#e42b88",
+      "#3486be",
+      "#757752"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6978526/#Fig2"
+  },
+  "pmc12513425": {
+    "id": "pmc12513425",
+    "title": "Functional recovery of islet β cells in human type 2 diabetes: Transcriptome signatures unveil therapeutic approaches",
+    "author": "Suleiman",
+    "year": 2025,
+    "date": "2025-10-10",
+    "doi": "10.1126/sciadv.ads2905",
+    "pmc": "PMC12513425",
+    "pmid": "41071888",
+    "journal": "Science Advances",
+    "short": "Sci Adv",
+    "family": "Science",
+    "fig": 3,
+    "anchor": "F3",
+    "lic": "by-nc",
+    "width": 800,
+    "height": 384,
+    "src": "figures/pmc12513425.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12513425.1/sciadv.ads2905-f3.jpg",
+    "palette": [
+      "#a1cfb3",
+      "#f7abab",
+      "#f8e6dc",
+      "#e9625e",
+      "#9a9778"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12513425/#F3"
+  },
+  "pmc12223067": {
+    "id": "pmc12223067",
+    "title": "Deep molecular profiling of synovial biopsies in the STRAP trial identifies signatures predictive of treatment response to biologic therapies in rheumatoid arthritis",
+    "author": "Lewis",
+    "year": 2025,
+    "date": "2025-07-02",
+    "doi": "10.1038/s41467-025-60987-9",
+    "pmc": "PMC12223067",
+    "pmid": "40603860",
+    "journal": "Nature Communications",
+    "short": "Nat Commun",
+    "family": "Nature",
+    "fig": 1,
+    "anchor": "Fig1",
+    "lic": "by",
+    "width": 797,
+    "height": 827,
+    "src": "figures/pmc12223067.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12223067.1/41467_2025_60987_Fig1_HTML.jpg",
+    "palette": [
+      "#0000fc",
+      "#781b0c",
+      "#e70f04",
+      "#f74342",
+      "#fd8e87"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12223067/#Fig1"
+  },
+  "pmc12756580": {
+    "id": "pmc12756580",
+    "title": "Splicing across adipocyte differentiation is highly dynamic and impacted by the metabolic phenotype",
+    "author": "Farris",
+    "year": 2025,
+    "date": "2025-11-26",
+    "doi": "10.1016/j.isci.2025.114119",
+    "pmc": "PMC12756580",
+    "pmid": "41488358",
+    "journal": "iScience",
+    "short": "iScience",
+    "family": "Cell",
+    "fig": 1,
+    "anchor": "fig1",
+    "lic": "by-nc-nd",
+    "width": 748,
+    "height": 633,
+    "src": "figures/pmc12756580.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12756580.1/gr1.jpg",
+    "palette": [
+      "#c500c1",
+      "#3488b7",
+      "#fa729a",
+      "#acc0ff",
+      "#b5496b"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12756580/#fig1"
+  },
+  "pmc13826996": {
+    "id": "pmc13826996",
+    "title": "CXCL14 orchestrates astrocyte-microglia cross-talk to promote amyloid plaque clearance in Alzheimer’s disease",
+    "author": "Pathoulas",
+    "year": 2026,
+    "date": "2026-12-02",
+    "doi": "10.1126/sciadv.aeg6821",
+    "pmc": "PMC13826996",
+    "pmid": "43124189",
+    "journal": "Science Advances",
+    "short": "Sci Adv",
+    "family": "Science",
+    "fig": 4,
+    "anchor": "F4",
+    "lic": "by-nc",
+    "width": 1600,
+    "height": 1682,
+    "src": "figures/pmc13826996.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13826996.1/sciadv.aeg6821-f4.webp",
+    "palette": [
+      "#f8f70f",
+      "#2b9399",
+      "#1a10bc",
+      "#36d868",
+      "#fcf7b2"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13826996/#F4"
+  },
+  "pmc13882990": {
+    "id": "pmc13882990",
+    "title": "iPS-MSC-derived small extracellular vesicles suppress inflammation in acute liver failure through miR-181d-5p",
+    "author": "Shi",
+    "year": 2026,
+    "date": "2026-12-09",
+    "doi": "10.1016/j.isci.2026.118455",
+    "pmc": "PMC13882990",
+    "pmid": "43214344",
+    "journal": "iScience",
+    "short": "iScience",
+    "family": "Cell",
+    "fig": 3,
+    "anchor": "fig3",
+    "lic": "by-nc",
+    "width": 1600,
+    "height": 2197,
+    "src": "figures/pmc13882990.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882990.1/gr3.webp",
+    "palette": [
+      "#6c9ed4",
+      "#ffa301",
+      "#af7ebe",
+      "#874596",
+      "#f3f8db"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13882990/#fig3"
+  },
+  "pmc13039344": {
+    "id": "pmc13039344",
+    "title": "NAD+ controls circadian rhythmicity during cardiac aging",
+    "author": "Carpenter",
+    "year": 2026,
+    "date": "2026-03-11",
+    "doi": "10.1038/s42003-026-09818-1",
+    "pmc": "PMC13039344",
+    "pmid": "41813966",
+    "journal": "Communications Biology",
+    "short": "Commun Biol",
+    "family": "Nature",
+    "fig": 3,
+    "anchor": "Fig3",
+    "lic": "by",
+    "width": 682,
+    "height": 745,
+    "src": "figures/pmc13039344.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13039344.1/42003_2026_9818_Fig3_HTML.jpg",
+    "palette": [
+      "#fedf22",
+      "#d0baa5",
+      "#009d4e",
+      "#0fa1da",
+      "#6468a7"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13039344/#Fig3"
+  },
+  "pmc9065075": {
+    "id": "pmc9065075",
+    "title": "Dietary intervention improves health metrics and life expectancy of the genetically obese Titan mouse",
+    "author": "Müller-Eigner",
+    "year": 2022,
+    "date": "2022-05-03",
+    "doi": "10.1038/s42003-022-03339-3",
+    "pmc": "PMC9065075",
+    "pmid": "35505192",
+    "journal": "Communications Biology",
+    "short": "Commun Biol",
+    "family": "Nature",
+    "fig": 5,
+    "anchor": "Fig5",
+    "lic": "by",
+    "width": 796,
+    "height": 642,
+    "src": "figures/pmc9065075.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9065075.1/42003_2022_3339_Fig5_HTML.jpg",
+    "palette": [
+      "#f28119",
+      "#497abc",
+      "#fdddc4",
+      "#92926e",
+      "#c4c247"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9065075/#Fig5"
+  },
+  "pmc7968847": {
+    "id": "pmc7968847",
+    "title": "Breast cancer–secreted factors perturb murine bone growth in regions prone to metastasis",
+    "author": "Chiou",
+    "year": 2021,
+    "date": "2021-03-17",
+    "doi": "10.1126/sciadv.abf2283",
+    "pmc": "PMC7968847",
+    "pmid": "33731354",
+    "journal": "Science Advances",
+    "short": "Sci Adv",
+    "family": "Science",
+    "fig": 1,
+    "anchor": "F1",
+    "lic": "by-nc",
+    "width": 306,
+    "height": 440,
+    "src": "figures/pmc7968847.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7968847.1/abf2283-F1.jpg",
+    "palette": [
+      "#c0899e",
+      "#84445c",
+      "#ff0407",
+      "#ffe5c3",
+      "#dda6ff"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7968847/#F1"
+  },
+  "pmc12396305": {
+    "id": "pmc12396305",
+    "title": "Gene expression dynamics before and after zygotic gene activation in Drosophila early embryogenesis",
+    "author": "Na",
+    "year": 2025,
+    "date": "2025-08-07",
+    "doi": "10.1016/j.isci.2025.113272",
+    "pmc": "PMC12396305",
+    "pmid": "40894916",
+    "journal": "iScience",
+    "short": "iScience",
+    "family": "Cell",
+    "fig": 2,
+    "anchor": "fig2",
+    "lic": "by",
+    "width": 728,
+    "height": 857,
+    "src": "figures/pmc12396305.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12396305.1/gr2.jpg",
+    "palette": [
+      "#dfbd9a",
+      "#afdaea",
+      "#fbe4d6",
+      "#660822",
+      "#1b325e"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12396305/#fig2"
+  },
+  "pmc11063075": {
+    "id": "pmc11063075",
+    "title": "The impact of exercise on gene regulation in association with complex trait genetics",
+    "author": "Vetr",
+    "year": 2024,
+    "date": "2024-05-01",
+    "doi": "10.1038/s41467-024-45966-w",
+    "pmc": "PMC11063075",
+    "pmid": "38693125",
+    "journal": "Nature Communications",
+    "short": "Nat Commun",
+    "family": "Nature",
+    "fig": 1,
+    "anchor": "Fig1",
+    "lic": "by",
+    "width": 800,
+    "height": 654,
+    "src": "figures/pmc11063075.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11063075.1/41467_2024_45966_Fig1_HTML.jpg",
+    "palette": [
+      "#025939",
+      "#8c5220",
+      "#d92c04",
+      "#f28b2f",
+      "#67406f"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11063075/#Fig1"
+  }
+});
+STORIES.push(...[
+  {
+    "id": "pmc11252308",
+    "batchId": "R2-01",
+    "topic": "多组比较",
+    "q": "把治疗前后的热图分开画，读者还能认出同一位患者吗？",
+    "bulk": "A–C",
+    "sample": "人源 · 高级别浆液性癌 · 治疗前后配对 × 治疗组",
+    "tags": [
+      "热图",
+      "配对比较",
+      "通路富集"
+    ],
+    "route": "配对样本表 → 同序热图 → 代表评分的配对线 → 按方向并排富集",
+    "finding": "作者先固定患者顺序，再用连线把每个人的变化画出来。最后才汇总两组上调和下调的功能，让人既看到总体方向，也能找到反例。",
+    "steps": [
+      [
+        "A",
+        "先定患者顺序，后读颜色",
+        "先按治疗组分块。每组内按治疗前 PTPRC（CD45）表达升序排列，治疗后沿用同一顺序。对照两个色块的相同列位，就能追踪同一个人。",
+        [
+          0,
+          0,
+          85,
+          44
+        ]
+      ],
+      [
+        "B",
+        "检查总体趋势下的个体差异",
+        "沿虚线追踪每对样本，比较 CD8 T 细胞评分和 CD8B/FOXP3 比值。图中的星号来自各组内部的配对检验，图注报告未经多重校正的 P 值。",
+        [
+          0,
+          44,
+          93,
+          26
+        ]
+      ],
+      [
+        "C",
+        "把治疗组与上下调方向同时固定",
+        "左右仍为两个治疗组，上排看上调基因，下排看下调基因。蓝字提示两侧共同条目，红字标出在联合组入选的条目。先核对筛选门槛，再读气泡大小。",
+        [
+          0,
+          71,
+          100,
+          29
+        ]
+      ]
+    ],
+    "omissions": [
+      "若前后各自聚类，同一列可能换了患者，色块变化就无法按个体解释。",
+      "热图有整体色差，但读者无法直观看见多少人的指标同向变化。",
+      "几个选中的免疫指标会替代全局证据，读者看不到下调过程是否也相似。"
+    ],
+    "lesson": "只够放两格时，保留 A 的配对顺序和 B 的个体线。若图题写两组变化幅度不同，再给出组别与时间交互效应及区间。",
+    "need": "配对样本编号、取材时点、治疗组、表达矩阵、免疫评分与富集结果",
+    "limit": "只有一组显著，不能据此断定两组变化量有显著差异。细胞评分也不能直接当作实测细胞计数。",
+    "basis": "A–C · 配对肿瘤组织 RNA-seq 及其衍生评分与富集。NeoPembrOv 试验的高级别浆液性癌组织。比较诊断时和间歇性减瘤术时的配对肿瘤。B 中单用新辅助化疗组有 21 对，化疗联合帕博利珠单抗组有 31 对。此处用的是 bulk RNA-seq 可配对样本。",
+    "refs": [
+      [
+        "PubMed · 39013886",
+        "https://pubmed.ncbi.nlm.nih.gov/39013886/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc8326195",
+    "batchId": "R2-02",
+    "topic": "候选筛选",
+    "q": "选中了一个共表达模块，怎样交代为什么还要筛基因？",
+    "bulk": "A–B",
+    "sample": "人源 · 结肠腺癌 · 模块成员度与淋巴侵犯关联",
+    "tags": [
+      "WGCNA",
+      "散点图",
+      "共表达",
+      "相关性"
+    ],
+    "route": "模块–性状依据 → 模块规模及 GS 方向 → MM 与 GS 散点 → 标注筛选阈值与候选名单",
+    "finding": "先读 A 的模块汇总，再读 B 的基因散点。两格之间最重要的变化是每个点代表谁。B 中每个点代表一个基因，不能把散点数当成患者数。",
+    "steps": [
+      [
+        "A",
+        "用一行交代候选范围",
+        "在 darkred 行读出 151 个基因，79.47% 的 GS 为正。这一行还列出模块内 GS 与 MM 的相关系数 0.288。注意它与上一张图的模块–性状相关系数含义不同。",
+        [
+          0,
+          0,
+          100,
+          26
+        ]
+      ],
+      [
+        "B · darkred",
+        "带着两个问题看同一个点",
+        "看左下角，横轴 MM 表示基因与模块特征基因的相关程度，纵轴 GS 衡量基因与淋巴侵犯的关联。越靠右只能说明越能代表模块，还要沿纵轴读临床关联。",
+        [
+          6,
+          81,
+          32,
+          19
+        ]
+      ],
+      [
+        "B · 对照",
+        "保留一张反方向的散点图",
+        "把左下 darkred 与右下 darkgreen 对照。后者拟合线向下。A 的底色沿用作者对 GS 正负占比的标记，读斜率仍要看散点和相关系数。",
+        [
+          6,
+          81,
+          32,
+          19
+        ]
+      ]
+    ],
+    "omissions": [
+      "只有一组散点图时，读者很难比较不同模块的规模、方向比例和总体趋势。",
+      "无法检查高成员度基因是否也与性状相关，更无法看出同一模块内的离散程度。",
+      "只展示目标模块容易让人误以为模块成员度越高，基因与性状的关联就一定越正。"
+    ],
+    "lesson": "主图保留汇总表、目标模块和一个不同方向的模块。其余小图放补图。自己画时可在散点上标出入选基因，同时报告每一步剩下几个。",
+    "need": "表达矩阵、淋巴侵犯记录、模块归属、模块成员度（MM）、基因显著性（GS）与筛选阈值",
+    "limit": "Fig. 4 没有给出唯一候选的充分依据。相关趋势不能证明某个基因驱动淋巴侵犯，也不能把相关系数大小直接当成筛选阈值。",
+    "basis": "A–B · TCGA 结肠腺癌组织 RNA-seq 构建的共表达网络。原文以 TCGA 结肠腺癌原发肿瘤的 RNA-seq 建网。Fig. 3 先看模块与淋巴侵犯等性状的关联，Fig. 4 转向模块内部的模块成员度（MM）与基因显著性（GS）。",
+    "refs": [
+      [
+        "PubMed · 34368650",
+        "https://pubmed.ncbi.nlm.nih.gov/34368650/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc13573676",
+    "batchId": "R2-03",
+    "topic": "表型关联",
+    "q": "模块关联的校正 P 值是 0.061，后面三格还能讲什么？",
+    "bulk": "A–D",
+    "sample": "人源 · 溃疡性结肠炎 · 基线组织与后续应答关联",
+    "tags": [
+      "WGCNA",
+      "UpSet",
+      "通路富集",
+      "相关性",
+      "热图"
+    ],
+    "route": "关联量和校正 P 值 → 模块功能 → 代表成员表达 → 与可能混杂的基因集求交",
+    "finding": "把“关联有多确定”和“模块里有哪些基因”分开。先公开 A 的不确定性，再用 B、C 讲组成，最后让 D 检查这批基因与炎症差异名单有多大重叠。",
+    "steps": [
+      [
+        "A",
+        "把统计强度写在最前面",
+        "先看最左侧 Response 格。若预设阈值为 0.05，这个结果没有过线。相关方向还要结合应答标签的编码，不能仅凭蓝色推断哪组表达更高。",
+        [
+          0,
+          0,
+          56,
+          14
+        ]
+      ],
+      [
+        "B",
+        "说明模块的功能组成",
+        "读免疫系统、适应性免疫与 B 细胞相关条目。横轴是基因比例，点大小表示入选基因数。这里检验的是模块功能富集，和 A 中的应答关联分属两个问题。",
+        [
+          0,
+          14,
+          46,
+          20
+        ]
+      ],
+      [
+        "C",
+        "从功能名称回到成员基因",
+        "依照底部图例辨认免疫球蛋白、细胞因子等基因类别。每个小图比较两类应答者在非炎症与炎症区域的表达摘要，线条连接的是组别摘要。",
+        [
+          0,
+          34,
+          100,
+          66
+        ]
+      ],
+      [
+        "D",
+        "用交集检验另一种解释",
+        "读下方的连接点，再读上方柱高。只在模块中的 31 个基因和三个集合共有的 3 个基因回答不同问题。这里对照的是两类应答者各自的炎症差异集合。",
+        [
+          46,
+          1,
+          54,
+          33
+        ]
+      ]
+    ],
+    "omissions": [
+      "后面的免疫富集看起来会像已经证实的疗效信号，读者无法判断起点有多稳。",
+      "没有功能概括，下一格为什么集中展示免疫基因就缺少理由。",
+      "富集词可能由少数成员主导，无法检查同类基因是否出现一致变化。",
+      "容易把模块中的全部信号解释成组织局部炎症，或反过来宣称它们都与炎症无关。"
+    ],
+    "lesson": "保留 A 和 D。若主文空间有限，C 可选代表成员，完整小图与入选标准放补图。图题用“探索性线索”限定强度。",
+    "need": "基线组织表达矩阵、应答分组、模块特征值、样本数、校正后的 P 值与炎症差异基因集",
+    "limit": "富集结果和同队列的成员表达不能补足应答关联的统计证据。该图不足以证明临床预测能力。",
+    "basis": "A–D · 结肠固有层 bulk RNA-seq，D 另对照炎症区与非炎症区。作者在非炎症区固有层做 WGCNA。图注 A 标明 n = 10，正文报告 Mediumorchid 模块与应答状态的相关系数为 −0.61，校正 P = 0.061。细胞归属的单细胞投射另见 Fig. 6。",
+    "refs": [
+      [
+        "PubMed · 42741376",
+        "https://pubmed.ncbi.nlm.nih.gov/42741376/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc10545679",
+    "batchId": "R2-04",
+    "topic": "时间变化",
+    "q": "两位患者平均表达相近，怎样让读者看到谁波动得更大？",
+    "bulk": "a、c–g",
+    "sample": "人源 · 特应性皮炎 · 随访时间特征与患者聚类",
+    "tags": [
+      "WGCNA",
+      "时间曲线",
+      "PCA",
+      "纵向随访"
+    ],
+    "route": "随访表与有效人数 → 每人时间特征 → 同坐标多次着色 → 代表轨迹与干预窗口",
+    "finding": "均值回答水平高低，相邻两次的平均绝对变化量（MAC）回答波动程度。作者把两者投到同一张患者地图上，再展示具体随访曲线。",
+    "steps": [
+      [
+        "a",
+        "先说明时间序列如何变成每人一行",
+        "从多次随访中提取均值、极值、MAC 等七种特征。图里的 30 人和可用访视数是两个分母。画自己的图时可在时间轴下加各月有效人数。",
+        [
+          0,
+          0,
+          52,
+          18
+        ]
+      ],
+      [
+        "b–c",
+        "先交代为什么分三群",
+        "b 用轮廓系数比较分群数。c 再把三种标签放进 PCA 平面。分群来自多变量的时间特征，主成分图用于展示。",
+        [
+          52,
+          0,
+          48,
+          18
+        ]
+      ],
+      [
+        "d–f",
+        "保持坐标不动，只换颜色",
+        "d 先逐列比较同一变量的均值与 MAC，特别看 pModu07、pModu09。e 改用严重度 EASI，f 改用用药史。每次寻找相同位置的同一位患者。",
+        [
+          0,
+          18,
+          100,
+          53
+        ]
+      ],
+      [
+        "g",
+        "回到真实月份查看代表患者",
+        "三列按簇排列，每列展示两名代表患者。先用下方横条找用药区间，再看疾病评分和模块轨迹。跳过缺测月份的连线不能补出当时的观测。",
+        [
+          0,
+          71,
+          100,
+          29
+        ]
+      ]
+    ],
+    "omissions": [
+      "读者无法知道 PCA 里的点代表一次访视还是一位患者，也无法识别缺访对波动估计的影响。",
+      "若直接展示三种颜色，读者无法确认组别来自临床先验还是数据分析。",
+      "患者分群失去可解释的特征，药物使用与病情也容易被混作同一变量。",
+      "摘要特征压缩了变化的先后顺序，看不出哪些指标曾经一起升降。"
+    ],
+    "lesson": "若主线是波动性，保留 d 的均值与 MAC 对照及 g 的个体轨迹，把其他着色放补图。事先说明代表病例如何选择。",
+    "need": "患者与访视编号、模块特征值、随访时间、临床评分和用药窗口",
+    "limit": "代表患者只用于解释聚类。用药与病情可能互相影响，曲线同步不等于药物引起模块变化。",
+    "basis": "a、c–g · 含外周血单个核细胞（PBMC）的模块特征，另有临床和用药数据。b 评估分群。研究对 30 位特应性皮炎患者按月随访，最长一年。正文记载 360 个时间点经质控后有 280 个可用。PBMC 的 WGCNA 模块来自 Fig. 5。图中同时整合血细胞计数、疾病严重度和用药记录。",
+    "refs": [
+      [
+        "PubMed · 37783685",
+        "https://pubmed.ncbi.nlm.nih.gov/37783685/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc6978526",
+    "batchId": "R2-05",
+    "topic": "时间变化",
+    "q": "PCA 已经排出了分化顺序，为什么还需要四组模块曲线？",
+    "bulk": "a–b",
+    "sample": "人源 · 神经分化 · 分化时间序列与外部参照",
+    "tags": [
+      "WGCNA",
+      "时间曲线",
+      "PCA"
+    ],
+    "route": "全局样本图 → 单调升降模块 → 暂时升高或下降的模块 → 代表基因",
+    "finding": "PCA 展示样本之间的距离，模块曲线展示哪些表达程序在什么时候转向。右下角先降后升的曲线尤其值得看，单独比较起点和终点会漏掉它。",
+    "steps": [
+      [
+        "a",
+        "分清样本阶段和数据来源",
+        "圆点和方块来自不同数据集。沿 PC1 看分化方向，再沿 PC2 找神经祖细胞阶段的偏离。两个轴解释的方差分别为 53.1% 和 14.5%，都不是实际时间。",
+        [
+          0,
+          0,
+          49,
+          95
+        ]
+      ],
+      [
+        "b · 上排",
+        "把样本顺序换回采样日",
+        "每条线概括一个模块。沿横轴从第 2 天读到第 77 天，左上是不同时段升高的模块，右上是随分化降低的模块。图中的间距不代表相等天数。",
+        [
+          49,
+          0,
+          51,
+          50
+        ]
+      ],
+      [
+        "b · 下排",
+        "专门留一排讲中间转折",
+        "左下模块在祖细胞阶段升高，随后下降。右下呈相反趋势。合计 11 条模块轨迹按四种形状分组，比按模块编号依次排列更容易对照。",
+        [
+          49,
+          49,
+          51,
+          51
+        ]
+      ]
+    ],
+    "omissions": [
+      "缺少全局参照，后面的曲线再整齐也无法看出样本阶段与另一个数据集是否大致对应。",
+      "只从散点位置推测表达升降，无法判断哪些模块在早期或晚期改变。",
+      "只剩单调变化，读者容易以为起点和终点足以概括分化全过程。"
+    ],
+    "lesson": "保留时间轴和一组非单调轨迹。若要主张外部复现，另放参照数据中对应模块的曲线，不能只展示两批样本的 PCA。",
+    "need": "分化时点、样本表达矩阵、外部参照、模块归属与分时点的特征值",
+    "limit": "模块特征值概括一组基因的变化。它不能说明其中每个基因都同向变化，也不能把群体测量解释成同一个细胞的命运轨迹。",
+    "basis": "a–b · 人源神经分化 bulk RNA-seq 与 CORTECON 参照。研究跟踪人 iPSC 向神经元分化的过程，部分条件与大鼠星形胶质细胞共培养，按此图人源表达归类。a 比较本研究与 CORTECON，b 展示 WGCNA 模块。模块轨迹在外部数据中的复核另见 Supplementary Fig. 8。",
+    "refs": [
+      [
+        "PubMed · 31974374",
+        "https://pubmed.ncbi.nlm.nih.gov/31974374/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc12513425",
+    "batchId": "R2-06",
+    "topic": "多组比较",
+    "q": "功能改善组的差异基因反而更少，该怎样组织两张火山图？",
+    "bulk": "A–F",
+    "sample": "人源 · 2 型糖尿病 · 培养前后 × 功能改善分组",
+    "tags": [
+      "火山图",
+      "韦恩图",
+      "功能恢复"
+    ],
+    "route": "功能分组依据 → 两组各自的前后变化 → 同向交集 → 反向交集 → 直接比较效应差",
+    "finding": "先用独立的功能读数定义改善，再展示各组的表达变化。把上调和下调拆成四种组合，比比较两张图里哪边的显著点更多更有用。",
+    "steps": [
+      [
+        "A–B",
+        "固定同一个比较方向",
+        "两张图都以各自基线为参照，图注给出 FDR 0.05。改善组有 438 个差异基因，未改善组有 1,512 个。名单大小不衡量功能改善幅度。",
+        [
+          0,
+          0,
+          39,
+          100
+        ]
+      ],
+      [
+        "C、F",
+        "先圈出同向变化",
+        "C 交集为两组共同上调的 61 个基因，F 为共同下调的 108 个。先把两组都出现的培养响应标出，再谈改善组的特征。",
+        [
+          39,
+          0,
+          30,
+          49
+        ]
+      ],
+      [
+        "D、E",
+        "再查有没有反向变化",
+        "D 对照改善组下调与未改善组上调，列出的两个集合没有交集。E 反过来比较，交集为 2。保留空交集才能看清两种方向都检查过。",
+        [
+          39,
+          49,
+          30,
+          51
+        ]
+      ]
+    ],
+    "omissions": [
+      "只看交集就没有各组的分母，也看不到效应量分布和显著性门槛。",
+      "所有发生变化的基因都可能被误列为改善相关候选。",
+      "一个不分方向的韦恩图会把同向与反向变化加在一起。"
+    ],
+    "lesson": "主图可以用一个带行列标题的 2×2 计数表替代四个韦恩图，表格之外留一格显示候选在各供体中的变化。",
+    "need": "配对胰岛样本、功能测量、各组前后表达差异、上下调名单和统一阈值",
+    "limit": "只有一组达到显著，或两份阈值名单反向重叠，仍不足以证明组别与培养条件存在交互作用。",
+    "basis": "A–F · 人胰岛培养与基线的整体 RNA-seq 差异及基因交集。原文 Fig. 2 用培养后与基线的胰岛素分泌指数之比划分改善与未改善组，Fig. 3 才比较各组培养相对基线的胰岛转录组。两组都来自 2 型糖尿病供体，未改善组并非健康参照。",
+    "refs": [
+      [
+        "PubMed · 41071888",
+        "https://pubmed.ncbi.nlm.nih.gov/41071888/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc12223067",
+    "batchId": "R2-07",
+    "topic": "表型关联",
+    "q": "三种治疗放进同一张图，怎样避免把基线差异读成治疗效果？",
+    "bulk": "a–f",
+    "sample": "人源 · 类风湿关节炎 · 分治疗组比较基线与后续应答",
+    "tags": [
+      "火山图",
+      "通路富集",
+      "既有WGCNA模块"
+    ],
+    "route": "基线取样与未来终点 → 每组一行 → 单基因效应 → 统一模块面板 → 外部验证",
+    "finding": "每一行都从治疗前活检出发，用 16 周后的应答分组。左列看单基因，右列看模块。读者可以横向核对证据，再纵向比较三组。",
+    "steps": [
+      [
+        "a、c、e",
+        "先固定三行的方向和阈值",
+        "左列横轴正向代表后来应答者在基线表达更高。逐行先找 0，再看蓝色显著点。单基因标记采用 FDR 控制，三行的样本量各自标明。",
+        [
+          0,
+          0,
+          39,
+          33
+        ]
+      ],
+      [
+        "a–b",
+        "示范一次从基因到模块的过渡",
+        "上排左边能找到 MS4A1、PAX5 等基因，右边有 B 细胞相关模块。右图纵轴给出方向和幅度，点色表示未经校正的 P 值，和左图蓝点的阈值不同。",
+        [
+          0,
+          0,
+          100,
+          33
+        ]
+      ],
+      [
+        "d、f",
+        "纵向对读时要先看标签",
+        "读后两行时始终确认治疗名称、模块名和纵轴范围。各行列出的模块和顺序不同，相同横向位置不一定是同一个模块。",
+        [
+          39,
+          34,
+          61,
+          32
+        ]
+      ]
+    ],
+    "omissions": [
+      "只剩模块名时，读者无法检查模块概括之前究竟有哪些基因贡献了差异。",
+      "相邻的两类统计量容易被当成两次独立验证，显著性的口径也被混用。",
+      "只展示最醒目的一行，读者看不到其他治疗背景下基线表达有哪些不同。"
+    ],
+    "lesson": "主图想比较相同模块时，固定右列的模块顺序和坐标范围，完整火山图可以放补图。把建网来源写进图注。",
+    "need": "基线滑膜表达矩阵、治疗分组、16 周应答标签、既有模块基因集和基因集检验结果",
+    "limit": "这张图支持基线差异与后续应答的关联。它没有直接展示治疗后表达的改变，也不足以据此比较三种药物疗效。",
+    "basis": "a–f · 治疗前滑膜组织 RNA-seq，右列用既有模块做基因集检验。STRAP 研究以第 16 周 ACR20 应答标注基线滑膜样本。依那西普、托珠单抗、利妥昔单抗组分别为 67、69、72 人。方法写明 QuSAGE 使用既有血液基因集和既有滑膜 WGCNA 模块。这里属于模块应用案例。",
+    "refs": [
+      [
+        "PubMed · 40603860",
+        "https://pubmed.ncbi.nlm.nih.gov/40603860/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc12756580",
+    "batchId": "R2-08",
+    "topic": "时间变化",
+    "q": "基因表达已经画过了，怎样说明可变剪接还值得单独占一排？",
+    "bulk": "A–D",
+    "sample": "人源 · 脂肪细胞分化 · 分化阶段 × 代谢状态",
+    "tags": [
+      "可变剪接",
+      "热图"
+    ],
+    "route": "同一阶段双计数 → 表达内部与剪接内部的共享 → 两层之间的共享 → 代表剪接事件",
+    "finding": "先让表达和剪接共用人群、阶段和颜色，再比较同层与跨层的共享程度。这样读者能判断两种分析在何时提供了不同信息。",
+    "steps": [
+      [
+        "A–B",
+        "看峰值出现在哪个阶段",
+        "先看肥胖合并糖尿病组，A 的差异剪接外显子在后段更多，B 的差异表达基因却没有同样的升高。两图的计数单位和纵轴尺度不同。",
+        [
+          0,
+          0,
+          100,
+          40
+        ]
+      ],
+      [
+        "C",
+        "用三角矩阵减少重复",
+        "沿行列同时核对人群和阶段。红色下三角比较剪接，蓝色上三角比较表达。对照镜像位置，读的是同一对条件在两种分析中的共享程度。",
+        [
+          0,
+          41,
+          52,
+          59
+        ]
+      ],
+      [
+        "D",
+        "换成跨层比较并写清定义",
+        "行是差异表达，列是差异剪接。每个基因取最显著的剪接变化后再比较效应方向和幅度，正文报告共享约 10%–19%。这里的数值不能直接当作两个名单的交集比例。",
+        [
+          52,
+          41,
+          48,
+          59
+        ]
+      ]
+    ],
+    "omissions": [
+      "读者会直接看到一张共享矩阵，却不知道为什么值得分阶段比较。",
+      "缺少各自分析内部的比较背景，无法判断跨层重叠偏低是否值得注意。",
+      "只留下两种计数，不能说明表达分析漏掉了哪些层面的变化。"
+    ],
+    "lesson": "优先保留 A、B 和 D。若主张某个外显子改变，另给该事件的纳入比例或剪接连接证据，不能只放总体数量。",
+    "need": "分化阶段、供体代谢状态、差异表达基因、剪接事件及事件到基因的映射",
+    "limit": "低共享提示两类读数互补。该图没有测量所有蛋白异构体，也不能仅靠分组显著性判断糖尿病改变了剪接速度。",
+    "basis": "A–D · 人内脏脂肪来源前脂肪细胞分化时序 RNA-seq。研究重新分析男性供体的前脂肪细胞 RNA-seq，分为瘦体型、肥胖、肥胖合并 2 型糖尿病三组。两个阶段比较为细胞汇合至第 3 天、第 3 至第 15 天。文中用 MASH 估计效应共享程度。",
+    "refs": [
+      [
+        "PubMed · 41488358",
+        "https://pubmed.ncbi.nlm.nih.gov/41488358/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc13826996",
+    "batchId": "R2-09",
+    "topic": "跨数据验证",
+    "q": "早期 RNA 升高，晚期蛋白却降低，两组读数怎么放在一起？",
+    "bulk": "A–C",
+    "sample": "小鼠 · 小胶质细胞应答 · 两种细胞模型与不同检测时点",
+    "tags": [
+      "GSEA",
+      "热图",
+      "蛋白验证"
+    ],
+    "route": "早期通路筛选 → 两个模型的分类热图 → 晚期蛋白条带与定量 → 标明不一致的读数",
+    "finding": "先区分时间，再区分模型。在 2 小时的转录组里看哪些干扰素相关基因响应，随后单列 12 小时的蛋白。结果可以不一致，关键是把时间差和测量对象写出来。",
+    "steps": [
+      [
+        "A",
+        "先给出追踪干扰素信号的理由",
+        "看原代细胞的 Reactome 富集条形图。条长表示标准化富集分数，颜色表示校正后显著性。干扰素相关条目只是入选过程中的一部分。",
+        [
+          13,
+          0,
+          70,
+          35
+        ]
+      ],
+      [
+        "B–C",
+        "把两个细胞模型并排",
+        "B 是原代，C 是 BV2。两边按感知、转录因子、效应分子和负反馈分类。基因行不全相同，比较功能分组和组内方向，不能只按行位置配对。",
+        [
+          0,
+          35,
+          100,
+          38
+        ]
+      ],
+      [
+        "D–E",
+        "把条带、定量和例外一起保留",
+        "到 12 小时，BV2 中 ISG15、IFIT1 蛋白降低，USP18 升高。MX1 标示 P = 0.1，不宜与其余显著读数写成同一结论。",
+        [
+          0,
+          73,
+          100,
+          27
+        ]
+      ]
+    ],
+    "omissions": [
+      "后面连续展示干扰素基因和蛋白，读者却不知道是从哪组总体变化里挑出来的。",
+      "无法判断早期信号是否也在后续用于蛋白检测的 BV2 模型中出现。",
+      "热图只能说明早期转录响应，无法展示晚期蛋白和反馈调节因子的不同方向。"
+    ],
+    "lesson": "若篇幅紧，保留原代与 BV2 的共同基因、蛋白定量和两个时点。其余基因放补图。避免写成所有蛋白均与 RNA 同向。",
+    "need": "两种细胞模型的 2 小时转录组、通路基因集及 12 小时蛋白条带与定量",
+    "limit": "两种测量相隔十小时，不能据此确定同一分子的转折时间，或仅凭这张图确认负反馈机制。",
+    "basis": "A–C · 原代小胶质细胞和 BV2 细胞的 bulk RNA-seq。D、E 为 BV2 蛋白读数。图注与正文确认 2 小时的原代小胶质细胞和 BV2 细胞都做了 bulk RNA-seq，B、C 每个条件 3 份。D、E 是 12 小时的 BV2 蛋白实验，E 每组 5 份。小鼠脑内的单核分析属于另一部分。",
+    "refs": [
+      [
+        "PubMed · 43124189",
+        "https://pubmed.ncbi.nlm.nih.gov/43124189/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc13882990",
+    "batchId": "R2-10",
+    "topic": "多组比较",
+    "q": "四张火山图并排时，怎样让每一次比较都不可替代？",
+    "bulk": "A–G",
+    "sample": "小鼠 · 急性肝损伤 · 四组预处理比较",
+    "tags": [
+      "火山图",
+      "通路富集",
+      "PCA",
+      "热图"
+    ],
+    "route": "共同样本图 → 模型对健康 → 两种处理各对模型 → 处理间直接比较 → 代表分子与另一层读数",
+    "finding": "先用健康参照确定损伤方向，再分别比较两种预处理，最后直接比较两者。F 这一格尤其重要，因为 D 和 E 的显著基因数不同，仍没有直接检验两种预处理之间的差异。",
+    "steps": [
+      [
+        "A–B",
+        "先看四组的整体位置",
+        "A 把所有重复放在同一坐标里，B 展开多次比较入选的基因。iPS 组在全局图中有自己的位置，不能只凭靠近某组就宣布恢复正常。",
+        [
+          0,
+          0,
+          66,
+          32
+        ]
+      ],
+      [
+        "C",
+        "先确定损伤背景",
+        "从 PBS 对 HC 的差异中看上调基因，下面展开炎症和免疫相关功能。后面要问的，是两种预处理是否让这些过程朝相反方向变化。",
+        [
+          66,
+          0,
+          34,
+          33
+        ]
+      ],
+      [
+        "D–F",
+        "区分各自有效和彼此有差别",
+        "D 和 E 分别以 PBS 为参照。再看 F 的 iPS 对 hCAF 直接比较。下层条形图都在解释所选方向的基因，应先读比较名称再读通路。",
+        [
+          0,
+          33,
+          100,
+          33
+        ]
+      ],
+      [
+        "G–K",
+        "把同一材料和换模型的证据分层",
+        "G 回到肝组织 Tnf、Il6、Il1b 的 RNA 表达，H 看蛋白。I–K 换成培养细胞的 qPCR 和分泌蛋白读数，证据单位已改变。",
+        [
+          0,
+          66,
+          100,
+          34
+        ]
+      ]
+    ],
+    "omissions": [
+      "每次比较都变成孤立的两组，读者看不到干预组与健康组之间的整体距离。",
+      "若直接讲处理后下调，读者不知道该过程在损伤模型中是否原本就升高。",
+      "删 F 会只剩两张各自对照的结果，不能直接支持两种囊泡来源之间有差异。",
+      "只剩上面的总体通路，缺少具体分子的方向，也不容易看出哪些验证来自另一种材料。"
+    ],
+    "lesson": "主文若只讲两种预处理的差异，优先留一个疾病参照、F 的直接比较和 G 的四组读数。完整对照结果移至补图。",
+    "need": "健康、损伤与两个预处理组的表达矩阵、各项对比结果、富集结果和蛋白读数",
+    "limit": "单独的反向富集不能证明相同基因全部恢复。预处理设计也不能支持疾病发生后再治疗的结论。",
+    "basis": "A–G · 肝组织 bulk RNA-seq。H 为组织蛋白，I–K 为细胞实验。Fig. 3 图注说明每组 3 只小鼠进入肝组织转录组比较。健康对照 HC、模型对照 PBS、两种来源的小细胞外囊泡 iPS 与 hCAF 组成四组。实验为损伤前预处理。该文 2026 年 12 月在线发表，编入 2027 年 1 月卷期。",
+    "refs": [
+      [
+        "PubMed · 43214344",
+        "https://pubmed.ncbi.nlm.nih.gov/43214344/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc13039344",
+    "batchId": "R2-11",
+    "topic": "多组比较",
+    "q": "处理后又出现了昼夜差异，方向也回到年轻时了吗？",
+    "bulk": "A–C",
+    "sample": "小鼠 · 心脏衰老 · 年龄与干预条件下的两时点比较",
+    "tags": [
+      "热图",
+      "日内变化",
+      "方向逆转"
+    ],
+    "route": "定义参照和时点 → 三组是否有差异 → 分开方向一致与方向相反 → 逐样本展示代表基因",
+    "finding": "作者用“两个时点是否不同”给基因分组，再画代表基因的原始方向。把这两层分开后，读者才能发现有些基因重新出现差异，方向却反过来了。",
+    "steps": [
+      [
+        "A",
+        "先检查核心时钟基因",
+        "上面按基因标准化，下面取 Clock 和 Per2 的表达量。先核对各组 ZT22、ZT10 的次序，用下面的点看重复和方向。",
+        [
+          0,
+          0,
+          40,
+          48
+        ]
+      ],
+      [
+        "B",
+        "把三个条件排成可核对的分类表",
+        "左边读基因数，中间读三组是否有时点差异，右边看同一批基因的表达。年轻有差异而老年没有的 1,089 个中，老年 NR 组有 110 个又检出时点差异，另 979 个仍未检出。",
+        [
+          40,
+          0,
+          60,
+          49
+        ]
+      ],
+      [
+        "C",
+        "核对重新出现的差异是否同向",
+        "比较 Cpt1a 在年轻组和老年 NR 组内两个时点的高低顺序，再与 Kcnn2 对照。Cpt1a 的时点差异重新出现且方向一致，Kcnn2 仍未检出差异。方向翻转的数量来自正文，不能从这两个示例外推。",
+        [
+          0,
+          49,
+          100,
+          51
+        ]
+      ]
+    ],
+    "omissions": [
+      "没有参照时，后面的大量分类很难对应到熟悉的时钟基因。",
+      "只看代表基因，读者不知道这类变化有多常见，也看不到未恢复部分的规模。",
+      "把 110 个基因都称作恢复原状，会漏掉其中 18 个在这两个时点间的方向反转。"
+    ],
+    "lesson": "保留 B 的完整分母，再各选一个维持、丢失和方向反转的例子。若图题讨论干预效应，还需检验条件与时点的交互。",
+    "need": "年龄、干预与取样时点、各组两时点表达差异及代表基因的逐样本表达量",
+    "limit": "两个时点只能支持所测时点之间的差异。不能直接重建完整昼夜曲线、周期长度或峰值时刻。",
+    "basis": "A–C · 雌鼠心脏 bulk mRNA-seq，分两个昼夜时点比较。年轻对照、老年对照和补充烟酰胺核糖（NR）的老年雌鼠。图注 B 在每种条件内比较 ZT10 与 ZT22，每条件 n = 3。正文把重新检出差异的 110 个基因进一步分为方向保持的 92 个和方向反转的 18 个。",
+    "refs": [
+      [
+        "PubMed · 41813966",
+        "https://pubmed.ncbi.nlm.nih.gov/41813966/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc9065075",
+    "batchId": "R2-12",
+    "topic": "多组比较",
+    "q": "两个年龄段都做了差异分析，怎样看出究竟是哪一组变了？",
+    "bulk": "a–d",
+    "sample": "小鼠 · 遗传性肥胖 · 模型背景 × 年龄",
+    "tags": [
+      "PCA",
+      "热图",
+      "通路富集"
+    ],
+    "route": "四组样本同图 → 重复级热图 → 每个年龄固定同龄参照 → 直接检验年龄与模型交互",
+    "finding": "先把对照和 Titan 小鼠的两个年龄都画进 PCA，再分层展开功能。这样能先观察对照随年龄的变化，避免把两个年龄段差异名单的变化直接归给肥胖模型。",
+    "steps": [
+      [
+        "a",
+        "先沿同一背景读年龄差",
+        "先看两个年龄段的对照点是否靠近，再看两种 Titan 颜色的位置。前两个主成分分别解释约 45% 和 11% 的变异。每个点对应一只动物。",
+        [
+          0,
+          0,
+          49,
+          51
+        ]
+      ],
+      [
+        "b",
+        "把整体分离拆回基因",
+        "看底部连续色条，样本按四个组排列。顺着同一行读颜色的变化，同时检查组内重复。热图基因经过差异筛选，只适合展示入选模式。",
+        [
+          49,
+          0,
+          51,
+          51
+        ]
+      ],
+      [
+        "c–d",
+        "先读两个横轴，再比较功能",
+        "c 看 11 周，d 看 19–21 周，均为 Titan 对同龄对照。蓝橙区分上下调基因的 GO 富集。条长反映校正后显著性，两个横轴范围不相同。",
+        [
+          0,
+          51,
+          100,
+          49
+        ]
+      ]
+    ],
+    "omissions": [
+      "两次年龄内比较的列表都在，但不知道同一背景下年龄间的总体距离。",
+      "PCA 只能显示整体位置，看不到是同一批基因持续偏移，还是不同表达块在变化。",
+      "全局分离没有落到具体功能。若只留一个年龄段，还会遗漏另一阶段出现的功能主题。"
+    ],
+    "lesson": "若要比较两个年龄的变化强度，把相同条目的效应量与区间并排列出。各自的前十项富集更适合在补图完整展开。",
+    "need": "年龄与模型分组、肝组织样本表达矩阵、各年龄的同龄对照和功能注释",
+    "limit": "两个年龄段由不同小鼠取材。不能把跨组位置连成个体纵向轨迹，也不能用两张富集图替代交互检验。",
+    "basis": "a–d · 两个年龄段的肝组织 bulk RNA-seq。研究比较 11 周龄及 19–21 周龄 Titan 小鼠与同龄对照的肝转录组，图注每组 5 只。饮食切换结果在后续图中，本图的主要比较是年龄和模型背景。",
+    "refs": [
+      [
+        "PubMed · 35505192",
+        "https://pubmed.ncbi.nlm.nih.gov/35505192/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc7968847",
+    "batchId": "R2-13",
+    "topic": "候选筛选",
+    "q": "18,843 个基因只有 5 个达到阈值，这张组图还值得放正文吗？",
+    "bulk": "C–E",
+    "sample": "小鼠 · 乳腺癌相关骨微环境 · 独立两组与组织学对照",
+    "tags": [
+      "火山图",
+      "热图",
+      "组织学"
+    ],
+    "route": "取材分工 → 全部基因与显著数量 → 预设标记的逐样本表达 → 组织定位",
+    "finding": "值得，因为问题是骨重塑是否伴随广泛而可检测的表达改变。全局结果、预先关心的标记和组织读数共同限定了这张图能排除什么。",
+    "steps": [
+      [
+        "A–B",
+        "先辨认不同骨骼的取材分工",
+        "A 画出取材与分析分支，B 用胫骨切片交代结构背景。测序取自股骨的特定部分，不能将所有读数说成同一切片的复测。",
+        [
+          0,
+          0,
+          61,
+          51
+        ]
+      ],
+      [
+        "C–D",
+        "把未过线的绝大多数一起展示",
+        "C 展示全部分析基因的表达，按基因进行中心化和缩放。D 给出差异判定。原文报告 18,843 个基因中有 5 个达到阈值，约占 0.027%。",
+        [
+          61,
+          24,
+          39,
+          29
+        ]
+      ],
+      [
+        "E",
+        "单独查看与问题直接相关的标记",
+        "在 E 中分别看破骨与成骨标记的样本点。作者标记为未显著。生物学问题可以要求展示未显著的预设基因，筛选原则应当提前说明。",
+        [
+          50,
+          53,
+          50,
+          22
+        ]
+      ],
+      [
+        "F–G",
+        "给出独立层面的组织背景",
+        "F、G 分别展示组织蛋白酶 K 和 I 型前胶原染色。它们提供标记所在位置的参照，仍需区分代表切片和定量证据。",
+        [
+          0,
+          75,
+          100,
+          25
+        ]
+      ]
+    ],
+    "omissions": [
+      "读者会默认切片与 RNA 完全同源，忽略取材区域可能造成的差异。",
+      "若只报 5 个名字，读者不能判断它们在整体中的比例，更容易把零星差异解释成广泛改变。",
+      "仅靠全基因火山图，读者很难找到骨重塑相关的标记到底表现怎样。",
+      "结论仅覆盖组织平均 RNA，读者无法查看相关细胞在组织中的形态与位置。"
+    ],
+    "lesson": "若只够三格，保留 A 的部位标记、D 的完整分母和 E 的逐样本数据。若主张变化很小，最好再给效应区间或等效性分析。",
+    "need": "取材位置、基因检测总数、差异统计、预设骨重塑标记的表达量和组织切片",
+    "limit": "未显著不能证明没有变化。局部细胞效应、其他时间窗和骨结构读数都可能与整体 RNA 结果不同。",
+    "basis": "C–E · 去骨髓的股骨松质骨 bulk RNA-seq。B、F、G 为胫骨切片。研究比较乳腺癌细胞条件培养液暴露与对照小鼠。图注明确 C–E 来自去骨髓股骨松质骨，组织学来自胫骨。PMC 提供的整图宽 306 像素，关键文字与计数已按正式图注和结果核对。",
+    "refs": [
+      [
+        "PubMed · 33731354",
+        "https://pubmed.ncbi.nlm.nih.gov/33731354/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc12396305",
+    "batchId": "R2-14",
+    "topic": "跨数据验证",
+    "q": "同一批基因在 RNA 和蛋白层面不同步，先展示哪一层？",
+    "bulk": "A 左侧、D 的 mRNA 曲线",
+    "sample": "其他物种 · 果蝇胚胎发育 · 时间序列与配对多组学",
+    "tags": [
+      "时间曲线",
+      "热图",
+      "多组学"
+    ],
+    "route": "共同检测范围 → 共同行序的双热图 → 分组覆盖检查 → 同步与不同步的代表曲线",
+    "finding": "先把两层按相同的基因组别和时间顺序排齐。读者看完一行就能发现偏离，再用检测覆盖和代表基因检查这种偏离是否值得解释。",
+    "steps": [
+      [
+        "A",
+        "沿同一行读两种测量",
+        "左边是 mRNA，右边是蛋白，行顺序共用 G1–G12。先看 G1 的 RNA 降低与较平的蛋白，再看 G3 两层较一致的下降。每行旁边的 N 是该组基因数。",
+        [
+          0,
+          0,
+          100,
+          28
+        ]
+      ],
+      [
+        "B–C",
+        "先问检测到了哪些蛋白",
+        "B 把本研究的蛋白名单和既往数据对照。C 再把共有和本次独有的蛋白按 12 组拆开，检查不同轨迹组的检测覆盖是否相似。",
+        [
+          0,
+          28,
+          89,
+          24
+        ]
+      ],
+      [
+        "D",
+        "选一对同步和不同步的例子",
+        "比较 Hsp83 与 me31B。橙线代表 mRNA，蓝线代表蛋白，下方是相应蛋白条带。左右纵轴尺度不同，先读方向和转折，再讨论幅度。",
+        [
+          0,
+          53,
+          100,
+          47
+        ]
+      ]
+    ],
+    "omissions": [
+      "若两张图各自聚类，即使色块相似也未必对应同一批基因。",
+      "读者无法判断某类轨迹是在既往研究已覆盖的蛋白中观察到，还是主要来自本次额外检出的蛋白。",
+      "只有组均值时，无法查看具体基因如何偏离，也看不到蛋白测量的另一种读数。"
+    ],
+    "lesson": "保留 A 和 D 中的两个对比例子。若图题不涉及检测覆盖，B、C 可移到补图，但正文要给出进入联合分析的基因分母。",
+    "need": "配对的发育时点、RNA 与蛋白丰度矩阵、两层标识符映射和检测覆盖率",
+    "limit": "出现时间差并不能定位翻译或降解机制。未受精卵是参照，不能把 UF1 接到 E6 后面当成后续发育阶段。",
+    "basis": "A 左侧、D 的 mRNA 曲线 · 果蝇胚胎和未受精卵 RNA-seq。B、C 核对蛋白覆盖。同一批时间点材料分别用于 RNA-seq 和定量质谱。作者对共同检测的 5,709 个基因联合聚类。图中 E1–E6 是胚胎阶段，UF1–UF4 是另一组未受精卵样本。",
+    "refs": [
+      [
+        "PubMed · 40894916",
+        "https://pubmed.ncbi.nlm.nih.gov/40894916/"
+      ]
+    ]
+  },
+  {
+    "id": "pmc11063075",
+    "batchId": "R2-15",
+    "topic": "多组比较",
+    "q": "同一干预测了十几种组织，怎样避免排出一整墙火山图？",
+    "bulk": "b",
+    "sample": "其他物种 · 大鼠运动训练 · 多组织比较与跨物种注释",
+    "tags": [
+      "跨组织",
+      "Jaccard",
+      "热图"
+    ],
+    "route": "统一时间和筛选口径 → 按组织数汇总 → 组织对相似度 → 外部注释",
+    "finding": "把“一个基因出现在哪些组织”和“哪两个组织最相似”拆成两幅小图。它们能把多张差异表压到同一页，又保留每个组织的身份。",
+    "steps": [
+      [
+        "a",
+        "先区分实验与外部数据",
+        "顺着底部大鼠训练分支读，再看来自人群的 GWAS 和 GTEx 分支。虽然整体研究含多个训练时间点，b 的主比较固定在 8 周。",
+        [
+          0,
+          0,
+          100,
+          50
+        ]
+      ],
+      [
+        "b · 左",
+        "按显著组织数重新统计",
+        "上方灰柱的横轴是同一基因出现差异的组织数。只在一个组织入选的有 2,522 个，两个组织有 544 个。下方堆叠柱补回各组织的构成，柱高表示比例。",
+        [
+          0,
+          51,
+          32,
+          49
+        ]
+      ],
+      [
+        "b · 右",
+        "用相似度补回具体组织配对",
+        "右侧三角矩阵逐对比较交集占并集的比例。正文指出腓肠肌和股外侧肌这对约为 0.21。它回答哪两个组织相近，和左侧的出现次数互补。",
+        [
+          17,
+          51,
+          34,
+          27
+        ]
+      ],
+      [
+        "c",
+        "最后才引入人类疾病注释",
+        "曲线区分不同组织的基因集合，横轴是外部证据评分。比较时要固定分数门槛，区分直接与间接关联以及计数和比例。",
+        [
+          50,
+          50,
+          50,
+          50
+        ]
+      ]
+    ],
+    "omissions": [
+      "读者可能把图中的人类疾病关联误读成人体训练实验的观察结果。",
+      "若只报告每个组织各自的差异数量，就不知道多张名单是否一直在重复同一批基因。",
+      "共享次数一样的基因可能来自完全不同的组织组合，左侧柱形图无法区分。",
+      "能描述组织间共享程度，却无法交代哪些集合还带有外部疾病线索。"
+    ],
+    "lesson": "没有人类注释时，主图可停在 b，右侧改放一个共享基因和一个单组织基因的逐组织效应及区间。正文注明各组织的检测背景。",
+    "need": "组织分组、训练时间、统一阈值下的差异基因集、组织对交并集与跨物种注释",
+    "limit": "在单个组织达到阈值不等于仅在该组织表达。大鼠运动响应与人类疾病注释相交，不能证明人体干预效果。",
+    "basis": "b · 大鼠多组织训练后 RNA-seq。a 为框架，c 用这些基因集合对照人类疾病注释。MoTrPAC 大鼠耐力训练数据。图注 b 使用第 8 周雌雄方向一致的差异基因，结合组织对的 Jaccard 相似度。研究另整合人类 GWAS、GTEx 与 Open Targets，不把人类注释当作另一批训练样本。",
+    "refs": [
+      [
+        "PubMed · 38693125",
+        "https://pubmed.ncbi.nlm.nih.gov/38693125/"
+      ]
+    ]
+  }
+]);
+Object.assign(REGIONS,{
+  "pmc8326195": {
+    "B · 对照": [
+      [
+        6,
+        81,
+        32,
+        19
+      ],
+      [
+        68,
+        81,
+        32,
+        19
+      ]
+    ]
+  },
+  "pmc12513425": {
+    "C、F": [
+      [
+        39,
+        0,
+        30,
+        49
+      ],
+      [
+        77,
+        49,
+        23,
+        51
+      ]
+    ],
+    "D、E": [
+      [
+        39,
+        49,
+        30,
+        51
+      ],
+      [
+        77,
+        0,
+        23,
+        49
+      ]
+    ]
+  },
+  "pmc12223067": {
+    "a、c、e": [
+      [
+        0,
+        0,
+        39,
+        33
+      ],
+      [
+        0,
+        34,
+        39,
+        32
+      ],
+      [
+        0,
+        67,
+        39,
+        33
+      ]
+    ],
+    "d、f": [
+      [
+        39,
+        34,
+        61,
+        32
+      ],
+      [
+        39,
+        67,
+        61,
+        33
+      ]
+    ]
+  },
+  "pmc7968847": {
+    "A–B": [
+      [
+        0,
+        0,
+        61,
+        51
+      ],
+      [
+        61,
+        0,
+        39,
+        25
+      ]
+    ],
+    "C–D": [
+      [
+        61,
+        24,
+        39,
+        29
+      ],
+      [
+        0,
+        53,
+        50,
+        22
+      ]
+    ]
+  }
+});
+
+// R3 · 15 篇，保留原图与逐步解读的面板对应关系
+Object.assign(PAPERS,{
+  "pmc12765840": {
+    "id": "pmc12765840",
+    "title": "Precision prediction of venetoclax-azacitidine treatment efficacy in acute myeloid leukemia via integrative drug screening and machine learning",
+    "author": "Jin",
+    "year": 2025,
+    "date": "2025-11-19",
+    "doi": "10.1016/j.xcrm.2025.102461",
+    "pmc": "PMC12765840",
+    "pmid": "41265442",
+    "journal": "Cell Reports Medicine",
+    "short": "Cell Rep Med",
+    "family": "Cell",
+    "fig": 4,
+    "anchor": "fig4",
+    "lic": "by-nc",
+    "width": 748,
+    "height": 581,
+    "src": "figures/pmc12765840.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12765840.1/gr4.jpg",
+    "palette": [
+      "#92c197",
+      "#f9c699",
+      "#844e20",
+      "#a97f55",
+      "#b3cce2"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12765840/#fig4"
+  },
+  "pmc8111681": {
+    "id": "pmc8111681",
+    "title": "A network approach reveals driver genes associated with survival of patients with triple-negative breast cancer",
+    "author": "Dill",
+    "year": 2021,
+    "date": "2021-04-19",
+    "doi": "10.1016/j.isci.2021.102451",
+    "pmc": "PMC8111681",
+    "pmid": "34007962",
+    "journal": "iScience",
+    "short": "iScience",
+    "family": "Cell",
+    "fig": 6,
+    "anchor": "fig6",
+    "lic": "by",
+    "width": 726,
+    "height": 812,
+    "src": "figures/pmc8111681.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8111681.1/gr6.jpg",
+    "palette": [
+      "#cb181b",
+      "#eebabc",
+      "#da5558",
+      "#620c0d",
+      "#8e5e5e"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8111681/#fig6"
+  },
+  "pmc11648249": {
+    "id": "pmc11648249",
+    "title": "Integrated proteomic and transcriptomic landscape of human placenta in small for gestational age infants",
+    "author": "Jin",
+    "year": 2024,
+    "date": "2024-11-19",
+    "doi": "10.1016/j.isci.2024.111423",
+    "pmc": "PMC11648249",
+    "pmid": "39687015",
+    "journal": "iScience",
+    "short": "iScience",
+    "family": "Cell",
+    "fig": 2,
+    "anchor": "fig2",
+    "lic": "by",
+    "width": 741,
+    "height": 570,
+    "src": "figures/pmc11648249.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11648249.1/gr2.jpg",
+    "palette": [
+      "#3fe0d0",
+      "#d7ecff",
+      "#ffff01",
+      "#ffc4b6",
+      "#fa8071"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11648249/#fig2"
+  },
+  "pmc13486859": {
+    "id": "pmc13486859",
+    "title": "Multi-region brain transcriptomes uncover two subtypes of aging individuals with differences in Alzheimer risk and the impact of APOEε4",
+    "author": "Lee",
+    "year": 2026,
+    "date": "2026-08-10",
+    "doi": "10.1016/j.isci.2026.117038",
+    "pmc": "PMC13486859",
+    "pmid": "42620705",
+    "journal": "iScience",
+    "short": "iScience",
+    "family": "Cell",
+    "fig": 2,
+    "anchor": "fig2",
+    "lic": "by-nc",
+    "width": 689,
+    "height": 1185,
+    "src": "figures/pmc13486859.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13486859.1/gr2.jpg",
+    "palette": [
+      "#fffece",
+      "#810026",
+      "#00c1c6",
+      "#fe7234",
+      "#ffc65f"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13486859/#fig2"
+  },
+  "pmc12727815": {
+    "id": "pmc12727815",
+    "title": "Cardiometabolic and molecular adaptations to 6-month intermittent fasting in middle-aged men and women with overweight: secondary outcomes of a randomized controlled trial",
+    "author": "Barve",
+    "year": 2025,
+    "date": "2025-12-13",
+    "doi": "10.1038/s41467-025-66366-8",
+    "pmc": "PMC12727815",
+    "pmid": "41390492",
+    "journal": "Nature Communications",
+    "short": "Nat Commun",
+    "family": "Nature",
+    "fig": 3,
+    "anchor": "Fig3",
+    "lic": "by-nc-nd",
+    "width": 700,
+    "height": 719,
+    "src": "figures/pmc12727815.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12727815.1/41467_2025_66366_Fig3_HTML.jpg",
+    "palette": [
+      "#054e92",
+      "#9dcbec",
+      "#4d7fb0",
+      "#ccdcec",
+      "#7da3c7"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12727815/#Fig3"
+  },
+  "pmc12375241": {
+    "id": "pmc12375241",
+    "title": "Blood immunomap for prediction of responses to anti-PD-1 immunotherapy in metastatic non-small cell lung cancer",
+    "author": "Semitekolou",
+    "year": 2025,
+    "date": "2025-06-02",
+    "doi": "10.1016/j.isci.2025.112804",
+    "pmc": "PMC12375241",
+    "pmid": "40860257",
+    "journal": "iScience",
+    "short": "iScience",
+    "family": "Cell",
+    "fig": 6,
+    "anchor": "fig6",
+    "lic": "by-nc",
+    "width": 748,
+    "height": 741,
+    "src": "figures/pmc12375241.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12375241.1/gr6.jpg",
+    "palette": [
+      "#f8fbce",
+      "#760699",
+      "#f77b48",
+      "#fea500",
+      "#fdd283"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12375241/#fig6"
+  },
+  "pmc8357784": {
+    "id": "pmc8357784",
+    "title": "Downregulation of exhausted cytotoxic T cells in gene expression networks of multisystem inflammatory syndrome in children",
+    "author": "Beckmann",
+    "year": 2021,
+    "date": "2021-08-11",
+    "doi": "10.1038/s41467-021-24981-1",
+    "pmc": "PMC8357784",
+    "pmid": "34381049",
+    "journal": "Nature Communications",
+    "short": "Nat Commun",
+    "family": "Nature",
+    "fig": 3,
+    "anchor": "Fig3",
+    "lic": "by",
+    "width": 796,
+    "height": 554,
+    "src": "figures/pmc8357784.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8357784.1/41467_2021_24981_Fig3_HTML.jpg",
+    "palette": [
+      "#377db8",
+      "#e51a1d",
+      "#d1b48c",
+      "#345066",
+      "#8a008b"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8357784/#Fig3"
+  },
+  "pmc8060402": {
+    "id": "pmc8060402",
+    "title": "Transcriptomic analysis of immune cells in a multi-ethnic cohort of systemic lupus erythematosus patients identifies ethnicity- and disease-specific expression signatures",
+    "author": "Andreoletti",
+    "year": 2021,
+    "date": "2021-04-21",
+    "doi": "10.1038/s42003-021-02000-9",
+    "pmc": "PMC8060402",
+    "pmid": "33883687",
+    "journal": "Communications Biology",
+    "short": "Commun Biol",
+    "family": "Nature",
+    "fig": 4,
+    "anchor": "Fig4",
+    "lic": "by",
+    "width": 702,
+    "height": 996,
+    "src": "figures/pmc8060402.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8060402.1/42003_2021_2000_Fig4_HTML.jpg",
+    "palette": [
+      "#67111e",
+      "#212f5c",
+      "#8bbad8",
+      "#d75f47",
+      "#478abf"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8060402/#Fig4"
+  },
+  "pmc6598981": {
+    "id": "pmc6598981",
+    "title": "Conserved transcriptomic profile between mouse and human colitis allows unsupervised patient stratification",
+    "author": "Czarnewski",
+    "year": 2019,
+    "date": "2019-06-28",
+    "doi": "10.1038/s41467-019-10769-x",
+    "pmc": "PMC6598981",
+    "pmid": "31253778",
+    "journal": "Nature Communications",
+    "short": "Nat Commun",
+    "family": "Nature",
+    "fig": 2,
+    "anchor": "Fig2",
+    "lic": "by",
+    "width": 788,
+    "height": 316,
+    "src": "figures/pmc6598981.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6598981.1/41467_2019_10769_Fig2_HTML.jpg",
+    "palette": [
+      "#8ce0bf",
+      "#e88ec2",
+      "#9c4237",
+      "#c2df45",
+      "#fe935f"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6598981/#Fig2"
+  },
+  "pmc12663429": {
+    "id": "pmc12663429",
+    "title": "Elevated synaptic PKA activity and abnormal striatal dopamine signaling in Akap11 mutant mice, a genetic model of schizophrenia and bipolar disorder",
+    "author": "Song",
+    "year": 2025,
+    "date": "2025-11-28",
+    "doi": "10.1038/s41467-025-66504-2",
+    "pmc": "PMC12663429",
+    "pmid": "41315276",
+    "journal": "Nature Communications",
+    "short": "Nat Commun",
+    "family": "Nature",
+    "fig": 6,
+    "anchor": "Fig6",
+    "lic": "by-nc-nd",
+    "width": 800,
+    "height": 758,
+    "src": "figures/pmc12663429.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12663429.1/41467_2025_66504_Fig6_HTML.jpg",
+    "palette": [
+      "#008b8a",
+      "#d3e5ef",
+      "#619dff",
+      "#b2192b",
+      "#02bfc5"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12663429/#Fig6"
+  },
+  "pmc12857411": {
+    "id": "pmc12857411",
+    "title": "Thrombospondin 1 aggravates cardiac remodeling in heart failure with preserved ejection fraction by inhibiting mitophagy",
+    "author": "Bu",
+    "year": 2026,
+    "date": "2026-01-07",
+    "doi": "10.1016/j.isci.2026.114639",
+    "pmc": "PMC12857411",
+    "pmid": "41623478",
+    "journal": "iScience",
+    "short": "iScience",
+    "family": "Cell",
+    "fig": 2,
+    "anchor": "fig2",
+    "lic": "by",
+    "width": 749,
+    "height": 918,
+    "src": "figures/pmc12857411.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12857411.1/gr2.jpg",
+    "palette": [
+      "#ccccfe",
+      "#cdd7a3",
+      "#7371ff",
+      "#ff5d5e",
+      "#0000fe"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857411/#fig2"
+  },
+  "pmc7411074": {
+    "id": "pmc7411074",
+    "title": "Immune phenotyping of diverse syngeneic murine brain tumors identifies immunologically distinct types",
+    "author": "Khalsa",
+    "year": 2020,
+    "date": "2020-08-06",
+    "doi": "10.1038/s41467-020-17704-5",
+    "pmc": "PMC7411074",
+    "pmid": "32764562",
+    "journal": "Nature Communications",
+    "short": "Nat Commun",
+    "family": "Nature",
+    "fig": 1,
+    "anchor": "Fig1",
+    "lic": "by",
+    "width": 672,
+    "height": 975,
+    "src": "figures/pmc7411074.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7411074.1/41467_2020_17704_Fig1_HTML.jpg",
+    "palette": [
+      "#ffbda7",
+      "#cccce8",
+      "#918dca",
+      "#fe0000",
+      "#ff5534"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7411074/#Fig1"
+  },
+  "pmc12800341": {
+    "id": "pmc12800341",
+    "title": "Partial restoration of mitochondrial dysfunction by AAV-Ant1 protects from dilated cardiomyopathy in Ant1-/- plus mtDNA mutant mice",
+    "author": "Angelin",
+    "year": 2025,
+    "date": "2025-12-15",
+    "doi": "10.1038/s41467-025-67134-4",
+    "pmc": "PMC12800341",
+    "pmid": "41398158",
+    "journal": "Nature Communications",
+    "short": "Nat Commun",
+    "family": "Nature",
+    "fig": 5,
+    "anchor": "Fig5",
+    "lic": "by-nc-nd",
+    "width": 774,
+    "height": 1000,
+    "src": "figures/pmc12800341.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12800341.1/41467_2025_67134_Fig5_HTML.jpg",
+    "palette": [
+      "#fea500",
+      "#3fe0d0",
+      "#87ceea",
+      "#a020ef",
+      "#8b0101"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12800341/#Fig5"
+  },
+  "pmc13883538": {
+    "id": "pmc13883538",
+    "title": "Sexual dimorphisms in the hearing systems of Malaya genurostris mosquitoes",
+    "author": "Lee",
+    "year": 2026,
+    "date": "2026-12-08",
+    "doi": "10.1016/j.isci.2026.118396",
+    "pmc": "PMC13883538",
+    "pmid": "43214542",
+    "journal": "iScience",
+    "short": "iScience",
+    "family": "Cell",
+    "fig": 4,
+    "anchor": "fig4",
+    "lic": "by-nc",
+    "width": 1600,
+    "height": 2373,
+    "src": "figures/pmc13883538.webp",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13883538.1/gr4.webp",
+    "palette": [
+      "#f8921c",
+      "#119393",
+      "#02008b",
+      "#fff8db",
+      "#ec1d63"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13883538/#fig4"
+  },
+  "pmc12828385": {
+    "id": "pmc12828385",
+    "title": "Comparative transcriptomic analysis of embryonic stem cells across mammalian species",
+    "author": "Fang",
+    "year": 2025,
+    "date": "2025-12-24",
+    "doi": "10.1016/j.isci.2025.114542",
+    "pmc": "PMC12828385",
+    "pmid": "41583562",
+    "journal": "iScience",
+    "short": "iScience",
+    "family": "Cell",
+    "fig": 4,
+    "anchor": "fig4",
+    "lic": "by-nc",
+    "width": 738,
+    "height": 804,
+    "src": "figures/pmc12828385.jpg",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12828385.1/gr4.jpg",
+    "palette": [
+      "#d6ebfe",
+      "#ffc7c8",
+      "#0000fe",
+      "#40e1d1",
+      "#ff8587"
+    ],
+    "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12828385/#fig4"
+  }
+});
+STORIES.push(...[
+  {
+    "id": "pmc12765840",
+    "batchId": "R3-01",
+    "topic": "跨数据验证",
+    "q": "同一套基因评分画了三条 ROC，哪一条真正复核了临床应答？",
+    "bulk": "A–C、E–F 的 RF8 评分",
+    "sample": "人源 · 急性髓系白血病 · 临床队列与体外药敏队列",
+    "tags": [
+      "ROC",
+      "小提琴图",
+      "热图",
+      "聚类",
+      "独立队列"
+    ],
+    "route": "固定评分与临床终点 → 同终点验证 → 平行展示替代终点 → 拆开合并的亚组",
+    "finding": "从 A 开始，用患者的缓解结局检验评分。B 和 E 的终点换成了体外药物敏感性。把每条 ROC 和对应的分数分布并排，读者就能同时检查区分度和两组重叠。",
+    "steps": [
+      [
+        "A",
+        "先找到与原问题一致的终点",
+        "左图用 RF8 区分是否达到 CR 或 CRi，AUC 为 0.83。右图每个分布都还留有尾部，能看出部分患者的评分相近。",
+        [
+          0,
+          0,
+          50,
+          35
+        ]
+      ],
+      [
+        "B、E",
+        "并排查两个体外数据集",
+        "FPMTB 与 BeatAML 的 AUC 分别为 0.73、0.76。先读横轴下的敏感与耐受标签，再看分数方向。不能把三条 ROC 当作同一个终点的排名。",
+        [
+          50,
+          0,
+          50,
+          35
+        ]
+      ],
+      [
+        "D → C、F",
+        "把二分类拆回原来的簇",
+        "D 显示 FPMTB 如何由两种药物的反应形成三个簇。再回看 C 和 F，两组敏感簇之间都标有 ns。这里药物反应曲线面积与 ROC 的 AUC 含义不同。",
+        [
+          0,
+          35,
+          100,
+          32
+        ]
+      ]
+    ],
+    "omissions": [
+      "少了 A，全图就缺少以患者实际缓解为终点的这次复核。",
+      "只有一个队列时，难以判断分数与体外读数的对应能否在另一批样本中再见到。",
+      "只留二分类会掩盖敏感组由不同药物反应模式合并而来。"
+    ],
+    "lesson": "主文只讲临床应答时，保留 A 和模型开发流程。若还要讲体外敏感性，至少补一组 ROC、分数分布和分组依据。",
+    "need": "固定的基因评分、队列来源、患者缓解标签、体外药敏读数和每例评分",
+    "limit": "ROC 反映排序能力。它不能单独说明概率校准、临床获益或患者用药选择。",
+    "basis": "A–C、E–F 的 RF8 评分 · 急性髓系白血病样本的 RNA-seq。D 按体外药物读数聚类。作者在 RJAML 队列 1 建模，FPMTB 参与了候选特征选择。Fig. 4A 使用队列 2 的 32 人，临床缓解 22 人、未缓解 10 人。B、E 分别分析 FPMTB 的 98 例与 BeatAML 的 258 例。",
+    "refs": [
+      [
+        "PubMed · 41265442",
+        "https://pubmed.ncbi.nlm.nih.gov/41265442/"
+      ]
+    ],
+    "peerId": "pmc12375241",
+    "shortTitle": "三个队列两种终点"
+  },
+  {
+    "id": "pmc8111681",
+    "batchId": "R3-02",
+    "topic": "表型关联",
+    "q": "模块里有高连接度基因，怎样再用随访数据检验模块与结局的关系？",
+    "bulk": "整图",
+    "sample": "人源 · 乳腺癌 · 模块特征值与进展间期",
+    "tags": [
+      "WGCNA",
+      "生存曲线",
+      "共表达"
+    ],
+    "route": "模块特征值 → 预设分组与随访终点 → 效应及区间 → 代表曲线与反例",
+    "finding": "把网络中的一个模块压缩为每位患者的特征值，按同一颜色规则画随访曲线。先看方向相反的一对，再看区间跨过 1 的例子，避免只挑分得最开的图。",
+    "steps": [
+      [
+        "M7、M2",
+        "固定分组图例，读两种方向",
+        "图注规定红线为高特征值，黑线为低特征值。左上 M7 的红线较低，下排中间 M2 的红线较高。同一颜色的曲线位置可以相反。",
+        [
+          0,
+          0,
+          33,
+          32
+        ]
+      ],
+      [
+        "M8、M11",
+        "用区间判断方向有多稳",
+        "顶排的 M8 和 M11 标注的 HR 区间都包含 1。即使后段曲线分开，也要保留这种不确定性。",
+        [
+          33,
+          0,
+          67,
+          32
+        ]
+      ],
+      [
+        "M21、M12、M5",
+        "同排展示强弱不同的关联",
+        "中排三格共用时间单位，M5 标注的区间跨 1。比较时应交代切点、风险集和检验总数，不能从这三格倒推出某个成员基因的作用。",
+        [
+          0,
+          33,
+          100,
+          33
+        ]
+      ]
+    ],
+    "omissions": [
+      "只放一个方向容易让人误以为任一模块的高表达都对应相同的结局。",
+      "只留下达到阈值的小图，读者无法判断同类模块里还有多少证据较弱的例子。",
+      "读者只知道哪一条曲线显眼，无法比较相邻模块估计的不确定性。"
+    ],
+    "lesson": "自己组图时可把所有模块放一张森林图，明确 HR 的分子与参照，再保留一正一反两张曲线并给出风险人数。",
+    "need": "WGCNA 模块特征值、预设切点、随访时间、事件状态、风险比参照组与区间",
+    "limit": "模块和 PFI 的关联不能证明某个枢纽基因驱动复发，也不能直接外推到三阴性亚组。",
+    "basis": "整图 · TCGA 乳腺癌组织 RNA-seq 所建 WGCNA 模块与随访结局。Fig. 6 使用 TCGA 全乳腺癌亚型的 773 人分析进展间期（PFI）。文中另有三阴性亚组及芯片数据。图注对方向的概括与部分曲线、正文不一致，以下按原图红黑线及正文读，HR 需确认参照组。",
+    "refs": [
+      [
+        "PubMed · 34007962",
+        "https://pubmed.ncbi.nlm.nih.gov/34007962/"
+      ]
+    ],
+    "peerId": "pmc11648249",
+    "shortTitle": "模块与随访结局",
+    "reviewNote": "图注对高低组的概括与部分曲线及正文不同。先读红黑线和区间，引用 HR 前复核参照组。"
+  },
+  {
+    "id": "pmc11648249",
+    "batchId": "R3-03",
+    "topic": "候选筛选",
+    "q": "两个模块都与胎儿生长有关，为什么还要单独画一张保留度图？",
+    "bulk": "A–E",
+    "sample": "人源 · 小于胎龄儿 · 胎盘模块与分组及保留度",
+    "tags": [
+      "WGCNA",
+      "模块保留度",
+      "热图",
+      "相关性",
+      "网络图",
+      "聚类"
+    ],
+    "route": "聚类与模块归属 → 目标性状相关 → 标明参照与测试数据的保留度 → 模块内候选",
+    "finding": "从 B 问“哪些模块与分组相关”，再到 C 问“这些模块的内部结构保留得怎样”。D、E 只在选定模块内部排出候选。三个问题分别对应三种统计量。",
+    "steps": [
+      [
+        "A",
+        "交代候选是怎么产生的",
+        "树的分支和下方色带共同给出模块归属。先记住这里的颜色代表基因集合，后面所有图都沿用这套名称。",
+        [
+          0,
+          0,
+          50,
+          39
+        ]
+      ],
+      [
+        "B",
+        "只沿着目标性状一列读",
+        "在最右侧分组列定位 yellow 和 black。正文报告两者相关系数约 0.30，P 约 0.02。其他列提供临床背景，不能视为已经调整了这些因素。",
+        [
+          50,
+          0,
+          50,
+          100
+        ]
+      ],
+      [
+        "C",
+        "看同一模块在结构检验中的位置",
+        "横轴是模块大小，纵轴是 Zsummary。找到黄、黑两点，分别对照作者标出的 10 分线。纵轴并不衡量与胎龄分组的相关强度。",
+        [
+          0,
+          39,
+          27,
+          51
+        ]
+      ],
+      [
+        "D、E",
+        "最后把模块缩到候选成员",
+        "每个网络只展示连接度靠前的 10 个成员。连线帮助安排后续核对顺序，不能据此给基因画调控箭头。",
+        [
+          27,
+          39,
+          23,
+          52
+        ]
+      ]
+    ],
+    "omissions": [
+      "没有模块形成过程，后面的黄、黑两组基因看起来像作者事先指定的名单。",
+      "失去保留这两个模块的表型依据，单凭网络稳定性挑不出与研究问题有关的模块。",
+      "无法区分“与分组有关”和“内部关系能被保留”这两层证据。",
+      "结论停留在模块名称，读者不知道后续要回到哪些基因。"
+    ],
+    "lesson": "主图优先保留 B、C。若有独立队列，再画一格同定义性状的效应及区间，明确哪些样本参与了建网、保留检验和关联复核。",
+    "need": "胎盘表达矩阵、临床性状、模块归属、参考与测试数据、保留统计量、模块内连接度",
+    "limit": "保留度高不能替代性状关联的外部复现。图中给出的相关 P 值也不等同于全表多重检验已通过。",
+    "basis": "A–E · 胎盘组织 RNA-seq 的 WGCNA 模块、性状关联和网络结构。研究来自马鞍山出生队列，小于胎龄儿与适于胎龄儿各 31 例。作者报告 24 个模块，使用 modulePreservation 计算 Zsummary。图中没有给出第二个独立队列的性状效应。",
+    "refs": [
+      [
+        "PubMed · 39687015",
+        "https://pubmed.ncbi.nlm.nih.gov/39687015/"
+      ]
+    ],
+    "peerId": "pmc12828385",
+    "shortTitle": "保留度与性状关联"
+  },
+  {
+    "id": "pmc13486859",
+    "batchId": "R3-04",
+    "topic": "跨数据验证",
+    "q": "发现组有三个脑区，复核组只测了一两个，怎样证明分群仍有依据？",
+    "bulk": "A–J",
+    "sample": "人源 · 脑衰老 · 多脑区覆盖不同的两组参与者",
+    "tags": [
+      "聚类",
+      "热图",
+      "一致性矩阵",
+      "散点图"
+    ],
+    "route": "各脑区样本数 → 区域分群 → 个体归属 → 不同分群数的稳定性 → 在另一批参与者重复",
+    "finding": "作者把同一分析流程排成上下两组。先横读每一排如何从脑区分群走到个体分群，再纵向看两排的分群数量和稳定性。复核组的缺测结构是解读的起点。",
+    "steps": [
+      [
+        "A、F",
+        "第一眼先看每个脑区的分母",
+        "发现组的三个散点图都是 459 人，复核组的数字随脑区变化。图中坐标为典型变量，散点分离需要和聚类构造方式一起读。",
+        [
+          0,
+          0,
+          100,
+          22
+        ]
+      ],
+      [
+        "B–C、G–H",
+        "从脑区标签走到个人归属",
+        "B、G 的行是各脑区的簇，列是综合分群。C、H 才把每位参与者映射到两个综合分群。对照时逐行核对脑区标签，两个矩阵的行序不同。",
+        [
+          0,
+          22,
+          64,
+          16
+        ]
+      ],
+      [
+        "D–E、I–J",
+        "让其他分群数也有机会被比较",
+        "逐个对照分成 2 至 5 类时的一致性图。复核组的相关系数曲线很平，要结合矩阵中的块状结构和边界一起判断。",
+        [
+          65,
+          22,
+          35,
+          16
+        ]
+      ]
+    ],
+    "omissions": [
+      "上下两排会显得像两套完全相同的样本，丢失复核条件发生变化这一关键信息。",
+      "无法解释同一个人来自不同脑区的标签怎样被整合。",
+      "只展示最终热图就无法说明为何保留两类，其他分法也无从比较。"
+    ],
+    "lesson": "主图把样本覆盖表与 E、J 上下对齐。若结论涉及患者个体能否被准确分配，需冻结分类规则，再在外部样本上评价。",
+    "need": "每个脑区的表达与个人编号、脑区覆盖表、分群归属、不同分群数的一致性矩阵",
+    "limit": "同一研究内分群结构再现，并不能说明跨中心可用，也未验证每个个体的临床结局。",
+    "basis": "A–J · 人脑三个区域的组织 RNA-seq，按脑区覆盖情况分组。ROSMAP 内部按样本覆盖情况划分。459 人有完整三脑区数据，另 690 人仅有一至两个脑区。F 中三地分别有 272、633、202 份数据，同一人可贡献多个脑区。",
+    "refs": [
+      [
+        "PubMed · 42620705",
+        "https://pubmed.ncbi.nlm.nih.gov/42620705/"
+      ]
+    ],
+    "peerId": "pmc12765840",
+    "shortTitle": "缺脑区还能复现吗"
+  },
+  {
+    "id": "pmc12727815",
+    "batchId": "R3-05",
+    "topic": "表型关联",
+    "q": "一张密密麻麻的富集网络，怎样接到每位参与者的血脂变化上？",
+    "bulk": "a、b 的转录组部分与 c 的 B 细胞表达特征",
+    "sample": "人源 · 血脂与代谢 · 黏膜表达与血脂变化量",
+    "tags": [
+      "相关性",
+      "散点图",
+      "通路富集",
+      "网络图",
+      "多组学"
+    ],
+    "route": "明确两个变化量 → 全局筛选 → 标出入选分子 → 个体散点与区间",
+    "finding": "先读左下角 c，弄清研究比较的是同一个人随时间变化的两个比值。再回到 a、b 追问这组标记从哪里来。给自己的图排版时，可以按发现、选取、回到个体的顺序重排。",
+    "steps": [
+      [
+        "a",
+        "先数有多少条相互关联的主题",
+        "气泡大小编码富集得分，连线粗细反映共享成分。边上的柱图把主题展开为具体分子，多个免疫主题可以由同一批基因反复贡献。",
+        [
+          0,
+          0,
+          53,
+          42
+        ]
+      ],
+      [
+        "b",
+        "检查主题名称背后的内容",
+        "右上放大 B 细胞概念网络。把疾病词汇当成注释节点，回看 a 中是否出现 CD79A、CD79B 等实际检测分子。",
+        [
+          53,
+          0,
+          47,
+          40
+        ]
+      ],
+      [
+        "c",
+        "把一个点还给一位参与者",
+        "横轴是非 HDL 胆固醇的随访与基线比，纵轴是 B 细胞表达特征的比值。读 1 的两侧并寻找偏离总体方向的点，这比只报相关系数多一层信息。",
+        [
+          0,
+          74,
+          29,
+          26
+        ]
+      ]
+    ],
+    "omissions": [
+      "单独挑出一条 B 细胞主题，读者看不到它在整个筛选结果中的位置。",
+      "缺少从宽泛免疫术语到具体表达特征的选择依据。",
+      "网络没有个体信息，无法判断表达和血脂的变化是否在同一人身上对应。"
+    ],
+    "lesson": "若版面有限，保留简化的标记清单和 c。分组数据可把两组用形状区分，各画趋势和置信区间，再检验斜率差。",
+    "need": "个体编号、基线与随访的黏膜表达及血脂、标记基因列表、代谢物和富集注释",
+    "limit": "标记选择和相关性在同批人中完成。不能从总体相关推断各组内都成立，也不能把标记分数直接解释为 B 细胞数量。",
+    "basis": "a、b 的转录组部分与 c 的 B 细胞表达特征 · 结直肠黏膜活检 mRNA 测序，另有血浆代谢组。作者分析 27 位参与者基线及 6 个月的黏膜转录组和血浆代谢组。正文给出 7 个 B 细胞标记，包含 CD19，图注括号仅列 6 个。原文结果报告 r = −0.56，P = 0.0021。",
+    "refs": [
+      [
+        "PubMed · 41390492",
+        "https://pubmed.ncbi.nlm.nih.gov/41390492/"
+      ]
+    ],
+    "peerId": "pmc8060402",
+    "shortTitle": "通路落到每个人",
+    "reviewNote": "图注称 7 个标记，括号内只列 6 个。正文另列 CD19。请按正文核对完整名单。"
+  },
+  {
+    "id": "pmc12375241",
+    "batchId": "R3-06",
+    "topic": "跨数据验证",
+    "q": "从外周血找到的应答基因，在肿瘤样本中画出生存曲线，能复核到哪一步？",
+    "bulk": "A–D",
+    "sample": "人源 · 非小细胞肺癌 · 血液应答与肿瘤生存证据",
+    "tags": [
+      "热图",
+      "GSEA",
+      "生存曲线",
+      "通路富集"
+    ],
+    "route": "分选细胞差异 → 基因集背景 → 固定亚群比较应答 → 另一组织与另一终点",
+    "finding": "图中先后更换了比较对象、组织和终点。A 比细胞亚群，D 比患者应答，E 把候选带到肿瘤组织和总生存。把三次分组逐一写清，比串成一句“外部验证成功”更准确。",
+    "steps": [
+      [
+        "A",
+        "用第一张热图固定取样层级",
+        "先读表头的 PD-L1 阴性和阳性 CD8⁺ T 细胞，再沿患者编号核对对应关系。颜色是行标准化表达，比较同一行在两类细胞中的变化。",
+        [
+          0,
+          0,
+          48,
+          50
+        ]
+      ],
+      [
+        "B、C",
+        "给两个富集分析写不同的输入",
+        "B 的 GSEA 读取排序基因的整体偏移。C 只在阳性细胞上调的基因中检查转录因子结合基序。两个分析都来自 A 的比较。",
+        [
+          49,
+          0,
+          51,
+          48
+        ]
+      ],
+      [
+        "D",
+        "把分组改成患者是否应答",
+        "限定阳性细胞后，按应答者与未应答者重新排列。追踪 CD160 和 LAYN 两行，先确认候选的表达方向，再去 E。",
+        [
+          0,
+          51,
+          39,
+          49
+        ]
+      ],
+      [
+        "E",
+        "把迁移后未达阈值的候选也留下",
+        "两条曲线来自肿瘤样本。CD160 的 log-rank P 为 0.079，LAYN 为 0.014。保留两格，读者既能看到方向，也能看到证据强弱。",
+        [
+          40,
+          51,
+          60,
+          47
+        ]
+      ]
+    ],
+    "omissions": [
+      "后续候选可能被误解成从整份血液或肿瘤组织挑出。",
+      "读者不知道功能和调控线索用了哪些基因，容易误当成两次独立复核。",
+      "A 中的细胞分群差异无法直接回答患者应答问题。",
+      "失去候选换到其他材料与终点后的表现，不能判断外推范围。"
+    ],
+    "lesson": "只讲血液应答时，主图保留 A 和 D，外部生存结果可另列。若主张可预测应答，优先补同类血样、同一终点的独立队列。",
+    "need": "分选细胞表达矩阵、患者应答分组、固定候选名单、肿瘤表达与随访记录",
+    "limit": "肿瘤整体表达与总生存的联系，无法单独验证外周血某一细胞亚群对治疗应答的预测能力。",
+    "basis": "A–D · 外周血分选的 CD8⁺ T 细胞 bulk RNA-seq。E 为另一来源的肿瘤表达与总生存。Fig. 6A 两类分选细胞各有 9 份表达谱。D 只保留 PD-L1 阳性亚群，按应答分成 5 人和 4 人。E 使用 KM plotter 的免疫治疗数据，分析单位和取材部位均已改变。",
+    "refs": [
+      [
+        "PubMed · 40860257",
+        "https://pubmed.ncbi.nlm.nih.gov/40860257/"
+      ]
+    ],
+    "peerId": "pmc12765840",
+    "shortTitle": "血液能复核肿瘤吗"
+  },
+  {
+    "id": "pmc8357784",
+    "batchId": "R3-07",
+    "topic": "细胞来源",
+    "q": "全血里发现一个共表达模块，怎么分别说明它的功能、细胞来源线索和变化方向？",
+    "bulk": "A–C",
+    "sample": "人源 · 儿童多系统炎症 · 全血网络与细胞标记参照",
+    "tags": [
+      "WGCNA",
+      "通路富集",
+      "细胞标记",
+      "气泡图",
+      "共表达"
+    ],
+    "route": "模块注释 → 细胞标记富集 → 上下调分别求交 → 独立测量细胞比例或分选表达",
+    "finding": "以 skyblue 为例，跨三格追同一个名字。A 用功能术语概括，B 用细胞标记集寻找可能来源，C 才把模块接回病例的上下调基因。三格纵轴和分母都不同。",
+    "steps": [
+      [
+        "A",
+        "用模块名串起功能注释",
+        "找到 skyblue 对应的细胞防御过程。横条给出该模块代表术语的富集显著性，粗体指出与病例差异基因集有交集证据的模块。",
+        [
+          0,
+          0,
+          49,
+          100
+        ]
+      ],
+      [
+        "B",
+        "区分细胞标记与实测细胞量",
+        "沿 skyblue 这一行找 CD8 T 细胞和 NK 细胞特征。气泡编码标记基因集的富集程度，同一个模块可命中多类细胞。",
+        [
+          49,
+          0,
+          51,
+          46
+        ]
+      ],
+      [
+        "C",
+        "回到病例差异并分开上调和下调",
+        "skyblue 在最左侧。图例把蓝条标成上调，正文却把约 23.44 的优势比归入下调。两处方向不一致，这里只确认富集，方向应再查补充表。条高也不代表表达倍数。",
+        [
+          49,
+          46,
+          51,
+          54
+        ]
+      ]
+    ],
+    "omissions": [
+      "只剩模块色名，难以解释为何顺着它去看免疫细胞。",
+      "功能名称无法告诉读者应优先检查哪些细胞群。",
+      "A、B 都不能单独说明哪些基因在病例中偏高或偏低。"
+    ],
+    "lesson": "若只讲一个模块，可以统一三格的模块顺序并高亮目标行。要区分细胞比例变化和细胞内转录变化，另加细胞计数或独立分选数据。",
+    "need": "全血样本与参与者编号、共表达模块、细胞标记集、分方向差异名单及富集统计",
+    "limit": "全血共表达和标记富集能提示来源。细胞数量、功能和细胞内表达需要分别测量。",
+    "basis": "A–C · 儿童全血 bulk RNA-seq 构建的 WGCNA 网络，B 另引入 LM22 细胞特征集。作者以 30 份全血样本调整协变量后的表达建网。样本包括 8 位 MIS-C 患儿的 8 份、7 位儿童感染病例的 18 份和 4 位健康对照的 4 份。30 份样本对应 19 位儿童。",
+    "refs": [
+      [
+        "PubMed · 34381049",
+        "https://pubmed.ncbi.nlm.nih.gov/34381049/"
+      ]
+    ],
+    "peerId": "pmc8060402",
+    "shortTitle": "追踪同一个模块",
+    "reviewNote": "C 的蓝条图例指向上调，正文将 skyblue 的 OR 23.44 归于下调。本页仅把富集关系用于教学，方向待核。"
+  },
+  {
+    "id": "pmc8060402",
+    "batchId": "R3-08",
+    "topic": "多组比较",
+    "q": "同一通路随疾病活动度升高还是降低，为什么合并四组后可能看不出来？",
+    "bulk": "A、B",
+    "sample": "人源 · 系统性红斑狼疮 · 人群与疾病活动度分层",
+    "tags": [
+      "热图",
+      "共表达",
+      "通路富集",
+      "气泡图"
+    ],
+    "route": "分选细胞 → 两因素四组均值 → 分层效应与交互检验 → 目标模块功能",
+    "finding": "先在同一种细胞、同一人群内比较高低活动度，再考察两个人群的方向是否一致。A 的四张热图各自聚类，列序会变。B 只解释被选中的那类模块。",
+    "steps": [
+      [
+        "A · CD4",
+        "先建立组内对比",
+        "左上 CD4 热图，先按列名配对同一人群的 SL 和 SH，再读 darkgrey 行。两个分层内，随疾病活动度改变的颜色方向相反。",
+        [
+          0,
+          0,
+          37,
+          24
+        ]
+      ],
+      [
+        "A · 其他细胞",
+        "再换细胞，重新核对列名",
+        "转向 CD14、CD19 和 NK。每一张的小列顺序都要重新读，灰条表示模块含有的基因数。相同的颜色名字也不能保证不同细胞中包含相同成员。",
+        [
+          37,
+          0,
+          63,
+          24
+        ]
+      ],
+      [
+        "B",
+        "只对方向相反的模块做功能归纳",
+        "从底部细胞名和模块色带向上找 IL6–JAK–STAT3 等条目。颜色标注校正后的显著性。要判断谁高谁低仍要回到 A。",
+        [
+          0,
+          48,
+          100,
+          52
+        ]
+      ]
+    ],
+    "omissions": [
+      "总体均值可能抵消两种相反趋势，读者看不到为什么需要分层。",
+      "无法判断观察到的模式是某一类细胞独有，还是在其他细胞中也能找到类似例子。",
+      "保留了分层现象，却缺少解释其生物学含义的候选过程。"
+    ],
+    "lesson": "自己画时将四张热图固定成相同列序，再配一个按分层着色的效应图。版面紧时保留一类代表细胞和一类未出现同样趋势的细胞。",
+    "need": "四类分选细胞的表达矩阵、分层变量、疾病活动评分、共表达模块及功能注释",
+    "limit": "分层热图用于提出交互假设。人群标签也可能与治疗、环境等因素相关，不能直接解释成遗传效应。",
+    "basis": "A、B · 分选的 CD4、CD14、CD19 和 NK 细胞群 bulk RNA-seq。作者用 CoCena² 分析共表达。CLUES 队列选取 120 位系统性红斑狼疮患者，文中按 Asian 和 White 分组，分别为 63 人和 57 人。图中 SH 与 SL 按 SLEDAI ≥ 6 和 < 6 分层。分析使用 CoCena²，未计为 WGCNA。",
+    "refs": [
+      [
+        "PubMed · 33883687",
+        "https://pubmed.ncbi.nlm.nih.gov/33883687/"
+      ]
+    ],
+    "peerId": "pmc8357784",
+    "shortTitle": "分层后方向反转"
+  },
+  {
+    "id": "pmc6598981",
+    "batchId": "R3-09",
+    "topic": "时间变化",
+    "q": "人鼠共有 650 个差异基因，怎样判断重叠主要出现在哪个病程阶段？",
+    "bulk": "b–e 的小鼠部分",
+    "sample": "小鼠 · 结肠炎 · 病程轨迹与人源芯片交集",
+    "tags": [
+      "PCA",
+      "热图",
+      "韦恩图",
+      "时间曲线",
+      "通路富集",
+      "跨物种"
+    ],
+    "route": "取材时序 → 轨迹与功能 → 求交 → 交集按轨迹分解 → 共同集合富集",
+    "finding": "先沿着小鼠时间轴，确定每一类基因何时改变。再把人鼠交集按这些类别重新分配，才能判断交集主要反映早期、急性期还是恢复期。建议把右侧大热图放在左下的交集之前读。",
+    "steps": [
+      [
+        "a、b",
+        "确定时间轴和样本轨迹",
+        "上方实验时间表区分暴露与恢复阶段。右边 PCA 用差异基因作图，点的颜色表示取材时间。这里看到的是经过筛选的基因随时间的变化。",
+        [
+          0,
+          0,
+          43,
+          35
+        ]
+      ],
+      [
+        "c",
+        "用一条均值曲线概括一个模块",
+        "按行对齐热图、模块均值和功能注释。比较 m1 与 m6 何时升高，再记下与炎症相关的模块。时间轨迹在这里比名单大小更重要。",
+        [
+          43,
+          0,
+          57,
+          100
+        ]
+      ],
+      [
+        "d",
+        "把交集送回时间模块",
+        "先读 650，再看下方每条的占比。例如 m1 占共享基因的 28.2%。这个比例的分母是全部共享基因，不能反过来当作 m1 内共享的比例。",
+        [
+          0,
+          35,
+          21,
+          65
+        ]
+      ],
+      [
+        "e",
+        "对共同名单单独归纳功能",
+        "最后看共享集合的 GO 与 KEGG，检查是否包含炎症、免疫细胞迁移等过程。富集的输入已从全部小鼠差异基因改为交集。",
+        [
+          21,
+          35,
+          22,
+          65
+        ]
+      ]
+    ],
+    "omissions": [
+      "读者看不出后续模块中的峰值对应哪一段病程。",
+      "共有基因即使很多，也不能判断它们集中在哪一段时间。",
+      "韦恩图和时序热图之间缺了一步，病程与跨物种证据无法对应。",
+      "交集还停在数量上，难以判断它主要代表何种过程。"
+    ],
+    "lesson": "若主线是模型与患者的可比性，保留 c、d，补一个同源基因可检测背景表和跨物种方向图。e 可压成两三个预先关注的过程。",
+    "need": "小鼠组织时序表达、患者与对照芯片结果、同源映射表、可测背景和模块归属",
+    "limit": "名单重叠不保证变化同向。人源芯片与小鼠测序的覆盖范围不同，也不能据此给每位患者指定病程阶段。",
+    "basis": "b–e 的小鼠部分 · 小鼠结肠组织 RNA-seq。d、e 对照的人溃疡性结肠炎数据来自表达芯片。小鼠部分有 4,045 个差异基因。作者再与初治患者和健康人结肠活检芯片的差异基因比较。图 d 的 650 是两个名单的交集，分母要按问题选择。",
+    "refs": [
+      [
+        "PubMed · 31253778",
+        "https://pubmed.ncbi.nlm.nih.gov/31253778/"
+      ]
+    ],
+    "peerId": "pmc12828385",
+    "shortTitle": "共有基因在哪一期"
+  },
+  {
+    "id": "pmc12663429",
+    "batchId": "R3-10",
+    "topic": "细胞来源",
+    "q": "六个脑区只有两个做了单核测序，怎样把结论准确落到细胞类型？",
+    "bulk": "b、c 及 f 的 bulk 列",
+    "sample": "小鼠 · 神经发育 · 基因型、年龄与脑区",
+    "tags": [
+      "GSEA",
+      "单核参照",
+      "多组学",
+      "热图",
+      "气泡图"
+    ],
+    "route": "全脑区计数 → 通路方向 → 两个重点脑区的单核参照 → 代表基因跨层对照",
+    "finding": "左列先做全脑区的广泛比较。右列把分辨率提高到细胞类型，同时把空间范围缩小到纹状体和前额叶。右下只选取能对照的分子，将来源与分子层级分开。",
+    "steps": [
+      [
+        "a、b",
+        "用全景计数决定重点脑区",
+        "先把脑区名称与缩写对齐，在同一个年龄内看两种基因型。敲除组的纹状体气泡尤其大。面积编码差异基因数量，不代表表达改变倍数。",
+        [
+          0,
+          0,
+          58,
+          32
+        ]
+      ],
+      [
+        "c",
+        "检查受影响的过程是否同向",
+        "先固定一个基因集再横读年龄、基因型和脑区。颜色给出标准化富集方向，黑框提示校正后通过阈值。基因数多的脑区不一定在每个过程都最突出。",
+        [
+          0,
+          32,
+          58,
+          68
+        ]
+      ],
+      [
+        "d、e",
+        "让局部单核结果回答来源问题",
+        "UMAP 说明这两个脑区能区分哪些细胞群。再按细胞类型核对差异基因数，检查纹状体整体改变是否集中在某几类细胞。",
+        [
+          58,
+          0,
+          42,
+          60
+        ]
+      ],
+      [
+        "f",
+        "把同一分子沿着不同检测层级横读",
+        "按列区分组织、细胞核、蛋白和磷酸化。转录用 FDR，蛋白用 P 值，磷酸化列按基因选最显著位点。灰色缺项不能按零变化处理。",
+        [
+          58,
+          60,
+          42,
+          40
+        ]
+      ]
+    ],
+    "omissions": [
+      "没有六个脑区的比较，读者无法判断为什么需要特别关注纹状体。",
+      "仅凭数量无法判断不同脑区是否指向相同的分子过程。",
+      "组织信号无法进一步定位，读者也看不出哪些脑区缺少细胞层面的数据。",
+      "跨平台只剩两份独立的结论，无法核对具体分子是否同向。"
+    ],
+    "lesson": "若主张某类细胞贡献了区域差异，优先保留 b、e 和 f 的相应列。给未检测、未过阈值和接近零的读数三种不同标记。",
+    "need": "脑区、年龄与基因型分组、bulk 表达、单核细胞类型结果、蛋白与磷酸化读数",
+    "limit": "两个脑区的单核证据无法覆盖另外四个脑区。组织与单核的差异基因数也受样本规模和检验方式影响。",
+    "basis": "b、c 及 f 的 bulk 列 · 六个脑区组织 RNA-seq。d、e 是单核数据，f 还含蛋白与磷酸化读数。作者对 4 周与 12 周的 Akap11 小鼠比较不同基因型与野生型。b 中每个条件 4–6 个生物样本，单核实验仅覆盖 PFC 与 Str。f 的转录与蛋白边框采用不同显著性标准。",
+    "refs": [
+      [
+        "PubMed · 41315276",
+        "https://pubmed.ncbi.nlm.nih.gov/41315276/"
+      ]
+    ],
+    "peerId": "pmc7411074",
+    "shortTitle": "六个脑区怎么拆"
+  },
+  {
+    "id": "pmc12857411",
+    "batchId": "R3-11",
+    "topic": "跨数据验证",
+    "q": "RNA 和蛋白的显著名单只剩两个同向交集，还能怎样组织一张有说服力的 Figure？",
+    "bulk": "A–C、G–H 转录端",
+    "sample": "小鼠 · 射血分数保留型心衰 · 转录组、蛋白组和组织复核",
+    "tags": [
+      "火山图",
+      "热图",
+      "GSEA",
+      "韦恩图",
+      "相关性",
+      "qPCR",
+      "蛋白验证",
+      "多组学"
+    ],
+    "route": "两层各自质控与筛选 → 统一标识 → 同向交集 → 全局效应散点 → 代表候选复核",
+    "finding": "分别展示两层怎么筛，再用 G 和 H 回答两个问题。通过两道门槛的有几个？放宽到可比较的整体后，两层变化有多一致？最后用其他读数核对其中一个分子。",
+    "steps": [
+      [
+        "A–C",
+        "先交代转录端如何筛选",
+        "A 用火山图给出门槛与候选位置，B 看样本内是否一致，C 看通路。图注给出转录端 |log₂FC| ≥ 2、P < 0.05，勿自行写成 FDR。",
+        [
+          0,
+          0,
+          100,
+          34
+        ]
+      ],
+      [
+        "D–F",
+        "用相似版式展示另一套标准",
+        "蛋白端按自己的倍数和 P 值阈值筛出 16 个差异蛋白。F 画蛋白层的 GSEA，C 画转录层的 KEGG 富集，两个结果只能在过程层面互相参照。",
+        [
+          0,
+          34,
+          100,
+          28
+        ]
+      ],
+      [
+        "G、H",
+        "分清显著交集和整体一致性",
+        "G 中心只有 2 个共同且同向变化的候选。H 横轴为蛋白端、纵轴为转录端，每个点对应一个可比条目。先观察整体点云，再定位 Thbs1。",
+        [
+          0,
+          62,
+          74,
+          23
+        ]
+      ],
+      [
+        "I–L",
+        "围绕一个候选补齐三类读数",
+        "I 用 RT-qPCR 看 RNA，J、K 保留蛋白条带与定量，L 补空间位置。注意各面板的生物学重复数，没有材料编号时不假定逐只配对。",
+        [
+          74,
+          62,
+          26,
+          23
+        ]
+      ]
+    ],
+    "omissions": [
+      "不知道候选是否因筛选尺度而被排除，无法解释后面的交集大小。",
+      "看不出两边的检测数和筛选门槛不同，也无法审查蛋白端的独立读数。",
+      "只画 G 会漏掉门槛外的对应关系。只画 H 又缺少候选为何入选的规则。",
+      "选出候选后仍只依赖两份筛选表，缺少不同读数的核对。"
+    ],
+    "lesson": "若主图只能留四格，保留 G、H、I 和 J–K 的合并面板。两套门槛、共同可测分母和是否配对写入图注。",
+    "need": "两层标识符映射、共同可测背景、各自差异统计、样本对应表及候选的独立测量",
+    "limit": "两项同向变化能支持候选优先级。单靠交集和染色无法证明它介导了心脏重构。",
+    "basis": "A–C、G–H 转录端 · 小鼠心脏组织 RNA-seq。D–F 是蛋白组，I–L 为定量与组织验证。小鼠射血分数保留型心衰模型与对照，每组 3 个生物学重复进入组学比较。RNA 与蛋白各自有筛选标准。I、K 的定量每组 6 个生物学重复，不能把技术重复另计为动物。",
+    "refs": [
+      [
+        "PubMed · 41623478",
+        "https://pubmed.ncbi.nlm.nih.gov/41623478/"
+      ]
+    ],
+    "peerId": "pmc12800341",
+    "shortTitle": "只有两个共同候选"
+  },
+  {
+    "id": "pmc7411074",
+    "batchId": "R3-12",
+    "topic": "多组比较",
+    "q": "四个肿瘤模型的免疫通路差别很大，怎样让读者看见组织背景和重复样本？",
+    "bulk": "e、f",
+    "sample": "小鼠 · 脑肿瘤 · 四个模型与正常脑组织",
+    "tags": [
+      "热图",
+      "通路富集",
+      "组织学",
+      "生存曲线"
+    ],
+    "route": "模型与取样 → 组织背景 → 通路证据 → 分样本表达 → 细胞比例复核",
+    "finding": "先让读者确认模型、组织取样和终点，再从疾病表型转到通路层，最后展开到每份标本。两张看起来相似的热图，编码的量和列的单位都不同。",
+    "steps": [
+      [
+        "a–c",
+        "先区分模型与取样终点",
+        "a 标出细胞系、组织和免疫分析的分流。b 描述细胞系的蛋白背景，c 说明各模型的生存历程。终点组织的取材时间未必是相同的日龄。",
+        [
+          0,
+          0,
+          100,
+          15
+        ]
+      ],
+      [
+        "d",
+        "把模型身份固定到组织图",
+        "按列比较四个模型的形态、CD31 与 Ki67 染色。建议标出后续热图完全相同的模型顺序，方便返回组织层核查。",
+        [
+          38,
+          17,
+          62,
+          32
+        ]
+      ],
+      [
+        "e",
+        "用通路热图缩小范围",
+        "每列是一个模型，每行是进入靠前富集名单的免疫过程。颜色表示校正后 P 值的负对数。深色表示富集证据较强，不能直接当作上调幅度。",
+        [
+          0,
+          50,
+          53,
+          50
+        ]
+      ],
+      [
+        "f",
+        "把汇总列拆回独立样本",
+        "加入正常脑对照，每列换成一只动物，按免疫细胞相关基因分块。颜色是逐基因标准分数，要沿同一行核对组内重复。",
+        [
+          53,
+          48,
+          47,
+          52
+        ]
+      ]
+    ],
+    "omissions": [
+      "读者容易将不同模型当成同一时间采集的一组重复。",
+      "失去组织环境这一层参照，无法提出血管或组织构成差异的替代解释。",
+      "杂乱的免疫基因名单没有过程层的索引，四种模型不易比较。",
+      "看不到富集结果是否由少数标本或个别标记驱动。"
+    ],
+    "lesson": "版面紧时，d 选代表染色，e、f 保持相同组序并分别写明色标。若要定量细胞比例，补同组流式或组织计数。",
+    "need": "模型与取样终点、病理切片、正常脑参照、逐样本表达量、富集结果及免疫标记",
+    "limit": "组织免疫标记的差异可能来自细胞数量或细胞状态。转录组和生存面板的样本量不同，不能直接做个体相关。",
+    "basis": "e、f · 四种同系脑肿瘤模型终点组织与正常脑组织的 RNA-seq。其余面板为模型、蛋白、随访与病理。Fig. 1e 的 RNA 来自终点肿瘤或正常脑组织，每组 3 只。c 的生存数据每组 5 只。a 的示意图由论文作者使用 BioRender 绘制。图注未另列许可限制，整图按论文 CC BY 4.0 展示。",
+    "refs": [
+      [
+        "PubMed · 32764562",
+        "https://pubmed.ncbi.nlm.nih.gov/32764562/"
+      ]
+    ],
+    "peerId": "pmc12663429",
+    "shortTitle": "换肿瘤模型再看",
+    "reviewNote": "a 为 Khalsa 等使用 BioRender 绘制的示意图。本文的 bulk RNA-seq 证据在 e、f。"
+  },
+  {
+    "id": "pmc12800341",
+    "batchId": "R3-13",
+    "topic": "多组比较",
+    "q": "处理后与模型组有差异，为什么还要画一张与正常组比较的火山图？",
+    "bulk": "A–D",
+    "sample": "小鼠 · 心肌病 · 双模型与正常参照的恢复比较",
+    "tags": [
+      "多组学",
+      "火山图",
+      "蛋白验证",
+      "通路富集",
+      "GSEA"
+    ],
+    "route": "正常参照 → 转录读数 → 蛋白核对 → 模型对正常 → 处理对模型 → 处理对正常",
+    "finding": "最后一排三格依次检验原始偏离、处理后改变和剩余偏离。先让 A–D 交代转录端恢复到什么程度，E、F 过渡到蛋白，最后用 G–I 检查是否仍与正常组不同。",
+    "steps": [
+      [
+        "A",
+        "给恢复程度一个正常参照",
+        "从 WT、模型、处理后三种状态读 Ant1 表达。纵轴取对数，柱高的一半不等于表达恢复一半。两种模型背景需要分开比较。",
+        [
+          0,
+          0,
+          25,
+          35
+        ]
+      ],
+      [
+        "B–D",
+        "把显著性和富集方向分开",
+        "B 的横轴是校正后 P 值的负对数。C、D 用标准化富集分数展示细胞外基质与肌节相关集合，回到颜色图例核对各自的参照。",
+        [
+          25,
+          0,
+          75,
+          35
+        ]
+      ],
+      [
+        "E、F",
+        "切换到蛋白，核对目标和相关成员",
+        "读 ANT1 与 ANT2 的质谱信号。灰线表示肽段，虚线概括蛋白水平。不能按线条数计算样本量，也不能直接与 A 的柱高相比。",
+        [
+          25,
+          35,
+          75,
+          32
+        ]
+      ],
+      [
+        "G–I",
+        "把剩余偏离作为最后一个问题",
+        "G 看模型相对正常，H 看处理相对模型，I 看处理相对正常。读 I 中仍然偏离的点，限制图题中的“恢复”。这三张火山图显示蛋白差异。",
+        [
+          0,
+          68,
+          100,
+          32
+        ]
+      ]
+    ],
+    "omissions": [
+      "看到了改变，却没有正常水平作分母，无法说明恢复了多少。",
+      "单个转录本出现，仍不足以说明相关转录程序是否一起改变。",
+      "转录与蛋白层之间缺少对同一靶标的核对。",
+      "删掉 I，只能说明处理改变了模型，无法判断离正常还有多远。"
+    ],
+    "lesson": "用自己的 bulk 数据也可以复用后三格的对比顺序。统一横轴方向，对同一批预设基因标色，再用点图显示三组原始水平和区间。",
+    "need": "正常、模型与处理组的转录及蛋白读数、各组样本量、三个对比的效应和区间",
+    "limit": "处理组与正常组未达显著差异也不能证明等效。若要声称完全恢复，需要预定义容许偏差和足够精度。",
+    "basis": "A–D · 小鼠心脏 bulk RNA-seq 及转录端功能分析。E–I 来自质谱。正文将 A–D 归入心脏转录组分析，A 的表达轴为对数刻度。作者报告两种模型中处理后的 Ant1 转录本约为野生型的 10%。E–I 采用质谱，图注明确每个条件 3 只动物。",
+    "refs": [
+      [
+        "PubMed · 41398158",
+        "https://pubmed.ncbi.nlm.nih.gov/41398158/"
+      ]
+    ],
+    "peerId": "pmc12857411",
+    "shortTitle": "恢复了多少"
+  },
+  {
+    "id": "pmc13883538",
+    "batchId": "R3-14",
+    "topic": "通路发现",
+    "q": "这张左右分开的散点图很像火山图，为什么不能把最高的点当成最显著的基因？",
+    "bulk": "B–D",
+    "sample": "其他物种 · 蚊虫听觉 · 头部雌雄差异及染色体定位",
+    "tags": [
+      "散点图",
+      "染色体定位",
+      "通路富集",
+      "网络图"
+    ],
+    "route": "取材边界 → 丰度与效应 → 分方向注释 → 染色体位置 → 表型与待验假设",
+    "finding": "从 A 固定取材范围，读 B 时先把纵轴念出来。C 和 D 分别从功能注释与基因组位置重新组织同一批差异基因，最后才联系听觉表型。这种排法也适合功能注释有限的物种。",
+    "steps": [
+      [
+        "A",
+        "把留下和去掉的组织画清楚",
+        "左上示意保留头部与梗节。先限定测量范围，后续谈到听觉时就知道可能混入其他头部组织的表达。",
+        [
+          0,
+          0,
+          34,
+          27
+        ]
+      ],
+      [
+        "B",
+        "用坐标轴纠正第一印象",
+        "横轴是 log₂ 倍数变化，蓝点偏雄性，红点偏雌性。纵轴越高，平均标准化计数越大。显著性规则要回到正文查，不能从高度读取。",
+        [
+          34,
+          0,
+          35,
+          28
+        ]
+      ],
+      [
+        "C、D",
+        "把注释与基因位置分别展示",
+        "C 按雌雄方向展示功能网络。D 让差异基因回到三条染色体，核对 dsx、fru 和动力蛋白相关候选的位置。即使暂时没有通路注释，位置与方向仍可报告。",
+        [
+          69,
+          0,
+          31,
+          29
+        ]
+      ],
+      [
+        "E",
+        "让示意图保留问号",
+        "对照雌雄听觉结构与测量值。图中央的问号标出从差异表达到听觉差异还需要验证的联系。",
+        [
+          0,
+          65,
+          100,
+          35
+        ]
+      ]
+    ],
+    "omissions": [
+      "读者容易把整块头部样本理解为纯听觉感受细胞。",
+      "少了单基因效应和丰度位置，读者难以判断被标出的基因处于什么表达范围。",
+      "删掉 D，会丢失不依赖完整功能注释的空间分布。删掉 C，位置关系难以接回候选过程。",
+      "分子候选与表型各说各话，读者也看不到哪一步仍是假设。"
+    ],
+    "lesson": "自己的图题若只讨论性别偏倚，A、B、D 已能组成主线。若用纵轴表达显著性，需改用对应的统计量并清楚标注。",
+    "need": "取材范围、雌雄分组、标准化计数与差异统计、功能注释、基因组坐标和听觉表型",
+    "limit": "整块头部表达无法单独定位到某类听觉细胞。染色体上的聚集也不证明共调控。",
+    "basis": "B–D · 蚊虫 Malaya genurostris 头部组织 RNA-seq，保留触角梗节。A 为取材，E 为整合示意。作者使用保留梗节、去除口器和鞭节的头部样本。正文按校正 P < 0.05 统计雄性高表达 81 个、雌性高表达 100 个基因。原图注把 B 称为火山图，实际纵轴标的是 log₁₀ 平均标准化计数。",
+    "refs": [
+      [
+        "PubMed · 43214542",
+        "https://pubmed.ncbi.nlm.nih.gov/43214542/"
+      ]
+    ],
+    "peerId": "pmc12727815",
+    "shortTitle": "先认纵轴再读图",
+    "reviewNote": "B 的原图注写作火山图。纵轴实为平均标准化计数的对数，请按坐标轴解读。"
+  },
+  {
+    "id": "pmc12828385",
+    "batchId": "R3-15",
+    "topic": "跨数据验证",
+    "q": "人和小鼠都出现一个蓝色模块，就能说表达程序保守吗？",
+    "bulk": "A–E",
+    "sample": "其他物种 · 胚胎干细胞多能性 · 跨物种网络的结构保留与成员重叠",
+    "tags": [
+      "WGCNA",
+      "模块保留度",
+      "弦图",
+      "跨物种",
+      "热图",
+      "网络图"
+    ],
+    "route": "同源基因范围 → 物种内状态关联 → 固定参考网络 → 结构保留 → 成员重叠 → 枢纽候选",
+    "finding": "先在各物种内部找与细胞状态相关的模块，再固定人的网络作参照，分别看结构保留和成员重叠。最后才把范围缩到人类蓝色模块的枢纽基因。不同网络的颜色只是各自的名字。",
+    "steps": [
+      [
+        "A、B",
+        "先在物种内部选模块",
+        "按多能性状态分别读人和小鼠的模块相关热图。行是各自网络中的模块，行数和颜色不能直接对齐。记录相关方向，再选出要追踪的参照模块。",
+        [
+          0,
+          0,
+          59,
+          48
+        ]
+      ],
+      [
+        "C",
+        "固定人的模块，逐个换测试物种",
+        "五个小图共享人类模块图例，纵轴为保留统计量，横轴为模块包含的基因数。对同一颜色比较其在 2 和 10 两条参考线的位置，同时留意模块规模。",
+        [
+          59,
+          0,
+          41,
+          48
+        ]
+      ],
+      [
+        "D",
+        "看同一模块的成员流向哪里",
+        "从人类蓝色和黑色模块出发读弦图。带宽表示交集数量，颜色表达重叠的显著性。图中只展示指定的主要对应模块，不能把空白理解为绝无重叠。",
+        [
+          0,
+          49,
+          64,
+          51
+        ]
+      ],
+      [
+        "E",
+        "把网络中心性放到最后",
+        "E 展开的是人类蓝色模块，按作者的中心性指标标出前 10 个枢纽。若要说某个基因在多个物种中都处于核心位置，还要并排给出各物种的排名。",
+        [
+          65,
+          49,
+          35,
+          51
+        ]
+      ]
+    ],
+    "omissions": [
+      "没有状态关联作为起点，读者不知道为什么重点比较这些模块。",
+      "只有功能相似和成员交集，无法判断内部共表达关系在另一物种中保留到什么程度。",
+      "只剩一个保留分数，看不到人类模块是否拆分到对方的多个模块里。",
+      "跨物种比较能讲到模块层面，但缺少具体可供后续核查的成员。"
+    ],
+    "lesson": "若论文只主张模块保守，优先给 C、D 留空间，补齐每个物种的样本量与可比较基因数。E 可以移至补图。与 R3-03 对读时，先问两张图的测试数据分别是谁。",
+    "need": "一对一直系同源表、物种与状态分组、各物种表达矩阵、参考模块、保留统计量和成员交集",
+    "limit": "共有基因、网络结构、性状关联和枢纽地位需要分开复核。物种之间的培养状态与研究批次也可能同时变化。",
+    "basis": "A–E · 多个物种的胚胎干细胞群 RNA-seq 的 WGCNA 建网、跨物种保留度与候选分析。全研究汇总 28 项研究、9 个物种的 120 份 RNA-seq 样本，以 9,942 个一对一直系同源基因对齐。因样本量限制，绵羊、马和猕猴未进入本图的 WGCNA 比较。C 在人以外比较 5 个物种。",
+    "refs": [
+      [
+        "PubMed · 41583562",
+        "https://pubmed.ncbi.nlm.nih.gov/41583562/"
+      ]
+    ],
+    "peerId": "pmc11648249",
+    "shortTitle": "跨物种模块保留"
+  }
+]);
+Object.assign(REGIONS,{
+  "pmc12765840": {
+    "B、E": [
+      [
+        50,
+        0,
+        50,
+        35
+      ],
+      [
+        0,
+        68,
+        52,
+        32
+      ]
+    ],
+    "D → C、F": [
+      [
+        0,
+        35,
+        100,
+        32
+      ],
+      [
+        54,
+        68,
+        46,
+        32
+      ]
+    ]
+  },
+  "pmc8111681": {
+    "M7、M2": [
+      [
+        0,
+        0,
+        33,
+        32
+      ],
+      [
+        33,
+        66,
+        34,
+        34
+      ]
+    ]
+  },
+  "pmc13486859": {
+    "A、F": [
+      [
+        0,
+        0,
+        100,
+        22
+      ],
+      [
+        0,
+        50,
+        100,
+        22
+      ]
+    ],
+    "B–C、G–H": [
+      [
+        0,
+        22,
+        64,
+        16
+      ],
+      [
+        0,
+        72,
+        64,
+        16
+      ]
+    ],
+    "D–E、I–J": [
+      [
+        65,
+        22,
+        35,
+        16
+      ],
+      [
+        0,
+        38,
+        100,
+        12
+      ],
+      [
+        65,
+        72,
+        35,
+        16
+      ],
+      [
+        0,
+        88,
+        100,
+        12
+      ]
+    ]
+  },
+  "pmc12727815": {
+    "a": [
+      [
+        0,
+        0,
+        53,
+        42
+      ],
+      [
+        0,
+        42,
+        100,
+        32
+      ],
+      [
+        32,
+        74,
+        68,
+        26
+      ]
+    ]
+  },
+  "pmc8060402": {
+    "A · 其他细胞": [
+      [
+        37,
+        0,
+        63,
+        24
+      ],
+      [
+        0,
+        24,
+        100,
+        24
+      ]
+    ]
+  },
+  "pmc12857411": {
+    "I–L": [
+      [
+        74,
+        62,
+        26,
+        23
+      ],
+      [
+        0,
+        85,
+        100,
+        15
+      ]
+    ]
+  },
+  "pmc7411074": {
+    "a–c": [
+      [
+        0,
+        0,
+        100,
+        15
+      ],
+      [
+        0,
+        15,
+        38,
+        36
+      ]
+    ]
+  },
+  "pmc13883538": {
+    "C、D": [
+      [
+        69,
+        0,
+        31,
+        29
+      ],
+      [
+        0,
+        29,
+        70,
+        35
+      ]
+    ]
+  }
+});

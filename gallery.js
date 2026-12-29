@@ -1,6 +1,7 @@
 'use strict';
 const $=id=>document.getElementById(id);
 const paths={
+ sliders:'M3 7h4m4 0h10M3 17h10m4 0h4M11 7a2 2 0 1 1-4 0 2 2 0 0 1 4 0M17 17a2 2 0 1 1-4 0 2 2 0 0 1 4 0',
  compass:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M16.5 7.5l-3 6-6 3 3-6z',
  desk:'M3 4h18v14H3zM8 21h8M12 18v3M7 8h5v6H7zM15 8h3M15 11h3',
  check:'M4 12l5 5L20 6',drag:'M9 5v.3M15 5v.3M9 12v.3M15 12v.3M9 19v.3M15 19v.3',
@@ -25,11 +26,11 @@ const paths={
 };
 const icon=name=>'<svg class="ic icon-'+name+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+paths[name]+'"/></svg>';
 document.querySelectorAll('[data-icon]').forEach(el=>el.outerHTML=icon(el.dataset.icon));
-const items=STORIES.map(x=>({family:PAPERS[x.id].journal,...PAPERS[x.id],...x}));
-const orderIds=['pmc13818257','pmc13893719','pmc13841537','pmc13848813','pmc13889730','pmc13251834','pmc13658770','pmc12270473','osm','pmc13863461','pmc12710707','pmc13443197','pmc11708880','foxo1','pmc13789866','pmc12490218','syk','pmc9097776','pmc7284308','kupffer','pmc12152180','pmc12710716','diapause','pmc13588199','skin','pmc13851623','pmc7618356','snhg9','neurons','arginine','cilia'];
+const items=STORIES.map(x=>({family:PAPERS[x.id].journal,...PAPERS[x.id],...x,study:STUDIES[x.id]}));
+const orderIds=['pmc12765840','pmc8111681','pmc11648249','pmc13486859','pmc12727815','pmc12375241','pmc8357784','pmc8060402','pmc6598981','pmc12663429','pmc12857411','pmc7411074','pmc12800341','pmc13883538','pmc12828385','pmc11252308','pmc8326195','pmc13573676','pmc10545679','pmc6978526','pmc12513425','pmc12223067','pmc12756580','pmc13826996','pmc13882990','pmc13039344','pmc9065075','pmc7968847','pmc12396305','pmc11063075','pmc13855906','pmc13882068','pmc13855890','pmc13874436','pmc13820704','pmc13832515','pmc13834705','pmc13814807','pmc13869781','pmc13808878','pmid43138045','pmid43187718','pmc13817767','pmc13848867','pmc13818946','pmc13818257','pmc13893719','pmc13841537','pmc13848813','pmc13889730','pmc13251834','pmc13658770','pmc12270473','osm','pmc13863461','pmc12710707','pmc13443197','pmc11708880','foxo1','pmc13789866','pmc12490218','syk','pmc9097776','pmc7284308','kupffer','pmc12152180','pmc12710716','diapause','pmc13588199','skin','pmc13851623','pmc7618356','snhg9','neurons','arginine','cilia'];
 const rank=id=>orderIds.includes(id)?orderIds.indexOf(id):orderIds.length;
 items.sort((a,b)=>rank(a.id)-rank(b.id));
-const find=id=>items.find(x=>x.id===id);
+const find=id=>items.find(x=>x.id===id) || (Object.hasOwn(COMPANIONS,id)?COMPANIONS[id]:undefined);
 const safe=s=>String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const storage={read(k,fallback){try{return JSON.parse(localStorage.getItem('rnaseq.gallery.'+k))??fallback}catch{return fallback}},write(k,v){try{localStorage.setItem('rnaseq.gallery.'+k,JSON.stringify(v));return true}catch{return false}}};
 const saved=new Set(storage.read('saved',[]).filter(find));
@@ -111,15 +112,17 @@ function controls(){
  if(pair){
   chips('pairChoices',PAIRS.map(a=>a[0]),PAIRS[pairIndex][0],s=>{pairIndex=PAIRS.findIndex(a=>a[0]===s);changePath(pairHash())});return
  }
- const byYear=items.filter(matchesYear),byJournal=items.filter(matchesJournal);
+ const inStudy=items.filter(studyFilters.matches);
+ const byYear=inStudy.filter(matchesYear),byJournal=inStudy.filter(matchesJournal);
  chips('journals',['','Cell','Nature','Science'],family,v=>{family=v;journal=''},n=>byYear.filter(x=>!n||x.family===n).length,true);
  chips('years',['',...publicationYears],year,v=>year=v,n=>byJournal.filter(x=>!n||x.year===n).length);
  journalOptions();extraType.value=otherTags.includes(type)?type:'';extraType.classList.toggle('chosen',!!extraType.value);
- chips('topics',['',...themes],topic,v=>topic=v,n=>items.filter(x=>!n||n===x.topic).length);
+ chips('topics',['',...themes],topic,v=>topic=v,n=>inStudy.filter(x=>!n||n===x.topic).length);
  chips('types',['',...types],type,v=>type=v);
  document.querySelectorAll('[data-layout]').forEach(b=>pressed(b,b.dataset.layout===layout))
 }
 function favorite(it){
+ if(it.companion)return '';
  const active=saved.has(it.id),title=active?'取消收藏':'收藏组图';
  return '<button class="ico favorite" data-save="'+it.id+'" aria-pressed="'+active+'" title="'+title+'" aria-label="'+title+' · '+safe(it.author)+'">'+icon('star')+'</button>'
 }
@@ -166,11 +169,35 @@ function drawPair(){
 }
 function matches(x,q){
  const aliases={'volcano':'火山图','volcanoplot':'火山图','火山':'火山图','k-means':'聚类','主成分分析':'PCA','heatmap':'热图','venn':'韦恩图','韦恩':'韦恩图','散点图':'相关性','volcano-plot':'火山图','主成分':'PCA','富集分析':'通路富集','enrichment':'通路富集','热力图':'热图','go':'go','kegg':'kegg','热力':'热图','rna-seq':'','rnaseq':'','bulk':''};
- const str=[x.title,x.id,x.topic,x.q,x.sample,x.route,x.finding,x.tags.join(' '),x.doi,x.pmc,x.author,x.journal,x.short,x.family,x.lesson,x.limit,x.need,x.year,'Fig. '+x.fig,'Figure '+x.fig,x.steps.map(s=>s.slice(1,3).join(' ')).join(' ')].join(' ').toLowerCase();
- return q.toLowerCase().trim().split(/\s+/).every(w=>str.includes((Object.hasOwn(aliases,w)?aliases[w]:w).toLowerCase()))
+ const str=[x.title,x.id,studySearchText(x.study),x.batchId,x.shortTitle,x.reviewNote&&"核对提示 "+x.reviewNote,x.topic,x.q,x.sample,x.route,x.finding,x.tags.join(' '),x.doi,x.pmc,x.pmid,x.author,x.journal,x.short,x.family,x.lesson,x.limit,x.need,x.year,'Fig. '+x.fig,'Figure '+x.fig,x.steps.map(s=>s.slice(1,3).join(' ')).join(' ')].join(' ').toLowerCase();
+ return q.toLowerCase().trim().split(/\s+/).every(w=>/^r\d+-\d*$/.test(w)?!!x.batchId?.toLowerCase().startsWith(w):str.includes((Object.hasOwn(aliases,w)?aliases[w]:w).toLowerCase()))
 }
+const studyFilters=createStudyFilters();
+// Preserve selection order across the original single-choice filters and the new multi-select rows.
+const filterOrder=new Map();
+function syncFilterOrder(q){
+ const terms=[
+  ['saved',onlySaved?'收藏夹':'',()=>onlySaved=false],
+  ['family',family? family+' 系列':'',()=>family=''],
+  ['journal',journal==='main'?'仅正刊':journal,()=>journal=''],
+  ['year',year,()=>year=''],['topic',topic,()=>topic=''],['type',type,()=>type=''],
+  ['query',q?'“'+q+'”':'',()=>$('search').value='']
+ ].filter(([,label])=>label).map(([key,label,remove])=>({key,label,remove})).concat(studyFilters.active());
+ const live=new Map(terms.map(t=>[t.key,t]));
+ for(const [key,t] of filterOrder)if(live.get(key)?.label!==t.label)filterOrder.delete(key);
+ for(const t of terms)filterOrder.set(t.key,t);
+ return Array.from(filterOrder.values());
+}
+$('undoFilter').onclick=()=>{
+ const last=Array.from(filterOrder.values()).at(-1);
+ if(last)last.remove();
+ render();
+ ($('empty').hidden?$('status'):$('undoFilter')).focus({preventScroll:true});
+};
 function render(){
  controls();
+ const extra=$('companion');
+ extra.hidden=mode!=='wall'||onlySaved||studyFilters.active().length>0||!!(journal||topic||type||family||year)||!matches(COMPANIONS[extra.dataset.open],$('search').value.trim());
  if(studioMode()){
   $('gallery').hidden=true;$('empty').hidden=true;
   for(const id of ['gallery','pairPage','planPage'])$(id).replaceChildren();
@@ -183,19 +210,27 @@ function render(){
  }
  $('planPage').replaceChildren();
  const pair=mode==='pair',q=$('search').value.trim();
- $('gallery').hidden=pair;$('empty').hidden=true;$('clear').hidden=pair||!(onlySaved||q||type||family||journal||year||topic);
+ $('gallery').hidden=pair;$('empty').hidden=true;$('clear').hidden=pair;
  if(pair){$('status').removeAttribute('title');drawPair();return}
- $('pairPage').replaceChildren();filtered=items.filter(x=>(!onlySaved||saved.has(x.id))&&matchesJournal(x)&&matchesYear(x)&&(!topic||topic===x.topic)&&(!type||x.tags.includes(type))&&matches(x,q));
+ $('pairPage').replaceChildren();
+ const terms=syncFilterOrder(q);
+ $('clear').hidden=!terms.length;
+ const base=items.filter(x=>(!onlySaved||saved.has(x.id))&&matchesJournal(x)&&matchesYear(x)&&(!topic||topic===x.topic)&&(!type||x.tags.includes(type))&&(!q||matches(x,q)));
+ filtered=studyFilters.update(base);
  const order=$('sort').value;if(order!=='curated')filtered.sort((a,b)=>(order==='new'?-1:1)*a.date.localeCompare(b.date));
  $('status').innerHTML=(onlySaved?'收藏夹':'精选组图')+'　<b>'+filtered.length+'</b> / '+items.length+' 版';
- if(journal||topic||type||family||year)$('status').title=[family,journal==='main'?'正刊':journal,year,topic,type].filter(Boolean).join(' · ');else $('status').removeAttribute('title');
- if(!filtered.length){
+ const description=terms.map(t=>t.key==='topic'?'研究问题「'+t.label+'」':t.label).join(' · ');
+ if(description)$('status').title=description;else $('status').removeAttribute('title');
+ if(!filtered.length&&extra.hidden){
   $('empty').hidden=false;$('empty').querySelector('h2').textContent=onlySaved&&!saved.size?'还没有收藏的组图':'暂无匹配组图';
-  $('empty').querySelector('p').textContent=onlySaved&&!saved.size?'点击卡片右上角的星标，把组图放进收藏夹。':'可以清空筛选，或换一个研究问题。'
+  const noFavorites=onlySaved&&!saved.size&&terms.length===1;
+  $('empty').querySelector('p').textContent=noFavorites?'点击卡片右上角的星标，把组图放进收藏夹。':'当前条件　'+description;
+  $('undoFilter').hidden=noFavorites;
+  $('undoFilter').title='移除'+terms.at(-1).label;
  }
  drawWall()
 }
-function clearFilters(){changePath('');mode='wall';onlySaved=false;topic=type=family=journal=year='';$('search').value='';$('sort').value='curated';render()}
+function clearFilters(){changePath('');mode='wall';onlySaved=false;studyFilters.clear();topic=type=family=journal=year='';$('search').value='';$('sort').value='curated';render()}
 $('clear').onclick=$('clearAll').onclick=clearFilters;
 $('search').oninput=render;$('sort').onchange=render;
 $('wallBtn').onclick=()=>{changePath('',mode!=='wall');mode='wall';onlySaved=false;render()};
@@ -216,7 +251,7 @@ $('shareGallery').onclick=()=>{
  const hash=mode==='plan'?guideHash():mode==='pair'?pairHash():'';
  copyText(publicLink(hash),'分享链接');
 };
-$('collapse').onclick=()=>{let hide=$('facets').hidden=!$('facets').hidden;$('collapse').setAttribute('aria-expanded',!hide);$('collapse').innerHTML=(hide?'展开筛选':'收起筛选')+icon(hide?'down':'up')};
+$('collapse').onclick=()=>{let hide=$('facets').hidden=!$('facets').hidden;$(hide?'wallFilters':'studyBar').append($('studySelected'));$('collapse').setAttribute('aria-expanded',!hide);$('collapse').innerHTML=(hide?'展开筛选':'收起筛选')+icon(hide?'down':'up')};
 document.querySelectorAll('[data-layout]').forEach(b=>b.onclick=()=>{layout=b.dataset.layout;render()});
 let lastPick='';
 $('random').onclick=()=>{
@@ -287,33 +322,51 @@ stage.onpointerup=stage.onpointercancel=e=>{
  if(!pointers.has(e.pointerId))return;
  pointers.delete(e.pointerId);if(!pointers.size){stage.classList.remove('dragging');if(!moved&&e.type==='pointerup'){const r=stage.getBoundingClientRect();zoom(z>1?1:2.1,e.clientX-r.left,e.clientY-r.top)}}
 };
+const scopeLabel=it=>it.companion?'人肝表达芯片与小鼠单细胞':'Bulk RNA-seq · '+it.bulk;
 function source(it){
- const lic='论文许可 CC '+it.lic.toUpperCase()+' 4.0';
- return '<div class="source explain"><h3>文献与原图</h3><div class="paperTitle">'+safe(it.title)+'</div>'+safe(it.author)+' et al. · '+it.journal+' ('+it.year+') · Fig. '+it.fig+'<br><a target="_blank" rel="noopener" href="https://doi.org/'+it.doi+'">'+it.doi+' ↗</a><div class="sources"><a href="https://pmc.ncbi.nlm.nih.gov/articles/'+it.pmc+'/#'+it.anchor+'" target="_blank" rel="noopener">PMC 图注 ↗</a><a href="'+it.source+'" target="_blank" rel="noopener">原图来源 ↗</a><a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/'+it.lic+'/4.0/">'+lic+' ↗</a></div><p>原图未改动。中文解读及定位框由本站提供。第三方材料请核对原图注。'+(it.credit?'<a href="'+it.creditURL+'" target="_blank" rel="noopener">'+it.credit+'</a>':'')+'</p></div>'
+ const link=(label,href)=>'<a target="_blank" rel="noopener" href="'+safe(href)+'">'+safe(label)+' ↗</a>';
+ const caption=it.caption||'https://pmc.ncbi.nlm.nih.gov/articles/'+it.pmc+'/#'+it.anchor;
+ const lic=it.lic==='pending'?'原图许可待核':link('论文许可 CC '+it.lic.toUpperCase()+' 4.0','https://creativecommons.org/licenses/'+it.lic+'/4.0/');
+ const refs=it.refs?.map(([title,url])=>link(title,url)).join('')||'';
+ const credit=it.credit&&!it.refs?link(it.credit,it.creditURL):'';
+ return '<div class="source explain"><h3>文献与原图</h3><div class="paperTitle">'+safe(it.title)+'</div>'+safe(it.author)+' et al. · '+it.journal+' ('+it.year+') · Fig. '+it.fig+'<br>'+link(it.doi,'https://doi.org/'+it.doi)+
+ (it.study?'<p class="sample">'+safe(it.sample)+'</p>':'')+'<div class="sources">'+link(it.pmc?'PMC 图注':'期刊原文',caption)+link('原图来源',it.source)+lic+refs+'</div>'+
+ (it.basis?'<p>'+safe(it.basis)+'</p>':'')+'<p>原图未改动。中文解读及定位框由本站提供。第三方材料请核对原图注。'+credit+'</p></div>'
 }
 function article(it){
- return '<div class="eyebrow">'+it.topic+'　/　Bulk RNA-seq · '+it.bulk+'</div><h2 id="q">'+it.q+'</h2><p class="sample">'+it.sample+'</p>'+linkFromPaper(it)+'<p class="answer">'+it.finding+'</p>'+
- '<h3 class="sectionTitle">组图拆解 <small>点击步骤，查看对应区域</small></h3>'+it.steps.map(([part,heading,text],i)=>'<button class="step" data-locate="'+i+'" aria-pressed="false"><span class="letter">'+part+'</span><span><strong>'+heading+'</strong><span class="stepText">'+text+'</span></span></button>').join('')+
- '<div class="explain"><h3>如何借鉴</h3><p>'+it.lesson+'</p><h3>需要的数据</h3><p>'+it.need+'</p><h3>结论边界</h3><p>'+it.limit+'</p><button id="outline" class="btn primary">'+icon('copy')+'复制组图提纲</button><button id="copyLink" class="btn">复制本页链接</button></div><div class="explain"><h3>原图参考色</h3>'+palette(it)+'</div>'+source(it)
+ const peer=it.peerId&&mode==='wall'?find(it.peerId):null;
+ const paired=peer?'<button class="btn peerLink" data-peer="'+peer.id+'">对照阅读　'+peer.batchId+' · '+safe(peer.shortTitle)+' →</button>':'';
+ const note=it.reviewNote?'<p class="reviewNote"><strong>核对提示</strong>　'+safe(it.reviewNote)+'</p>':'';
+ return '<div class="eyebrow">'+(it.batchId?it.batchId+' · ':'')+it.topic+'　/　'+scopeLabel(it)+'</div><h2 id="q">'+it.q+'</h2>'+(it.study?studyDetail(it.study):'<p class="sample">'+it.sample+'</p>')+(it.companion?'':linkFromPaper(it))+'<p class="answer">'+it.finding+'</p>'+note+
+ '<h3 class="sectionTitle">组图拆解 <small>点击步骤，查看对应区域</small></h3>'+it.steps.map(([part,heading,text],i)=>'<button class="step" data-locate="'+i+'" aria-pressed="false"><span class="letter">'+part+'</span><span><strong>'+heading+'</strong><span class="stepText">'+text+'</span>'+(it.omissions?'<span class="if-removed"><b>删掉会怎样？</b>'+safe(it.omissions[i])+'</span>':'')+'</span></button>').join('')+
+ '<div class="explain"><h3>如何借鉴</h3><p>'+it.lesson+'</p><h3>需要的数据</h3><p>'+it.need+'</p><h3>结论边界</h3><p>'+it.limit+'</p>'+paired+'<button id="outline" class="btn primary">'+icon('copy')+'复制组图提纲</button><button id="copyLink" class="btn">复制本页链接</button></div><div class="explain"><h3>原图参考色</h3>'+palette(it)+'</div>'+source(it)
 }
 function copyOutline(){
  const it=current;
- copyText([it.q,it.sample,'Bulk RNA-seq · '+it.bulk,'',it.finding,'',it.route,'',...it.steps.map(([panel,title,t])=>panel+' · '+title+'\n'+t),'','可借鉴的做法　'+it.lesson,'需要的数据　'+it.need,'结论边界　'+it.limit,'',it.author+' et al. '+it.journal+' ('+it.year+') Fig. '+it.fig,'https://doi.org/'+it.doi].join('\n'),'组图提纲')
+ copyText([it.q,it.sample,...(it.study?[[it.study.species,it.study.background,it.study.condition,it.study.design,...it.study.also].join(' · '),it.study.contrast]:[]),scopeLabel(it),'',it.finding,...(it.reviewNote?['核对提示　'+it.reviewNote]:[]),'',it.route,'',...it.steps.map(([panel,title,t])=>panel+' · '+title+'\n'+t),'','可借鉴的做法　'+it.lesson,'需要的数据　'+it.need,'结论边界　'+it.limit,'',it.author+' et al. '+it.journal+' ('+it.year+') Fig. '+it.fig,'https://doi.org/'+it.doi].join('\n'),'组图提纲')
 }
+let closingToWall=false;
 function openDetail(id,step=-1){
  if(!detail.open){
   returnFocus=document.activeElement;sequence=studioMode()?studioReferences().map(row=>find(row[0])):mode==='plan'?planCaseIds():mode==='pair'?PAIRS[pairIndex].slice(2,4).map(x=>find(x[0])):[...filtered]
  }
- const it=current=find(id),index=sequence.indexOf(it);pointers.clear();
- $('detailHead').innerHTML='<div class="detailbar">'+label(it,true)+figTag(it)+'<span class="bulkTag">Bulk '+it.bulk+'</span><div class="detailActions">'+favorite(it)+'<button class="ico" id="prev" aria-label="上一版" title="上一版（←）">'+icon('left')+'</button><span class="counter">'+(index+1)+' / '+sequence.length+'</span><button class="ico" id="next" aria-label="下一版" title="下一版（→）">'+icon('right')+'</button><button class="ico" id="close" aria-label="关闭组图" title="关闭（Esc）">'+icon('x')+'</button></div></div>';
+ const it=current=find(id);
+ if(it.companion)sequence=[it];
+ const index=sequence.indexOf(it);pointers.clear();
+ $('detailHead').innerHTML='<div class="detailbar">'+label(it,true)+figTag(it)+'<span class="bulkTag">'+(it.companion?'芯片与单细胞':'Bulk '+it.bulk)+'</span><div class="detailActions">'+favorite(it)+'<button class="ico" id="prev" aria-label="上一版" title="上一版（←）">'+icon('left')+'</button><span class="counter">'+(index+1)+' / '+sequence.length+'</span><button class="ico" id="next" aria-label="下一版" title="下一版（→）">'+icon('right')+'</button><button class="ico" id="close" aria-label="关闭组图" title="关闭（Esc）">'+icon('x')+'</button></div></div>';
  $('article').innerHTML=article(it);$('article').scrollTop=0;
  plate.src=it.src;plate.alt=it.title+' · Figure '+it.fig;$('original').href=it.src;
  const directURL=new URL(location.href);directURL.hash='fig-'+it.id;
- if(location.hash!==directURL.hash)try{history.replaceState(null,'',directURL.href)}catch{}
+ // Entering a figure from the wall adds a single Back destination. Stepping between
+ // figures replaces that entry, leaving the underlying filters and scroll position alone.
+ if(location.hash!==directURL.hash)try{
+  if(!detail.open&&mode==='wall'&&!location.hash)history.pushState({fromWall:true},'',directURL.href);
+  else history.replaceState(history.state,'',directURL.href);
+ }catch{}
  const copyLink=$('copyLink');
  if(copyLink){
   copyLink.title='复制当前组图链接';
-  copyLink.onclick=()=>copyText(publicLink(directURL.hash),'组图链接');
+  copyLink.onclick=()=>copyText(it.basis&&location.protocol==='file:'?directURL.href:publicLink(directURL.hash),'组图链接');
  }
  $('outline').onclick=copyOutline;$('prev').onclick=()=>browse(-1);$('next').onclick=()=>browse(1);
  $('prev').disabled=$('next').disabled=sequence.length===1;
@@ -329,12 +382,26 @@ function browse(dir){
  const next=sequence[(sequence.indexOf(current)+dir+sequence.length)%sequence.length];
  openDetail(next.id,studioMode()?studioReferences().find(row=>row[0]===next.id)[1]:mode==='plan'?planAnchor(next.id):mode==='pair'?PAIRS[pairIndex].slice(2,4).find(a=>a[0]===next.id)[1]:-1)
 }
-detail.onclose=()=>{if(location.hash.startsWith('#fig-'))changePath(studioMode()?'#'+mode:mode==='plan'?guideHash():mode==='pair'?pairHash():'');current=null;activeStep=-1;$('toast').hidden=true;if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true})};
+detail.onclose=()=>{
+ if(location.hash.startsWith('#fig-')){
+  if(mode==='wall'&&history.state?.fromWall){
+   closingToWall=true;
+   history.back();
+  }else changePath(studioMode()?'#'+mode:mode==='plan'?guideHash():mode==='pair'?pairHash():'');
+ }
+ current=null;activeStep=-1;$('toast').hidden=true;
+ if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true});
+};
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');
  if(!b)return;
  const d=b.dataset;
  if(d.open)openDetail(d.open,+d.step);
+ else if(d.peer){
+  const target=find(d.peer);
+  if(!sequence.includes(target))sequence=[current,target];
+  openDetail(target.id)
+ }
  else if(d.save)toggleSaved(d.save);
  else if(d.locate!==undefined)focusStep(+d.locate===activeStep?-1:+d.locate);
  else if(d.color)copyText(d.color,d.color);
@@ -361,6 +428,11 @@ window.addEventListener('scroll',()=>{$('toTop').hidden=scrollY<650},{passive:tr
 new ResizeObserver(()=>{if(detail.open)focusStep(activeStep)}).observe(stage);
 function readRoute(){
  const hash=location.hash;
+ if(!hash&&mode==='wall'&&(detail.open||closingToWall)){
+  closingToWall=false;
+  if(detail.open)detail.close();
+  return;
+ }
  if($('studioDialog').open)$('studioDialog').close();
  if(hash==='#design'||hash==='#studio'){showStudio(hash.slice(1),false);return}
  if(hash==='#templates'||hash.startsWith('#templates/')){

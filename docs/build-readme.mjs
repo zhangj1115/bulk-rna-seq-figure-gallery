@@ -37,7 +37,7 @@ function banner(plan,sketch){
 </svg>\n`;
 }
 
-export function buildReadme({records,stories,pairs,plans,examples,sketch,steps,site,tag}){
+export function buildReadme({records,stories,pairs,plans,examples,sketch,steps,site,preview=false,tag}){
  const all=Object.values(records);
  const years=all.map(r=>r.year);
  const family=r=>r.family||r.journal;
@@ -71,31 +71,32 @@ export function buildReadme({records,stories,pairs,plans,examples,sketch,steps,s
   assert.equal(intro.split(mark).length,2,'README slot '+slot);
   intro=intro.replace(mark,()=>text);
  }
+ const indexSite=preview?'../index.html':site;
  const byId=new Map(stories.map(s=>[s.id,s]));
  const entries=plans.map((p,i)=>{
   const lines=examples[p.id].map(([id])=>{
    const r=records[id],s=byId.get(id);
-   const caption=`https://pmc.ncbi.nlm.nih.gov/articles/${r.pmc}/#${r.anchor}`;
-   const license=`[CC ${r.lic.toUpperCase()} 4.0](https://creativecommons.org/licenses/${r.lic}/4.0/)`;
-   const credit=s.credit?`<br>[${s.credit}](${s.creditURL})`:'';
-   return `| [${s.q}](${site}#fig-${id})<br>${s.topic} | ${r.author} et al. · ${r.journal} (${r.year})<br>[${r.doi}](https://doi.org/${r.doi}) | [Fig. ${r.fig}](${caption}) | ${s.bulk} | ${license}${credit} |`;
+   const caption=r.caption||`https://pmc.ncbi.nlm.nih.gov/articles/${r.pmc}/#${r.anchor}`;
+   const license=r.lic==="pending"?"许可待核":`[CC ${r.lic.toUpperCase()} 4.0](https://creativecommons.org/licenses/${r.lic}/4.0/)`;
+   const credit=(s.reviewNote?'<br>核对提示　'+s.reviewNote:'')+(r.reviewPending&&!s.reviewNote?'<br>待核'+r.reviewPending:'')+(s.credit?`<br>[${s.credit}](${s.creditURL})`:'');
+   return `| [${s.q}](${indexSite}#fig-${id})<br>${s.topic} | ${r.author} et al. · ${r.journal} (${r.year})<br>[${r.doi}](https://doi.org/${r.doi}) | [Fig. ${r.fig}](${caption}) | ${s.bulk} | ${license}${credit} |`;
   });
   return [
    `## ${String(i+1).padStart(2,'0')} · ${p.name}\n`,
-   `[${p.ask}](${site}#templates/${p.id}) · ${lines.length} 个案例\n`,
+   `[${p.ask}](${indexSite}#templates/${p.id}) · ${lines.length} 个案例\n`,
    '| 组图解读与分类 | 论文与 DOI | 图注 | Bulk 面板 | 文章许可与单独署名 |',
    '| :--- | :--- | :--- | :--- | :--- |',...lines
   ].join('\n');
  }).join('\n\n');
  const sources=`# 论文与原图索引 · Figure sources
 
-[返回项目首页](../README.md) · [English](../README.en.md) · [在线画廊](${site}) · [组图模板](${site}#templates)
+[返回项目首页](../README.md) · [English](../README.en.md) · [在线画廊](${site}) · [组图模板](${indexSite}#templates)
 
-共 ${stories.length} 篇论文，按 ${plans.length} 套组图模板归类。点研究问题看逐格解读，点图号查原始图注。Bulk 一栏标出相关面板，包括由 bulk RNA-seq 数据派生的结果。原图未改动，第三方素材的使用条件以各图注及权利人说明为准。
+共 ${stories.length} 篇 bulk RNA-seq 论文，按 ${plans.length} 套组图模板归类。点研究问题看逐格解读，点图号查原始图注。Bulk 一栏标出相关面板，包括由 bulk RNA-seq 数据派生的结果。原图未改动，第三方素材的使用条件以各图注及权利人说明为准。
 
 Each row links to the gallery entry, article DOI, original figure legend and article license. Figures are unmodified. Check the caption for separate third-party credits and terms.
 
-${entries}\n`;
+${entries}\n## 扩展对照\n\n[Wang 等，Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13830796/#Fig1) · [组图解读](${indexSite}#fig-pmc13830796) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · 人肝表达芯片与小鼠单细胞，不计入 bulk RNA-seq。\n`;
  writeFileSync('docs/banner.svg',banner(plans.find(p=>p.id==='pathway'),sketch));
  writeFileSync('docs/figures.md',sources);
  writeFileSync('README.md',intro);

@@ -3,25 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="一个专门教你如何用转录组数据讲好科研故事的组图灵感库。从 105 张论文组图中学习怎样选图、安排证据顺序，再根据自己的研究问题和已有结果设计 Figure。">
+<meta name="description" content="一个专门教你如何用转录组数据讲好科研故事的组图灵感库。从 150 张论文组图中学习怎样选图、安排证据顺序，再根据自己的研究问题和已有结果设计 Figure。">
 <title>Bulk RNA-seq Figure Gallery · 转录组组图灵感库</title>
 <link rel="canonical" href="https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/">
 <meta property="og:title" content="Bulk RNA-seq Figure Gallery · 转录组组图灵感库">
 <meta property="og:description" content="一个专门教你如何用转录组数据讲好科研故事的组图灵感库。">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f766e'/%3E%3Cpath fill='white' d='M6 6h8v8H6zm11 0h9v8h-9zM6 17h8v9H6zm11 0h9v9h-9z'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="gallery.css?v=0.2.1">
-<link rel="stylesheet" href="templates.css?v=0.2.1">
-<link rel="stylesheet" href="studio.css?v=0.2.1">
-<script defer src="papers.js?v=0.2.1"></script>
-<script defer src="stories.js?v=0.2.1"></script>
-<script defer src="more.js?v=0.2.1"></script>
-<script defer src="templates.js?v=0.2.1"></script>
-<script defer src="sketches.js?v=0.2.1"></script>
-<script defer src="planner.js?v=0.2.1"></script>
-<script defer src="figure-design.js?v=0.2.1"></script>
-<script defer src="studio.js?v=0.2.1"></script>
-<script defer src="gallery.js?v=0.2.1"></script>
+<link rel="stylesheet" href="gallery.css?v=0.3.0">
+<link rel="stylesheet" href="templates.css?v=0.3.0">
+<link rel="stylesheet" href="studio.css?v=0.3.0">
+<script defer src="papers.js?v=0.3.0"></script>
+<script defer src="stories.js?v=0.3.0"></script>
+<script defer src="more.js?v=0.3.0"></script>
+<script defer src="study-tags.js?v=0.3.0"></script>
+<script defer src="study-filters.js?v=0.3.0"></script>
+<script defer src="templates.js?v=0.3.0"></script>
+<script defer src="sketches.js?v=0.3.0"></script>
+<script defer src="planner.js?v=0.3.0"></script>
+<script defer src="figure-design.js?v=0.3.0"></script>
+<script defer src="studio.js?v=0.3.0"></script>
+<script defer src="gallery.js?v=0.3.0"></script>
 </head>
 <body>
 <header><div class="wrap mast">
@@ -36,7 +38,7 @@
  </svg>
  <div><div class="wordmark"><h1>Bulk RNA-seq Figure Gallery</h1><span class="codebadge">CNS 系列</span></div>
  <div class="tagline"><p><strong>一个专门教你如何用转录组数据讲好科研故事的组图灵感库。</strong></p>
- <button id="versions" title="查看版本记录" aria-haspopup="dialog" aria-controls="versionDialog"><i data-icon="history"></i><span id="versionTag">v0.2.1</span><time id="versionDate" datetime="2026-12-29">更新于 2026-12-29</time></button></div></div></div>
+ <button id="versions" title="查看版本记录" aria-haspopup="dialog" aria-controls="versionDialog"><i data-icon="history"></i><span id="versionTag">v0.3.0</span><time id="versionDate" datetime="2026-12-30">更新于 2026-12-30</time></button></div></div></div>
  <div class="headtools"><button id="saved" class="btn gold" title="收藏夹"><i data-icon="star"></i>收藏夹 <b id="nSaved">0</b></button>
  <button class="btn" id="about" title="收录说明" aria-label="收录说明"><i data-icon="info"></i>收录说明</button>
  <button class="btn support-btn" id="support" aria-haspopup="dialog" aria-controls="supportDialog"><i data-icon="heart"></i>支持作者</button>
@@ -46,7 +48,7 @@
 </div></header>
 <section class="filters"><div class="wrap">
  <div class="topline"><nav class="tabs" aria-label="主要功能">
- <button id="wallBtn" aria-pressed="true"><i data-icon="wall"></i>组图画廊 <b>105</b></button>
+ <button id="wallBtn" aria-pressed="true"><i data-icon="wall"></i>组图画廊 <b>150</b></button>
  <button id="plansBtn" aria-pressed="false"><i data-icon="plan"></i>组图模板 <b>12</b></button>
  <button id="pairsBtn" aria-pressed="false"><i data-icon="pair"></i>同图型对读 <b>9</b></button>
  <button id="designBtn" aria-pressed="false"><i data-icon="compass"></i>我要组图</button>
@@ -60,7 +62,7 @@
  <div id="designFilters" hidden></div>
  <div id="wallFilters">
  <div class="tools">
- <label class="search"><i data-icon="search"></i><input id="search" type="search" aria-label="搜索组图" autocomplete="off" placeholder="搜索研究问题、基因、图型、论文标题或 DOI…"><kbd>/</kbd></label>
+ <label class="search"><i data-icon="search"></i><input id="search" type="search" aria-label="搜索组图" autocomplete="off" placeholder="搜索研究问题、病名、物种、基因、图型或 DOI…"><kbd>/</kbd></label>
  <select id="journal" aria-label="按具体期刊筛选"></select>
  <select id="sort" aria-label="选择排序方式"><option value="curated">精选顺序</option><option value="new">发表时间从新到旧</option><option value="old">发表时间从旧到新</option></select>
  <div class="tabs view" aria-label="图墙布局"><button data-layout="masonry" aria-pressed="true" title="瀑布流"><i data-icon="wall"></i>瀑布流</button><button data-layout="grid" aria-pressed="false" title="等高"><i data-icon="grid"></i>等高</button><button data-layout="compact" aria-pressed="false" title="紧凑图墙"><i data-icon="compact"></i>紧凑</button></div>
@@ -73,27 +75,44 @@
  </div>
  <div class="facet"><span>研究问题</span><div id="topics" class="chips"></div></div>
  <div class="facet"><span>图形类型</span><div id="types" class="chips"></div><select id="otherType" aria-label="更多图型与分析"></select></div>
+ <div id="studyBar">
+  <button type="button" id="studyToggle" aria-expanded="false" aria-controls="studyPanel">
+   <i data-icon="sliders"></i>更多筛选<span>物种 / 疾病 / 实验设计</span><i data-icon="down"></i>
+  </button>
+  <button id="studyResults" type="button" aria-controls="gallery"><span></span><i data-icon="down"></i></button>
+  <div id="studySelected" role="group" aria-label="已选研究条件" hidden></div>
+  <span id="studyHint">同一行可多选，跨行同时满足。设计含辅助标签。</span>
+ </div>
+ <div id="studyPanel" role="region" aria-labelledby="studyToggle" aria-describedby="studyHint" hidden></div>
  </div>
  </div>
  <div class="facet" id="pairFilters" hidden><span>对读主题</span><div id="pairChoices" class="chips"></div></div>
 </div></section>
 <main class="wrap">
- <div class="status"><span id="status" role="status"></span><button id="clear" hidden>清空筛选</button><span class="guide" id="guide">点击整版图查看面板拆解</span></div>
+ <div class="status"><span id="status" role="status" tabindex="-1"></span><button id="clear" hidden>清空筛选</button><button id="companion" class="extra-case" data-open="pmc13830796" data-step="-1">扩展对照 · 芯片与单细胞 ↗</button><span class="guide" id="guide">点击整版图查看面板拆解</span></div>
  <section id="gallery" aria-label="论文组图"></section>
  <section id="pairPage" hidden></section>
  <section id="planPage" aria-label="科研组图逻辑模板" hidden></section>
  <section id="studioPage" aria-label="组图设计" hidden></section>
- <section id="empty" hidden><i data-icon="search"></i><h2>暂无匹配组图</h2><p>可以清空筛选，或换一个研究问题。</p><button id="clearAll" class="btn primary">查看全部组图</button></section>
+ <section id="empty" hidden><i data-icon="search"></i><h2>暂无匹配组图</h2><p>可以清空筛选，或换一个研究问题。</p><div class="empty-actions"><button id="undoFilter" class="btn" hidden><i data-icon="undo"></i>撤销最后一项</button><button id="clearAll" class="btn primary">查看全部组图</button></div></section>
 </main>
 <button class="btn" id="toTop" title="返回筛选区" aria-label="返回筛选区" hidden><i data-icon="up"></i>筛选</button>
-<footer><div class="wrap"><span>Bulk RNA-seq Figure Gallery　·　24 本期刊 · 105 篇论文 · 105 版组图</span><button id="supportFooter" aria-haspopup="dialog" aria-controls="supportDialog"><i data-icon="heart"></i>支持作者</button><span>原图版权归各论文作者及相应权利人所有　·　<a href="https://daydayup-xq.github.io/cns-paper-figure-gallery/" target="_blank" rel="noopener">界面灵感 CNS Paper Figure Gallery ↗</a></span></div></footer>
+<footer><div class="wrap"><span>Bulk RNA-seq Figure Gallery　·　27 本期刊 · 150 版 bulk 组图 · 1 版扩展对照</span><button id="supportFooter" aria-haspopup="dialog" aria-controls="supportDialog"><i data-icon="heart"></i>支持作者</button><span>原图版权归各论文作者及相应权利人所有　·　<a href="https://daydayup-xq.github.io/cns-paper-figure-gallery/" target="_blank" rel="noopener">界面灵感 CNS Paper Figure Gallery ↗</a></span></div></footer>
 <dialog id="studioDialog" aria-labelledby="studioModalTitle"></dialog>
 <dialog id="versionDialog" aria-labelledby="versionTitle">
  <button class="ico x" id="closeVersions" aria-label="关闭版本记录" autofocus><i data-icon="x"></i></button>
  <h2 id="versionTitle">版本记录</h2>
  <!-- releases:start -->
  <section class="release">
-  <h3>v0.2.1<small>当前版本</small><time datetime="2026-12-29">2026-12-29</time></h3>
+  <h3>v0.3.0<small>当前版本</small><time datetime="2026-12-30">2026-12-30</time></h3>
+  <ul><li>新增 45 张组图，现收录 27 本期刊的 150 篇论文、494 步面板解读，其中 13 张组图带 WGCNA 标签。另有 1 张扩展对照，单独展示。</li><li>为 150 张主图补齐物种、疾病或生理背景、实验设计标签。首页增加可折叠的「更多筛选」，支持多选、组合查找和逐项移除。</li><li>组图详情标出具体样本、主要设计和核心比较。返回画廊后保留筛选条件和阅读位置。</li></ul>
+  <div class="release-links">
+   <a class="btn primary" href="https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/tags/v0.3.0.zip" aria-label="下载 v0.3.0 ZIP">下载此版 ZIP</a>
+   <a href="https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/v0.3.0" target="_blank" rel="noopener noreferrer">GitHub 发布页 ↗</a>
+  </div>
+ </section>
+ <section class="release">
+  <h3>v0.2.1<time datetime="2026-12-29">2026-12-29</time></h3>
   <ul><li>首页站名下方完整展示组图灵感库的定位，手机和桌面端使用相同文案。</li><li>GitHub 项目说明加入选图与排序的核心问题，并链接到两篇论文的交互示意。切换图型可比较位置，点击面板可了解删去它会损失哪些信息。</li></ul>
   <div class="release-links">
    <a class="btn primary" href="https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/tags/v0.2.1.zip" aria-label="下载 v0.2.1 ZIP">下载此版 ZIP</a>
@@ -145,12 +164,12 @@
 </dialog>
 <dialog id="intro" aria-labelledby="introtitle">
  <button class="ico x" aria-label="关闭说明" id="closeAbout"><i data-icon="x"></i></button>
- <h2 id="introtitle">关于这 105 版组图</h2>
- <p>每篇研究论文只选一张正文组图。正刊 11 篇，系列期刊 94 篇。按出版系列分为 Cell Press（含 iScience）、Nature Portfolio 和 Science 系列。每版都包含以组织、分选细胞、细胞群体或整枚胚胎等为单位的 bulk RNA-seq 结果。仅有单细胞数据汇总的组图不在收录范围。</p>
+ <h2 id="introtitle">关于这 150 版组图与 1 版扩展对照</h2>
+ <p>每篇研究论文只选一张正文组图。正刊 11 篇，系列期刊 139 篇。按出版系列分为 Cell Press（含 iScience）、Nature Portfolio 和 Science 系列。每版都包含以组织、分选细胞、细胞群体或整枚胚胎等为单位的 bulk RNA-seq 结果。仅有单细胞数据汇总的组图不在收录范围。</p>
  <h3>如何读图</h3><p>打开卡片看整版原图，点击步骤查看原图的大致区域，面板以字母为准。再次点击可返回整版。混合技术的组图另标出 bulk 面板。图题、取舍和证据边界为本站解读，原文链接见每版下方。</p>
- <h3>如何选模板</h3><p>「组图模板」把 105 个案例按可借鉴的思路归为 12 套。先选研究问题，切换核心版或扩展版，再点击面板查看它要回答的问题。布局由本站归纳，示意图不含实验数据。图题草稿仅在本次页面打开期间保留。</p>
+ <h3>如何选模板</h3><p>「组图模板」把 150 个案例按可借鉴的思路归为 12 套。先选研究问题，切换核心版或扩展版，再点击面板查看它要回答的问题。布局由本站归纳，示意图不含实验数据。图题草稿仅在本次页面打开期间保留。</p>
  <h3>如何保存组图方案</h3><p>在「我要组图」选好实验设计和已有结果，或打开一套模板，点击「带入工作台」。在「我的工作台」调整面板和图题，方案自动保存在当前浏览器。换设备前可导出 Markdown 提纲和 SVG 草图。</p>
- <h3>来源和使用</h3><p>图片取自 PMC 开放库或期刊官网，保留完整原图。每张图都有作者、DOI 和对应许可。部分图片仅限非商业使用，另有禁止改编的图片。独立署名的第三方材料依各自条款使用。</p>
+ <h3>来源和使用</h3><p>图片取自 PMC 开放库或期刊官网，保留完整原图。每张图标明作者、DOI 与许可核验情况。部分图片仅限非商业使用，另有禁止改编的图片。独立署名的第三方材料依各自条款使用。</p>
  <p>色卡从原图像素近似提取。点击色块复制 HEX，点击 R 复制整组色值。收藏只保存在当前浏览器。</p>
  <button id="introBack" class="btn primary">继续浏览</button>
 </dialog>

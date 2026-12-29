@@ -12,7 +12,7 @@
 
 </div>
 
-Explore **105 figures from 105 papers** in Cell, Nature, Science and their journal families. The gallery includes 333 reading steps, 12 figure templates and 9 side-by-side comparisons. The interactive guide and its downloadable outlines are in **Simplified Chinese**. This page links directly to each template and the original papers.
+Explore **150 figures from 150 papers** in Cell, Nature, Science and their journal families. The gallery includes 494 reading steps, 12 figure templates and 9 side-by-side comparisons. The interactive guide and its downloadable outlines are in **Simplified Chinese**. This page links directly to each template and the original papers.
 
 ## 🔬 Why put the volcano plot in the middle?
 
@@ -57,7 +57,7 @@ To use a specific version offline, choose a [GitHub release](https://github.com/
 
 ## 📚 Sources and credits
 
-The collection covers 24 journals, with one main-text figure per paper. The [source index](docs/figures.md) identifies bulk RNA-seq panels in mixed-method figures and links to DOIs, captions, article licenses and additional credits. Figures based only on aggregated single-cell measurements are excluded.
+The collection covers 27 journals, with one main-text figure per paper. The [source index](docs/figures.md) identifies bulk RNA-seq panels in mixed-method figures and links to DOIs, captions, article licenses and additional credits. Figures based only on aggregated single-cell measurements are excluded.
 
 Please cite the original article and figure number when referring to published results. Original figures are unmodified and remain with the respective rights holders. Check the article license and any separate third-party terms before reuse. This guide is for noncommercial education.
 
