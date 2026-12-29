@@ -54,7 +54,7 @@ function drawPlanCards(){
  $('planCards').innerHTML=pool.length?pool.map(planCard).join(''):'<div class="noPlan"><strong>没有匹配的模板</strong><p>试试「时间」「候选」或「回补」，也可以先清除筛选。</p><button class="btn primary" data-reset-plan>查看全部模板</button></div>';
 }
 function drawDirectory(){
- $('planPage').innerHTML='<div class="directoryIntro"><div><h2 id="planHeading" tabindex="-1">你想用这张 Figure 回答什么问题？</h2><p>从 100 张论文组图中提炼。按研究问题选一套排法，再对照原图看作者如何取舍。</p></div>'+
+ $('planPage').innerHTML='<div class="directoryIntro"><div><h2 id="planHeading" tabindex="-1">你想用这张 Figure 回答什么问题？</h2><p>从 '+items.length+' 张论文组图中提炼。按研究问题选一套排法，再对照原图看作者如何取舍。</p></div>'+
  '<label class="search">'+icon('search')+'<input id="planSearch" type="search" aria-label="搜索组图模板" placeholder="搜索回补、时间、候选、交互…" autocomplete="off" value="'+safe(guideState.search)+'"><kbd>/</kbd></label></div>'+
  '<div id="planGroups" class="chips" aria-label="按研究问题选择模板">'+['',...new Set(PLANS.map(p=>p.group))].map(g=>'<button class="chip" data-group="'+g+'" aria-pressed="'+(g===guideState.group)+'">'+(g||'全部模板')+'</button>').join('')+'</div>'+
  '<div class="planTally"><span id="planCounts" role="status"></span><button id="planReset" data-reset-plan>清空筛选</button><span>排版示意 · 非实验数据</span></div><div id="planCards"></div>'+

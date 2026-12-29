@@ -19,7 +19,7 @@ const paths={
 const icon=name=>'<svg class="ic icon-'+name+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+paths[name]+'"/></svg>';
 document.querySelectorAll('[data-icon]').forEach(el=>el.outerHTML=icon(el.dataset.icon));
 const items=STORIES.map(x=>({family:PAPERS[x.id].journal,...PAPERS[x.id],...x}));
-const orderIds=['pmc13251834','pmc13658770','pmc12270473','osm','pmc13863461','pmc12710707','pmc13443197','pmc11708880','foxo1','pmc13789866','pmc12490218','syk','pmc9097776','pmc7284308','kupffer','pmc12152180','pmc12710716','diapause','pmc13588199','skin','pmc13851623','pmc7618356','snhg9','neurons','arginine','cilia'];
+const orderIds=['pmc13818257','pmc13893719','pmc13841537','pmc13848813','pmc13889730','pmc13251834','pmc13658770','pmc12270473','osm','pmc13863461','pmc12710707','pmc13443197','pmc11708880','foxo1','pmc13789866','pmc12490218','syk','pmc9097776','pmc7284308','kupffer','pmc12152180','pmc12710716','diapause','pmc13588199','skin','pmc13851623','pmc7618356','snhg9','neurons','arginine','cilia'];
 const rank=id=>orderIds.includes(id)?orderIds.indexOf(id):orderIds.length;
 items.sort((a,b)=>rank(a.id)-rank(b.id));
 const find=id=>items.find(x=>x.id===id);
@@ -30,7 +30,7 @@ let mode='wall',family='',journal='',topic='',type='',onlySaved=false,layout='ma
 let filtered=[],current=null,activeStep=-1,sequence=[],lastCols=0,returnFocus=null;
 const pressed=(e,v)=>e.setAttribute('aria-pressed',String(v));
 const themes=['多组比较','通路发现','候选筛选','时间变化','表型关联','跨数据验证','细胞来源'];
-const types=['PCA','火山图','热图','通路富集','GSEA','韦恩图','相关性','时间曲线','去卷积','qPCR'];
+const types=['PCA','火山图','热图','通路富集','GSEA','WGCNA','韦恩图','相关性','时间曲线','去卷积','qPCR'];
 const otherTags=[...new Set(items.flatMap(x=>x.tags))].filter(t=>!types.includes(t)).sort((a,b)=>a.localeCompare(b,'zh-CN'));
 const extraType=$('otherType'),edition=$('journal');
 extraType.add(new Option('更多图型',''));
@@ -93,7 +93,7 @@ function controls(){
  if(plan)return;
  $('guide').textContent=pair?'点击下方图片，在原图中定位':'点击整版图查看面板拆解';
  if(pair){
-  chips('pairChoices',PAIRS.map(a=>a[0]),PAIRS[pairIndex][0],s=>pairIndex=PAIRS.findIndex(a=>a[0]===s));return
+  chips('pairChoices',PAIRS.map(a=>a[0]),PAIRS[pairIndex][0],s=>{pairIndex=PAIRS.findIndex(a=>a[0]===s);changePath(pairHash())});return
  }
  chips('journals',['','Cell','Nature','Science'],family,v=>{family=v;journal=''},n=>items.filter(x=>!n||x.family===n).length,true);
  journalOptions();extraType.value=otherTags.includes(type)?type:'';extraType.classList.toggle('chosen',!!extraType.value);
@@ -136,6 +136,8 @@ function drawWall(){
  });
  g.innerHTML=colHTML.map(str=>'<div class="column">'+str+'</div>').join('')
 }
+const pairSlugs={WGCNA:'wgcna','火山图':'volcano','热图':'heatmap',PCA:'pca','富集分析':'enrichment','交集图':'overlap','双重参照':'reference','时间轨迹':'time','验证队列':'validation'};
+const pairHash=()=> '#pairs/'+pairSlugs[PAIRS[pairIndex][0]];
 function drawPair(){
  const [typeName,q,a,b,lesson]=PAIRS[pairIndex];
  $('gallery').replaceChildren();$('status').textContent='同图型对读　/　0'+(pairIndex+1)+'　'+typeName;
@@ -173,7 +175,7 @@ function clearFilters(){changePath('');mode='wall';onlySaved=false;topic=type=fa
 $('clear').onclick=$('clearAll').onclick=clearFilters;
 $('search').oninput=render;$('sort').onchange=render;
 $('wallBtn').onclick=()=>{changePath('',mode!=='wall');mode='wall';onlySaved=false;render()};
-$('pairsBtn').onclick=()=>{changePath('#pairs',mode!=='pair');mode='pair';render()};
+$('pairsBtn').onclick=()=>{changePath(pairHash(),mode!=='pair');mode='pair';render()};
 $('plansBtn').onclick=()=>showPlans();
 $('saved').onclick=()=>{const on=mode!=='wall'||!onlySaved;clearFilters();onlySaved=on;render()};
 $('about').onclick=()=>$('intro').showModal();$('introBack').onclick=$('closeAbout').onclick=()=>$('intro').close();
@@ -185,7 +187,7 @@ $('support').onclick=$('supportFooter').onclick=()=>supportDialog.showModal();
 $('closeSupport').onclick=()=>supportDialog.close();
 supportDialog.onclose=()=>$('toast').hidden=true;
 $('shareGallery').onclick=()=>{
- const hash=mode==='plan'?guideHash():mode==='pair'?'#pairs':'';
+ const hash=mode==='plan'?guideHash():mode==='pair'?pairHash():'';
  copyText(publicLink(hash),'分享链接');
 };
 $('collapse').onclick=()=>{let hide=$('facets').hidden=!$('facets').hidden;$('collapse').setAttribute('aria-expanded',!hide);$('collapse').innerHTML=(hide?'展开筛选':'收起筛选')+icon(hide?'down':'up')};
@@ -196,7 +198,7 @@ $('random').onclick=()=>{
   const options=PLANS.filter(t=>t!==guideState.plan);
   showPlans(options[Math.floor(Math.random()*options.length)].id);return
  }
- if(mode==='pair'){pairIndex=(pairIndex+1+Math.floor(Math.random()*(PAIRS.length-1)))%PAIRS.length;render();return}
+ if(mode==='pair'){pairIndex=(pairIndex+1+Math.floor(Math.random()*(PAIRS.length-1)))%PAIRS.length;changePath(pairHash());render();return}
  if(!filtered.length){toast('当前没有匹配组图，请先清空筛选');return}
  const pool=filtered.length>1?filtered.filter(x=>x.id!==lastPick):filtered;
  lastPick=pool[Math.floor(Math.random()*pool.length)].id;openDetail(lastPick)
@@ -301,7 +303,7 @@ function browse(dir){
  const next=sequence[(sequence.indexOf(current)+dir+sequence.length)%sequence.length];
  openDetail(next.id,mode==='plan'?planAnchor(next.id):mode==='pair'?PAIRS[pairIndex].slice(2,4).find(a=>a[0]===next.id)[1]:-1)
 }
-detail.onclose=()=>{if(location.hash.startsWith('#fig-'))changePath(mode==='plan'?guideHash():mode==='pair'?'#pairs':'');current=null;activeStep=-1;$('toast').hidden=true;if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true})};
+detail.onclose=()=>{if(location.hash.startsWith('#fig-'))changePath(mode==='plan'?guideHash():mode==='pair'?pairHash():'');current=null;activeStep=-1;$('toast').hidden=true;if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true})};
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');
  if(!b)return;
@@ -344,7 +346,12 @@ function readRoute(){
   openDetail(id);return
  }
  if(detail.open)detail.close();
- mode=hash==='#pairs'?'pair':'wall';render()
+ if(hash==='#pairs'||hash.startsWith('#pairs/')){
+  const slug=hash.split('/')[1]||'volcano';
+  pairIndex=Math.max(0,PAIRS.findIndex(([name])=>pairSlugs[name]===slug));
+  mode='pair';
+ }else mode='wall';
+ render()
 }
 window.addEventListener('hashchange',readRoute);
 readRoute();
