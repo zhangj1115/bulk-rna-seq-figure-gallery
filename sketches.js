@@ -1,5 +1,5 @@
 // Original diagrams for the template browser. Symbols illustrate layouts only.
-function panelSketch(kind){
+function panelSketch(kind,design){
  const teal='#18897f',blue='#477db7',coral='#dc7058',gold='#e5ac53',soft='#b3c4cb',ink='#526575',pale='#e5ecec';
  const cols=[teal,coral,blue,gold];
  const repeat=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
@@ -20,6 +20,62 @@ function panelSketch(kind){
  });
  const miniature=(x,y,s,g)=>'<g transform="translate('+x+' '+y+') scale('+s+')">'+g+'</g>';
  const samples=(x,y,c)=>repeat(6,i=>dot(x+6*(i%3),y+6*Math.floor(i/3),c,2.35));
+ // A two-group sketch uses the same A/B colours throughout, including the
+ // exported draft. Axis titles give orientation without invented measurements.
+ function twoGroups(){
+  const text=(x,y,s,c=ink,size=4.3,turn=false)=>`<text x="${x}" y="${y}" fill="${c}" text-anchor="middle" font-size="${size}" font-family="Arial, sans-serif"${turn?' transform="rotate(-90 '+x+' '+y+')"':''}>${s}</text>`;
+  const axes=(x,y)=>path('M13 4V49H97',ink,.65)+text(55,58,x)+text(6,27,y,ink,4.4,true);
+  const group=i=>i?'Group B':'Group A';
+  const palette=[teal,coral];
+  switch(kind){
+   case 'design':
+    return repeat(2,i=>{
+     const y=10+i*31,c=palette[i];
+     return text(16,y-2,group(i),c,5)+repeat(6,j=>dot(10+6*(j%3),y+4+6*Math.floor(j/3),c,2.25))
+    })+path('M29 17H42V48H29M42 32H56M53 29L56 32L53 35',ink,.9)
+     +text(77,10,'Bulk RNA-seq',ink,5)+repeat(2,j=>repeat(6,i=>rect(60+j*18+i*3,15,2.6,3,palette[j])))
+     +repeat(9,j=>repeat(12,i=>rect(60+i*3,19+j*3,2.75,2.75,heatColors[index(4+(i<6?1:-1)*(j<5?2:-2)+3*rand()-1.5)])))+text(78,54,'Expression',ink);
+   case 'pca':
+    return axes('PC1','PC2')+repeat(2,i=>{
+     const x=i?74:36,y=i?17:35,c=palette[i];
+     return `<ellipse cx="${x}" cy="${y}" rx="17" ry="10" transform="rotate(-24 ${x} ${y})" stroke="${c}" stroke-width=".5" fill="${c}" fill-opacity=".1"/>`
+      +repeat(6,j=>dot(x+[-11,-6,0,3,9,7][j],y+[3,7,-4,0,-1,-8][j],c,1.9,.9))
+      +dot(20,8+i*6,c,1.6)+text(33,9.5+i*6,group(i))
+    });
+   case 'volcano':
+    return axes('log₂ fold change','−log₁₀ FDR')+line(13,32,97,32,soft,.6,'1.5 1.5')+repeat(2,i=>line(43+24*i,5,43+24*i,49,soft,.6,'1.5 1.5'))
+     +repeat(420,()=>{
+      const dx=(rand()+rand()-1)*40,dy=Math.max(0,Math.min(42,Math.abs(dx)*(.31+rand()*.91)+rand()*7-1.5));
+      const sig=Math.abs(dx)>12&&dy>15;
+      return dot(round(55+dx),round(47-dy),sig?(dx<0?blue:coral):soft,sig ? .76 : .62,.77)
+     })+text(28,6,'Down',blue)+text(83,6,'Up',coral);
+   case 'gsea':{
+    const hits=Array.from({length:52},(_,j)=>Math.floor(180*(j/52)**1.65+rand()*2));
+    const positions=new Set(hits);
+    let y=32,d='M13 32';
+    for(let i=0;i<180;i++){
+     y+=.41-(positions.has(i)?73.8/positions.size:0);
+     d+='L'+round(13+(i+1)*84/180)+' '+round(y);
+    }
+    return path('M13 3V35H97',ink,.6)+line(13,32,97,32,soft,.6,'2 1.5')+text(7,20,'Running ES',ink,4.3,true)+path(d,teal,1.15)
+     +hits.map(i=>{const x=round(13+i*84/180);return line(x,37,x,44,ink,.53)}).join('')
+     +repeat(28,i=>rect(13+3*i,45,3.05,4,heatColors[8-Math.round(8*i/27)]))+text(55,57,'Ranked genes');
+   }
+   case 'heat':
+    return repeat(2,i=>text(36+30*i,5,group(i),palette[i])+rect(21+30*i,7,29.6,2.8,palette[i]))
+     +path('M20 14H15V23H20M20 30H15V36H20M15 18H11V33H15M20 42H15V52H20M11 25H7V47H15',ink,.55)
+     +repeat(20,j=>repeat(12,i=>rect(21+5*i,11+j*2.3,4.9,2.25,heatColors[index(4+(i<6?1:-1)*(j<8?2.3:j<12?.7:-2.3)+4*rand()-2)])))
+     +repeat(9,i=>rect(85,14+3.2*i,3.2,3.25,heatColors[8-i]))+text(90,10,'Z-score',ink,3.8)+text(93,17,'+',ink,5)+text(93,30,'0')+text(93,43,'−',ink,5);
+   case 'points':
+    return axes('','Expression')+repeat(2,i=>{
+     const x=35+40*i,y=36-i*17,c=palette[i];
+     return rect(x-9,y-6,18,12,c,1).replace('/>',' fill-opacity=".15"/>')+line(x-9,y,x+9,y,c,1.2)
+      +line(x,y-11,x,y-6,c,.7)+line(x,y+6,x,y+11,c,.7)+line(x-4,y-11,x+4,y-11,c,.7)+line(x-4,y+11,x+4,y+11,c,.7)
+      +repeat(6,j=>dot(x+[0,-3,3,5,-6,0][j],y+[-11,-6,-3,3,6,11][j],c,1.7))+text(x,57,group(i),c,4.7)
+    });
+  }
+ }
+
  function chart(){
   switch(kind){
   case 'design': return samples(10,13,teal)+samples(10,40,coral)+path('M29 16H44V43H29 M44 30H58',ink,1.3)+arrow(56,30,66,30)+repeat(5,i=>rect(71,12+i*8,[20,14,24,16,21][i],5,cols[i%4],1));
@@ -58,5 +114,5 @@ function panelSketch(kind){
   default:throw Error('Unknown panel sketch '+kind)
   }
  }
- return '<svg aria-hidden="true" viewBox="0 0 102 60" xmlns="http://www.w3.org/2000/svg">'+chart()+'</svg>'
+ return '<svg aria-hidden="true" viewBox="0 0 102 60" xmlns="http://www.w3.org/2000/svg">'+((design==='two'&&twoGroups())||chart())+'</svg>'
 }

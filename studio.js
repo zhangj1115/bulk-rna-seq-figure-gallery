@@ -28,6 +28,7 @@ function startStudio(){
    renderStudio();toast('已同步另一个标签页中的方案')
   }
  });
+ setupDesignFilters();
  const host=$('studioPage');
  host.addEventListener('click',studioClick);
  $('studioDialog').addEventListener('click',studioClick);
@@ -50,10 +51,11 @@ function showStudio(view,push=true){
  if(detail.open){returnFocus=null;detail.close()}
  mode=view;changePath('#'+view,push);render();
  window.scrollTo({top:0,behavior:'instant'});
- if(push)$('studioHeading').focus({preventScroll:true});
+ if(push)$(view==='design'?'designBtn':'studioHeading').focus({preventScroll:true});
 }
 function renderStudio(){
- $('studioPage').innerHTML=mode==='design'?designView():workbenchView();
+ $('studioPage').classList.toggle('design-page',mode==='design');
+ $('studioPage').innerHTML=mode==='design'?'<div id="proposal"></div><aside id="proposalRefs" aria-label="参考组图"></aside>':workbenchView();
  if(mode==='design')paintRecommendation();
 }
 function studioReferences(){
@@ -72,74 +74,108 @@ function studioCases(){
    <strong>${safe(it.q)}</strong><span class="refNote"><b>${it.steps[index][0]}</b> ${safe(note)}</span></span></button>`
  }).join('')}</div></section>`;
 }
-function designView(){
- const state=figureState;
- return `<div class="st-heading">
-  <div><h2 id="studioHeading" tabindex="-1">我要组图</h2><p>选好实验设计和手头的结果，看看哪些面板能一起回答你的问题。</p></div>
-  <div class="st-example"><label for="preset">试试示例</label><select id="preset">
-  ${studioOption(-1,'自定义方案',state.preset)}${FIGURE_PRESETS.map(([name],i)=>studioOption(i,name,state.preset)).join('')}</select></div>
- </div>
- <div class="design-layout">
-  <div class="st-card design-form">
-   <div class="st-step"><h3><b>01</b> 实验设计</h3>
-    <div class="designs">${Object.entries(FIGURE_DESIGNS).map(([key,[name]])=>`<button data-design="${key}" aria-pressed="${state.design===key}">${name}</button>`).join('')}</div></div>
-   <div class="st-step"><h3><b>02</b> 已有结果 <span id="chosenCount"></span><button data-fn="clearEvidence" class="st-link">清空</button></h3>
-    <div class="evidence">${Object.entries(FIGURE_EVIDENCE).map(([key,name],i)=>`<button data-evidence="${key}" aria-pressed="${state.evidence.includes(key)}" ${i>=12?'data-more':''}>${icon('check')}${name}</button>`).join('')}</div>
-    <button class="st-link more-evidence" data-fn="more"></button></div>
-   <div class="st-step"><h3><b>03</b> <label for="figureGoal">研究目标</label></h3>
-    <select id="figureGoal">${studioOption('','根据设计和结果自动推荐',state.goal)}${Object.entries(FIGURE_GOALS).map(([k,v])=>studioOption(k,v,state.goal)).join('')}</select>
-    <p class="st-tip">按选择实时更新，无需上传数据。</p>
-    <button data-fn="viewProposal" class="btn primary mobile-view">查看推荐方案 ${icon('down')}</button></div>
-  </div>
-  <div id="proposal"></div>
- </div><div id="proposalRefs"></div>`;
+// The same filters stay in place when a reader returns from a paper or the workbench.
+const commonGoals={'':'自动推荐',pathway:'通路发现',candidate:'候选筛选',mechanism:'机制探索',hypothesis:'假设复核',shared:'共同与特异变化',time:'时间变化',phenotype:'表型解释'};
+function setupDesignFilters(){
+ const filters=$('designFilters'),toggle=$('toggleDesign');
+ $('preset').innerHTML=studioOption(-1,'自定义方案',-1)+FIGURE_PRESETS.map(([name],i)=>studioOption(i,name)).join('');
+ filters.innerHTML=`<div class="facet" role="group" aria-label="实验设计"><span>实验设计</span>
+  <div class="chips designs">${Object.entries(FIGURE_DESIGNS).map(([key,[name]])=>`<button class="chip" data-design="${key}">${name}</button>`).join('')}</div></div>
+ <div class="facet" role="group" aria-label="已有结果，可多选"><span>已有结果</span>
+  <div class="chips evidence">${Object.entries(FIGURE_EVIDENCE).map(([key,name])=>`<button class="chip" data-evidence="${key}">${icon('check')}${name}</button>`).join('')}
+   <button class="chip" data-fn="more"></button><button class="st-link" data-fn="clearEvidence">清空</button></div></div>
+ <div class="facet" role="group" aria-label="研究目标"><span>研究目标</span>
+  <div class="chips goals">${Object.entries(commonGoals).map(([key,name])=>`<button class="chip" data-goal="${key}" title="${safe(FIGURE_GOALS[key]||'根据实验设计和已有结果推荐')}">${name}</button>`).join('')}
+   <select id="figureGoal" aria-label="研究目标"></select></div></div>`;
+ const screen=matchMedia('(max-width: 665px)');
+ function setGoalOptions(){
+  const goals=Object.entries(FIGURE_GOALS).filter(([k])=>screen.matches||!(k in commonGoals));
+  $('figureGoal').innerHTML=studioOption('',screen.matches?'自动推荐':'更多目标','')+goals.map(([k,v])=>studioOption(k,v)).join('');
+  if(mode==='design')syncDesignFilters();
+ }
+ setGoalOptions();
+ screen.addEventListener('change',setGoalOptions);
+ toggle.onclick=()=>{
+  filters.hidden=!filters.hidden;
+  toggle.setAttribute('aria-expanded',!filters.hidden);
+  toggle.innerHTML=filters.hidden?'展开筛选'+icon('down'):'收起筛选'+icon('up');
+ };
+ filters.addEventListener('click',studioClick);
+ filters.addEventListener('change',studioChange);
+ $('preset').addEventListener('change',studioChange);
+}
+function designReferences(){
+ const rows=studioReferences();
+ return `<section class="studio-refs">
+  <div class="status"><h2>参考组图</h2><span><b>${rows.length}</b> 版</span><span class="guide">点击查看对应面板</span></div>
+  <div class="paper-list">${rows.map(([id,index,note])=>{
+   const it=find(id);
+   return `<article class="card">${meta(it)}
+    <div class="paper-content">
+     ${art(it,index)}
+     <div class="paper-text"><button class="question planRef" ${action(it,index)}>${safe(it.q)}</button>
+     <p class="refNote"><b>${safe(it.steps[index][0])}</b> ${safe(note)}</p>
+     <div class="paper-foot">${palette(it)}<button class="st-link" ${action(it,index)}>组图拆解 →</button></div></div>
+    </div></article>`;
+  }).join('')}</div></section>`;
 }
 function studioGrid(panels,edit=false,cols=0){
- const n=panels.length;
+ const n=panels.length,design=edit?currentDoc().design:figureState.design;
  return `<div class="figure-grid ${edit?'editor-grid':''}" style="--grid-cols:${cols||figureColumns(n)||1}">
  ${panels.map((p,i)=>{
   const attributes=edit?`draggable="true" data-tile="${i}" aria-pressed="${i===figureState.selected}"`:`data-preview-panel="${i}" aria-expanded="false" aria-controls="previewNote"`;
   return `<button class="figure-cell" ${attributes}>
     <span class="cell-heading"><b>${figureLetter(i)}</b><strong>${safe(p.label||'未命名面板')}</strong>${edit?icon('drag'):''}</span>
-    <span class="figure-drawing">${panelSketch(p.kind)}</span>
+    <span class="figure-drawing">${panelSketch(p.kind,design)}</span>
     <span class="cell-q">${safe(p.question||'填写面板问题')}</span>
    </button>`;
  }).join('')}</div>`;
+}
+function syncDesignFilters(plan=recommendFigure(figureState).plan){
+ const state=figureState,narrow=matchMedia('(max-width: 665px)').matches;
+ const relevant=FIGURE_RULES[plan.id].join(' ').split(/[ /]/);
+ document.querySelectorAll('[data-goal]').forEach(b=>pressed(b,b.dataset.goal===state.goal));
+ $('figureGoal').classList.toggle('chosen',!(state.goal in commonGoals));
+ $('preset').value=state.preset;
+ $('figureGoal').value=!narrow&&state.goal in commonGoals?'':state.goal;
+ document.querySelectorAll('[data-design]').forEach(b=>pressed(b,b.dataset.design===state.design));
+ document.querySelectorAll('[data-evidence]').forEach((b,i)=>{
+  const picked=state.evidence.includes(b.dataset.evidence);
+  pressed(b,picked);b.hidden=i>=(narrow?8:12)&&!picked&&!relevant.includes(b.dataset.evidence)&&!state.expanded
+ });
+ const more=document.querySelector('[data-fn="more"]');
+ more.innerHTML=(state.expanded?'收起未选项':'更多结果')+icon(state.expanded?'up':'down');
+ more.setAttribute('aria-expanded',state.expanded);
 }
 function paintRecommendation(){
  const state=figureState;
  const sel=state.evidence;
  const {plan,panels,reason,gaps,extras,trim,mismatch}=recommendFigure(state);
- const relevant=FIGURE_RULES[plan.id].join(' ').split(/[ /]/);
- $('chosenCount').textContent=sel.length+' 项';
- $('preset').value=state.preset;
- $('figureGoal').value=state.goal;
- document.querySelectorAll('[data-design]').forEach(b=>pressed(b,b.dataset.design===state.design));
- document.querySelectorAll('[data-evidence]').forEach(b=>{
-  const picked=sel.includes(b.dataset.evidence);
-  pressed(b,picked);b.hidden='more' in b.dataset&&!picked&&!relevant.includes(b.dataset.evidence)&&!state.expanded
- });
- const more=document.querySelector('[data-fn="more"]');
- more.innerHTML=(state.expanded?'收起未选项':'更多结果')+icon(state.expanded?'up':'down');
- more.setAttribute('aria-expanded',state.expanded);
- const title=mismatch?'先描述已有比较':plan.name;
+ syncDesignFilters(plan);
+ const title=mismatch?'先描述已有比较':plan.ask;
  const gapBox=gaps.length?`<div class="evidence-gap"><b>证据还缺什么</b> ${gaps.map(safe).join(' ')}</div>`:'';
- $('proposal').innerHTML=`<div class="st-card proposal-card">
-  <div class="proposal-head"><div><div class="st-overline">推荐方案 <span>·</span> ${panels.length} 个面板</div>
-  <h3 aria-live="polite">${title}</h3></div>
-  ${studioButton('use','带入工作台 '+icon('right'),'','primary use-plan')}</div>
-  <div class="st-route">${mismatch?'当前目标 · '+plan.name:panels.length===1?'目前仅有一格，待补充结果':plan.route}</div>
+ $('proposal').innerHTML=`<div class="status"><h2>推荐方案</h2><span>已选 <b>${sel.length}</b> 项结果</span><span>共 <b>${panels.length}</b> 个面板</span><span class="guide">点击面板查看排法</span></div>
+ <article class="st-card proposal-card">
+  <div class="proposal-head">
+   <div><div class="st-overline">${icon('plan')}${plan.name}</div>
+    <h3 aria-live="polite">${title}</h3>
+    <div class="st-route">${mismatch?'当前目标 · '+plan.ask:panels.length===1?'目前仅有一格，待补充结果':plan.route}</div></div>
+   ${studioButton('use','带入工作台 '+icon('right'),'','primary use-plan')}
+  </div>
   ${gapBox}
-  <div class="figure-pad">${studioGrid(panels)}</div>
-  <div class="st-line proposal-caption"><span>点击面板查看排法</span><span>排版示意 · 不含实验数据</span></div>
+  ${studioGrid(panels)}
+  <div class="st-line proposal-caption"><button class="st-link" data-fn="recipe">${icon('plan')} 查看完整模板 ${icon('right')}</button><span>排版示意 · 不含实验数据</span></div>
   <div id="previewNote" aria-live="polite" hidden></div>
   <div class="why-lines"><div><b>为什么这样排</b><span>${reason}</span></div>
   <div><b>如何精简</b><span>${mismatch?'仅展示现有组别，说明参照和比较方向。':trim}</span></div>
   <div><b>结论边界</b><span>${safe(plan.limit)}</span></div></div>
   ${extras.length&&!mismatch?`<details class="omissions"><summary>已省略的核心面板 · ${extras.length} 项</summary><p>${extras.join('。')}。</p></details>`:''}
-  <button class="st-link full-recipe" data-fn="recipe">查看原模板 · ${plan.name} ${icon('right')}</button>
- </div>`;
- $('proposalRefs').innerHTML=studioCases();
+ </article>`;
+ const refs=$('proposalRefs');
+ if(refs.dataset.plan!==plan.id){
+  refs.dataset.plan=plan.id;
+  refs.innerHTML=designReferences();
+ }
 }
 function storeDocs(){
  const state=figureState;
@@ -176,7 +212,7 @@ function importTemplate(p,full,title){
 function importProposal(){
  const {evidence,design}=figureState;
  const {plan,panels,limit,gaps,mismatch}=recommendFigure(figureState);
- createFigureDoc({title:mismatch?'已有比较 · '+plan.name:plan.name,question:plan.ask,plan:plan.id,panels,limit,gaps,
+ createFigureDoc({design,title:mismatch?'已有比较 · '+plan.name:plan.name,question:plan.ask,plan:plan.id,panels,limit,gaps,
   context:FIGURE_DESIGNS[design][0]+' · '+(evidence.map(x=>FIGURE_EVIDENCE[x]).join('、')||'未选择结果')});
 }
 function workbenchView(){
@@ -221,7 +257,7 @@ function docRoute(d){
 function panelInspector(p,i,n){
  return `<div class="st-line"><h3><b>${figureLetter(i)}</b> 面板编辑</h3>
  <div class="st-actions">${tinyBtn('prevPanel','前移面板','left',i===0)}${tinyBtn('nextPanel','后移面板','right',i===n-1)}${tinyBtn('remove','移除面板','trash')}</div></div>
- <button class="change-chart" data-fn="replace"><span>${panelSketch(p.kind)}</span>替换图型 ${icon('swap')}</button>
+ <button class="change-chart" data-fn="replace"><span>${panelSketch(p.kind,currentDoc().design)}</span>替换图型 ${icon('swap')}</button>
  ${p.basis?`<div class="panel-basis">依据　${safe(p.basis)}</div>`:''}
  <label>面板名称<input data-field="label" value="${safe(p.label)}" maxlength="38" placeholder="例如，差异基因"></label>
  <label>这一格回答什么问题？<textarea data-field="panelQ" rows="2" maxlength="250">${safe(p.question)}</textarea></label>
@@ -310,12 +346,13 @@ function studioModal(title,body){
 }
 function choosePanel(replace){
  studioModal(replace?'替换图型':'添加面板',`<p class="st-tip">${replace?'将替换这一格的名称、问题和备注，可撤销。':'选择图型，添加后可修改名称和问题。'}</p>
- <div class="chart-picker">${PANEL_LIBRARY.map(([kind,label],i)=>`<button data-chart="${i}" data-replace="${+replace}">${panelSketch(kind)}<span>${safe(label)}</span></button>`).join('')}</div>`)
+ <div class="chart-picker">${PANEL_LIBRARY.map(([kind,label],i)=>`<button data-chart="${i}" data-replace="${+replace}">${panelSketch(kind,currentDoc().design)}<span>${safe(label)}</span></button>`).join('')}</div>`)
 }
 function studioClick(e){
  const button=e.target.closest('button');if(!button)return;
  const data=button.dataset,state=figureState,d=currentDoc(),i=state.selected,modal=$('studioDialog');
- if(data.design||data.evidence){
+ if(data.design||data.evidence||'goal' in data){
+  if('goal' in data)state.goal=data.goal;
   if(data.design){state.design=data.design}
   if(data.evidence){
    const k=data.evidence;
@@ -345,8 +382,7 @@ function studioClick(e){
  }
  switch(data.fn){
   case 'clearEvidence':state.preset=-1;state.evidence=[];paintRecommendation();break;
-  case 'more':state.expanded=!state.expanded;paintRecommendation();break;
-  case 'viewProposal':$('proposal').scrollIntoView({block:'start'});break;
+  case 'more':state.expanded=!state.expanded;syncDesignFilters();break;
   case 'recipe':showPlans(recommendFigure(state).plan.id);break;
   case 'use':importProposal();break;
   case 'design':showStudio('design');break;
@@ -404,7 +440,7 @@ function studioSVG(d){
   const imageY=18+Math.max(...labels.map(v=>v.length))*23;
   const height=imageY+159+Math.max(...qs.map(v=>v.length))*20;
   row.forEach((p,i)=>{
-   const chart=panelSketch(p.kind).replace('<svg ','<svg x="35" y="'+imageY+'" width="247" height="142" ');
+   const chart=panelSketch(p.kind,d.design).replace('<svg ','<svg x="35" y="'+imageY+'" width="247" height="142" ');
    body+=`<g transform="translate(${27+i*330},${y})"><rect width="317" height="${height}" rx="9" fill="white" stroke="#d8e2e1"/>
     <title>${xml(p.note)}</title><text x="14" y="28" font-weight="700" font-size="19" fill="#08746b">${figureLetter(j+i)}</text>
     ${lines(labels[i],42,28,16,'#182937',600)}${chart}${lines(qs[i],16,imageY+161,13,'#405560')}</g>`

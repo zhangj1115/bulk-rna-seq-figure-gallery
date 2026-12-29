@@ -60,3 +60,21 @@ test('export follows reordered panels and quotes XML text',()=>{
  assert.ok(md.includes('### A · '+panels[0].label));
  assert.ok(!svg.includes('NaN'));
 });
+
+test('the gallery and both studio tools share one navigation strip',()=>{
+ const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
+ const nav=html.match(/<nav class="tabs"[^>]*>([\s\S]*?)<\/nav>/)[1];
+ const sections=['wallBtn','plansBtn','pairsBtn','designBtn','studioBtn'];
+ assert.deepEqual(Array.from(nav.matchAll(/<button id="([^"]+)"/g),m=>m[1]),sections);
+ for(const id of sections)assert.equal(html.split('id="'+id+'"').length,2);
+});
+test('two-group previews and exported drawings keep the same group labels',()=>{
+ const panels=recommendFigure({design:'two',evidence:FIGURE_PRESETS[0][3].split(' ')}).panels;
+ const svg=studioSVG({title:'示例',question:'',design:'two',columns:3,panels});
+ for(const panel of panels){
+  const chart=panelSketch(panel.kind,'two');
+  assert.ok(!/NaN|undefined/.test(chart));
+  if(['design','pca','heat','points'].includes(panel.kind))assert.ok(chart.includes('Group A')&&chart.includes('Group B'));
+  assert.ok(svg.includes(chart.slice(chart.indexOf('>')+1)));
+ }
+});

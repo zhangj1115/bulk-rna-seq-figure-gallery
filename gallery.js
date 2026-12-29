@@ -83,7 +83,7 @@ function chips(id,options,active,choose,count,showDot=false){
  const area=$(id);area.replaceChildren();
  options.forEach(name=>{
   const b=document.createElement('button');b.className='chip'+(showDot?' '+name:'');pressed(b,name===active);
-  b.innerHTML=(showDot&&name?'<i class="dot"></i>':'')+(name?(showDot?name+' 系列':name):'全部')+(count?'<b>'+count(name)+'</b>':'');
+  b.innerHTML=(showDot&&name?'<i class="dot"></i>':'')+(name?(showDot?'<span>'+name+'<span class="series"> 系列</span></span>':name):'全部')+(count?'<b>'+count(name)+'</b>':'');
   b.onclick=()=>{choose(name);render();const on=area.querySelector('[aria-pressed=true]');on?.focus({preventScroll:true});if(on&&area.scrollWidth>area.clientWidth)area.scrollLeft=on.offsetLeft-area.offsetLeft-10};area.append(b)
  })
 }
@@ -96,8 +96,10 @@ function controls(){
  $('planPage').hidden=!plan;$('status').parentElement.hidden=plan||designing;
  $('studioPage').hidden=!designing;$('random').hidden=designing;
  pressed($('designBtn'),mode==='design');pressed($('studioBtn'),mode==='studio');
- $('designBtn').closest('.topline').classList.toggle('creating',designing);
+ $('designTools').hidden=mode!=='design';
+ $('designFilters').hidden=mode!=='design'||$('toggleDesign').getAttribute('aria-expanded')==='false';
  $('random').title=plan?'随机选一套模板':'随机灵感';
+ $('random').setAttribute('aria-label',$('random').title);
  $('toTop').lastChild.textContent=plan||designing?'顶部':'筛选';
  $('toTop').title=plan||designing?'返回顶部':'返回筛选区';
  $('toTop').setAttribute('aria-label',$('toTop').title);
