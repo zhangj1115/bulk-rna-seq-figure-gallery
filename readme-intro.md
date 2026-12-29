@@ -1,35 +1,121 @@
-# Bulk RNA-seq Figure Gallery
+<div align="center">
 
-**用研究问题组织一张 Figure。** 浏览论文原图，逐步理解面板间的关系，再按手头的数据选择组图模板。
+🌐 **简体中文** · [English](README.en.md)
 
-[在线浏览 100 张组图](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) · [按研究问题选模板](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) · [同图型对读](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs)
+<a href="https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/"><img src="docs/banner.svg" alt="Bulk RNA-seq Figure Gallery，点击进入在线画廊。右侧为六格组图示意。" width="920"></a>
 
-如果对你有帮助，欢迎给项目点 Star，或通过网页的「支持作者」分享给同学。[推荐论文或反馈错误](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new)时，请附上论文 DOI 和图号，方便核对。
+# 🧬 Bulk RNA-seq 论文组图指南
 
-下载仓库 ZIP 并解压，双击 `index.html` 即可浏览。正文和图片均可离线查看，论文原文需要联网。
+**火山图、热图和富集图都画好了，怎么把它们排成一张能回答研究问题的 Figure？**
 
-要生成方便携带的单文件版本，在项目目录用 Node.js 运行 `node package-offline.mjs`。脚本会检查数据、更新来源表，并在上一级目录生成 `Bulk-RNA-seq-组图指南.html`。
+<!-- badges -->
 
-100 篇研究论文各选一张正文组图，来自 22 本期刊，包括三大正刊 11 张和系列期刊 89 张。按出版系列统计，Cell Press 40 张（含 iScience），Nature Portfolio 32 张，Science 系列 28 张。
+[**🌐 打开在线画廊**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)　·　[**🧩 选组图模板**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates)　·　[**🔍 同图型对读**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs)　·　[**📚 论文索引**](docs/figures.md)　·　[**♡ 支持作者**](#support)
 
-- 在「组图画廊」按问题、期刊或图型筛选。按 / 搜索，支持同时输入多个关键词。
-- 点击组图看逐步解读。点步骤定位大致区域，再点一次返回整版。拖动平移、滚轮或双指缩放、左右键切换、Esc 关闭。
-- 在「同图型对读」比较两种组图方法。每版底部可复制参考色值和中文提纲。收藏存储在当前浏览器中。
-- 按 Europe PMC、PMC 开放全文和期刊网站的原图、图注核对。收录范围含组织、培养群体、分选细胞等 bulk RNA-seq。单靠单细胞汇总的组图不计入。Bulk 栏包含直接从 bulk 结果派生的富集、映射等分析，混合技术图中的其他读数见逐版解读。
-- 研究问题、阅读顺序、组图建议与证据边界为本站解读。面板框是可关闭的界面标记。本站供非商业学习交流，原图文件未改动。下表列文章许可，单独署名的第三方材料适用其各自条款，请核对相应图注。
-- 界面参考 [CNS Paper Figure Gallery](https://daydayup-xq.github.io/cns-paper-figure-gallery/)。
+</div>
 
-## [组图模板](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates)
+从 **Cell、Nature、Science 及其系列期刊**中选出 100 篇研究论文，每篇精读一张正文组图。打开原图，跟着面板逐步看作者如何提出问题、挑出关键证据，再用另一种数据复核。轮到自己组图时，可以按研究问题选一套排法，改写图题，导出提纲。
 
-先按研究问题选择一套排法，再根据数据切换核心版（A–D）或扩展版（A–F）。示意图只说明版式，不包含实验数据。图题里的方括号供自行改写。草稿仅在本次页面打开期间保留，可复制或下载 Markdown 提纲。原图沿用论文中的面板字母。
+> **第一次来？** 有差异分析结果，先看 [从差异到通路](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/pathway)。想解释为什么选某个基因，先读下面这张图。网页无需登录，手机和电脑都能打开。
 
-每篇文章选取一个适合借鉴的步骤，按主要组图思路归类。下表统计本站案例数量，不用于推断研究设计或图型的发表频率。
+## 🔬 读一张真图，火山图为什么放在中间？
 
-| 编号 | 模板 | 研究问题 | 组图顺序 | 案例 |
-|---|---|---|---|---|
+[![Wang 等的 Science 图 1。A 为差异基因分类，B 为标出 Snhg9 的火山图，C 为三组小鼠的 qPCR 结果。点击查看逐格解读。](figures/snhg9.jpg)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-snhg9)
+
+<sub>Wang et al. · Science (2023) · Fig. 1 · [论文](https://doi.org/10.1126/science.ade0522) · [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC10688608/#F1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 原图未修改</sub>
+
+只看中间那颗红点，读者会问两件事。**为什么看这个基因？换种方法还能看到同样的变化吗？** 左右两格正好接住了这两个问题。
+
+| 面板 | 读者想知道什么 | 这一步怎样接到下一步 |
+| :--- | :--- | :--- |
+| **A · 分类** | 候选来自哪里？ | 1,471 个差异基因中有 60 个非蛋白编码基因，其中 42 个归入 lncRNA gene 类。读者知道了为什么接下来聚焦长非编码 RNA。 |
+| **B · 火山图** | *Snhg9* 在哪一侧？ | 横轴标明常规饲养组相对无菌组的变化方向。*Snhg9* 位于左侧，下一格就能核对常规组的表达量是否更低。 |
+| **C · qPCR** | 换一种测量方法，方向还一致吗？ | 保留原来两组，加入抗生素处理组，每个点代表一只小鼠。读者既能看组间方向，也能看组内差异。 |
+
+**移到自己的论文里**，先写下候选的筛选依据，再决定标哪个点。这里的 qPCR 支持表达变化，单凭这三格还解释不了基因的功能。
+
+同样是火山图，[Hoagland 等的 Science 图 4](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-osm)要回答的是哪些变化能在补回 OSM 后恢复。作者把两列火山图并排放，接着用分簇热图比较多组表达模式。**下一格接 qPCR 还是热图，取决于你想复核一个候选，还是追踪一批基因。** [并排对读这两篇 →](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs)
+
+## 🧩 按研究问题选一套排法
+
+点开模板名，先看 **核心版 A–D**。如果确实有额外证据，再切到 **扩展版 A–F**。点任一面板能看到它要回答的问题，点下方的论文案例能直接定位到原图。示意图只展示排版，字母沿用模板自己的顺序。
+
+| 你的研究问题 | 打开模板 | 组图顺序 | 案例 |
+| :--- | :--- | :--- | ---: |
 <!-- plans -->
 
-## 论文、图号与授权
+每个案例按最值得借鉴的一步归入一套模板。案例数反映本项目的选例分布，不能推断某种排法在全部论文中的使用频率。
 
-| 分类 | 研究问题 | 来源 | 图注 | Bulk 面板 | DOI | 文章许可 |
-|---|---|---|---|---|---|---|
+## 🧭 三种浏览方式
+
+| 手头有什么 | 从哪里开始 | 能带走什么 |
+| :--- | :--- | :--- |
+| 一个研究问题 | [组图模板](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) | 数据需求、每格的任务、删减建议和可改写的图题。可复制提纲或下载 Markdown。 |
+| 一张想读懂的论文图 | [组图画廊](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) | 按期刊、问题或图型筛选。点解读步骤定位原图，再点一次回到整版。可复制中文提纲和单图链接。 |
+| 几张待排版的图 | [同图型对读](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) | 对照两篇论文，比较同类图如何承担不同任务。共 8 组，涵盖火山图、热图、PCA、富集分析等。 |
+
+**读图快捷键**　按 `/` 搜索，多个关键词用空格隔开。打开原图后，按 `←`、`→` 切换，按 `Esc` 关闭。也可拖动、滚轮或双指缩放。
+
+**🎨 取色与收藏**　点色块复制 HEX，点 `R` 复制整组配色向量。颜色从原图像素近似提取。星标收藏只在当前浏览器保存，图题草稿请在离开页面前导出。
+
+## 🤖 请 AI 帮你检查组图逻辑
+
+选好模板，下载 Markdown 提纲，附上自己的研究问题和可分享的结果摘要。下面这段话可以直接复制。
+
+```text
+我要回答的问题是【填写问题】。我已有的结果是【列出结果和比较方向】。
+请对照我提供的组图提纲，为每个面板写一句它能支持的结论。
+如果删掉这一格，读者会缺少什么证据？如果两格回答同一个问题，建议保留哪一格？
+最后列出目前证据无法支持的结论。不要补造实验、数值或显著性。
+```
+
+## 📊 收录范围
+
+<!-- stats -->
+
+收录组织、分选细胞、培养细胞群体等样本的 bulk RNA-seq 结果。仅由单细胞数据汇总得到的组图不计入。混合技术的 Figure 会标出 bulk 面板，包含由这些结果得到的富集分析等。
+
+[**查看 100 篇论文的完整索引 →**](docs/figures.md) 每条都能查到组图解读、论文 DOI、图号、PMC 图注、bulk 面板及文章许可。
+
+## 🚀 在线和离线使用
+
+- **直接浏览**　打开 [在线画廊](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)，无需安装软件。
+- **离线看图**　[下载项目 ZIP](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/heads/main.zip)，解压后双击 `index.html`。查看论文原文需要联网。
+
+<details>
+<summary>维护项目或生成单文件离线版</summary>
+
+安装 Node.js 后，在项目根目录执行以下命令，无需安装 npm 依赖。
+
+```bash
+node package-offline.mjs
+```
+
+脚本检查图片、面板和模板对应关系，更新 README、横幅与来源索引，并在上一级目录生成 `Bulk-RNA-seq-组图指南.html`。
+
+| 文件 | 用途 |
+| --- | --- |
+| `papers.js`、`stories.js`、`more.js`、`figures/` | 论文元数据、原图、中文解读、定位区域及对读案例 |
+| `templates.js`、`sketches.js`、`planner.js` | 模板、面板示意与提纲导出 |
+| `index.html`、`gallery.js`、`gallery.css`、`templates.css` | 静态网页与交互 |
+| `readme-intro.md`、`docs/build-readme.mjs` | 中文 README 文案和自动生成的表格、横幅、索引 |
+
+</details>
+
+<a id="support"></a>
+
+## ♡ 支持作者
+
+如果你在这里找到了一张值得带去组会的图，欢迎在 [GitHub 仓库](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery) 右上角点 **Star**，也可以通过网页的「支持作者」复制链接分享给同学。
+
+[推荐一张好图](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new?title=Figure%20suggestion) 时，请附上 **DOI、图号，以及你觉得哪两格衔接得好**。[反馈解读或标注问题](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new?title=Figure%20correction) 时，注明对应面板，方便逐格核对。
+
+## 📌 引用、版权与致谢
+
+引用论文结果或图片时，请引用原论文并注明图号。引用本项目整理的模板或中文解读时，可使用下面的格式，并补上访问日期。
+
+> [zhangj1115](https://github.com/zhangj1115). *Bulk RNA-seq Figure Gallery · 转录组论文组图指南*. [https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)
+
+原图版权归原作者及相应权利人所有。项目供非商业学习交流，图片文件保持原样，定位框是可以关闭的网页标记。请查阅[逐图许可及第三方素材说明](docs/figures.md)。组图顺序、取舍建议和证据边界是本项目的解读。
+
+感谢原论文作者、[PubMed Central](https://pmc.ncbi.nlm.nih.gov/) 和 [Europe PMC](https://europepmc.org/)。画廊界面及本页编排参考了 [daydayup-xq 的 CNS Paper Figure Gallery](https://github.com/daydayup-xq/cns-paper-figure-gallery)。

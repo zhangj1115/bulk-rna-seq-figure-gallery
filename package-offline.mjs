@@ -5,6 +5,7 @@ import {dirname} from 'node:path';
 import {runInNewContext, Script} from 'node:vm';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
+import {buildReadme} from './docs/build-readme.mjs';
 process.chdir(dirname(fileURLToPath(import.meta.url)));
 const read=f=>readFileSync(f,'utf8');
 const dataset=['papers.js','stories.js','more.js','templates.js','sketches.js','planner.js'].map(read).join('\n');
@@ -67,12 +68,5 @@ new Script(scripts);
 assert.ok(!/<\/script/i.test(scripts));
 const html=read('index.html').replace(/<link rel="stylesheet" href="(gallery|templates)\.css">/g,(_,name)=>'<style>'+read(name+'.css')+'</style>').replace(/<script defer[^>]+><\/script>/g,'').replace('</body>',()=>'<script>\n'+scripts+'\n</script></body>');
 writeFileSync('../Bulk-RNA-seq-组图指南.html',html);
-const table=stories.map(st=>{
- const x=records[st.id];
- return '| '+[st.topic,st.q,x.author+' et al. · '+x.journal+' '+x.year,'[Fig. '+x.fig+'](https://pmc.ncbi.nlm.nih.gov/articles/'+x.pmc+'/#'+x.anchor+')',st.bulk,'['+x.doi+'](https://doi.org/'+x.doi+')','[CC '+x.lic.toUpperCase()+' 4.0](https://creativecommons.org/licenses/'+x.lic+'/4.0/)'].join(' | ')+' |'
-}).join('\n');
-const notes=stories.filter(st=>st.credit).map(st=>'- '+records[st.id].author+' et al. [图注](https://pmc.ncbi.nlm.nih.gov/articles/'+records[st.id].pmc+'/#'+records[st.id].anchor+') · ['+st.credit+']('+st.creditURL+')').join('\n');
 const site=html.match(/<link rel="canonical" href="(https:[^"]+)">/)[1];
-const guideList=plans.map((p,i)=>'| '+String(i+1).padStart(2,'0')+' | ['+p.name+']('+site+'#templates/'+p.id+') | '+p.ask+' | '+p.route+' | '+examples[p.id].length+' |').join('\n');
-const index=read('readme-intro.md').trimEnd().replace('<!-- plans -->',guideList)+'\n'+table+'\n\n## 图中单独标注的素材\n\n'+notes+'\n\n## 维护\n\npapers.js 和 stories.js 保留首批十篇文献与解读。more.js 收录新增论文、解读、分区坐标及对读。templates.js 保存问题、面板、图题和原图案例映射。sketches.js 绘制排版示意图，planner.js 与 templates.css 控制模板页。修改后运行 node package-offline.mjs 检查数据并更新本表和单文件页面。\n';
-writeFileSync('README.md',index);
+buildReadme({records,stories,pairs,plans,examples,sketch,steps,site});

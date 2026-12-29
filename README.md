@@ -1,168 +1,139 @@
-# Bulk RNA-seq Figure Gallery
+<div align="center">
 
-**用研究问题组织一张 Figure。** 浏览论文原图，逐步理解面板间的关系，再按手头的数据选择组图模板。
+🌐 **简体中文** · [English](README.en.md)
 
-[在线浏览 100 张组图](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) · [按研究问题选模板](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) · [同图型对读](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs)
+<a href="https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/"><img src="docs/banner.svg" alt="Bulk RNA-seq Figure Gallery，点击进入在线画廊。右侧为六格组图示意。" width="920"></a>
 
-如果对你有帮助，欢迎给项目点 Star，或通过网页的「支持作者」分享给同学。[推荐论文或反馈错误](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new)时，请附上论文 DOI 和图号，方便核对。
+# 🧬 Bulk RNA-seq 论文组图指南
 
-下载仓库 ZIP 并解压，双击 `index.html` 即可浏览。正文和图片均可离线查看，论文原文需要联网。
+**火山图、热图和富集图都画好了，怎么把它们排成一张能回答研究问题的 Figure？**
 
-要生成方便携带的单文件版本，在项目目录用 Node.js 运行 `node package-offline.mjs`。脚本会检查数据、更新来源表，并在上一级目录生成 `Bulk-RNA-seq-组图指南.html`。
+[![Figures 100](https://img.shields.io/badge/Figures-100-0c766d)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) [![Templates 12](https://img.shields.io/badge/Templates-12-366caa)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) [![Comparisons 8](https://img.shields.io/badge/Comparisons-8-a15a27)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) [![Journals 22](https://img.shields.io/badge/Journals-22-7652a4)](docs/figures.md) [![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)
 
-100 篇研究论文各选一张正文组图，来自 22 本期刊，包括三大正刊 11 张和系列期刊 89 张。按出版系列统计，Cell Press 40 张（含 iScience），Nature Portfolio 32 张，Science 系列 28 张。
+[**🌐 打开在线画廊**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)　·　[**🧩 选组图模板**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates)　·　[**🔍 同图型对读**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs)　·　[**📚 论文索引**](docs/figures.md)　·　[**♡ 支持作者**](#support)
 
-- 在「组图画廊」按问题、期刊或图型筛选。按 / 搜索，支持同时输入多个关键词。
-- 点击组图看逐步解读。点步骤定位大致区域，再点一次返回整版。拖动平移、滚轮或双指缩放、左右键切换、Esc 关闭。
-- 在「同图型对读」比较两种组图方法。每版底部可复制参考色值和中文提纲。收藏存储在当前浏览器中。
-- 按 Europe PMC、PMC 开放全文和期刊网站的原图、图注核对。收录范围含组织、培养群体、分选细胞等 bulk RNA-seq。单靠单细胞汇总的组图不计入。Bulk 栏包含直接从 bulk 结果派生的富集、映射等分析，混合技术图中的其他读数见逐版解读。
-- 研究问题、阅读顺序、组图建议与证据边界为本站解读。面板框是可关闭的界面标记。本站供非商业学习交流，原图文件未改动。下表列文章许可，单独署名的第三方材料适用其各自条款，请核对相应图注。
-- 界面参考 [CNS Paper Figure Gallery](https://daydayup-xq.github.io/cns-paper-figure-gallery/)。
+</div>
 
-## [组图模板](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates)
+从 **Cell、Nature、Science 及其系列期刊**中选出 100 篇研究论文，每篇精读一张正文组图。打开原图，跟着面板逐步看作者如何提出问题、挑出关键证据，再用另一种数据复核。轮到自己组图时，可以按研究问题选一套排法，改写图题，导出提纲。
 
-先按研究问题选择一套排法，再根据数据切换核心版（A–D）或扩展版（A–F）。示意图只说明版式，不包含实验数据。图题里的方括号供自行改写。草稿仅在本次页面打开期间保留，可复制或下载 Markdown 提纲。原图沿用论文中的面板字母。
+> **第一次来？** 有差异分析结果，先看 [从差异到通路](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/pathway)。想解释为什么选某个基因，先读下面这张图。网页无需登录，手机和电脑都能打开。
 
-每篇文章选取一个适合借鉴的步骤，按主要组图思路归类。下表统计本站案例数量，不用于推断研究设计或图型的发表频率。
+## 🔬 读一张真图，火山图为什么放在中间？
 
-| 编号 | 模板 | 研究问题 | 组图顺序 | 案例 |
-|---|---|---|---|---|
-| 01 | [从差异到通路](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/pathway) | 两组之间，哪些功能发生了变化？ | 定义比较 → 找出差异 → 解释功能 | 11 |
-| 02 | [筛选候选基因](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/candidate) | 几百个差异基因，为什么选这一个？ | 圈定范围 → 逐层筛选 → 核对候选 | 10 |
-| 03 | [共同与特异变化](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/shared) | 多个比较里，哪些变化反复出现？ | 对齐方向 → 比较交集 → 还原效应 | 8 |
-| 04 | [双因素与交互](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/context) | 同一种处理，在两种背景下作用一样吗？ | 固定对照 → 分层比较 → 核对效应差 | 9 |
-| 05 | [干预与恢复](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/rescue) | 干预后，异常表达真的恢复了吗？ | 定义异常 → 判断逆转 → 检查恢复程度 | 3 |
-| 06 | [时间轨迹与转折](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/time) | 变化从什么时候开始，又持续了多久？ | 排好时间 → 区分轨迹 → 解释关键阶段 | 7 |
-| 07 | [从表型寻找解释](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/phenotype) | 已经看到表型变化，转录组该怎样接上？ | 量化现象 → 寻找解释 → 回到功能 | 8 |
-| 08 | [连续性状与表达](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/trait) | 哪个表达特征跟表型强弱最相关？ | 对齐个体 → 衡量关联 → 拆开特征 | 8 |
-| 09 | [组织信号的来源](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/origin) | 组织里的差异，可能来自哪类细胞？ | 定位组织差异 → 提出细胞来源 → 分层核对 | 11 |
-| 10 | [细胞身份与成熟度](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/identity) | 我的模型有多像目标细胞或组织？ | 选定参照 → 比较整体 → 检查缺口 | 10 |
-| 11 | [跨层证据衔接](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/omics) | 转录组提出的线索，能在另一层看到吗？ | 提出线索 → 配对证据 → 对照方向 | 8 |
-| 12 | [跨队列复核](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/replicate) | 换一批样本，原来的结论还成立吗？ | 固定发现 → 换数据复查 → 界定适用范围 | 7 |
+[![Wang 等的 Science 图 1。A 为差异基因分类，B 为标出 Snhg9 的火山图，C 为三组小鼠的 qPCR 结果。点击查看逐格解读。](figures/snhg9.jpg)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-snhg9)
 
-## 论文、图号与授权
+<sub>Wang et al. · Science (2023) · Fig. 1 · [论文](https://doi.org/10.1126/science.ade0522) · [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC10688608/#F1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 原图未修改</sub>
 
-| 分类 | 研究问题 | 来源 | 图注 | Bulk 面板 | DOI | 文章许可 |
-|---|---|---|---|---|---|---|
-| 多组比较 | 补回 OSM，哪些表达变化能恢复？ | Hoagland et al. · Science 2025 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12541708/#F4) | B–E | [10.1126/science.adi8828](https://doi.org/10.1126/science.adi8828) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 多组比较 | 两种转录因子改变了同一批基因吗？ | Doan et al. · Nature 2024 | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC11062920/#Fig2) | a–f | [10.1038/s41586-024-07300-8](https://doi.org/10.1038/s41586-024-07300-8) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 表型关联 | 肝脏脂质变化对应哪些共表达模块？ | Huang et al. · Nature 2025 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12367551/#Fig1) | e–g | [10.1038/s41586-025-09190-w](https://doi.org/10.1038/s41586-025-09190-w) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 通路发现 | 从小胶质细胞形态，怎样追到信号通路？ | Ennerfelt et al. · Cell 2022 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC9617784/#F4) | C–F | [10.1016/j.cell.2022.09.030](https://doi.org/10.1016/j.cell.2022.09.030) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 候选筛选 | 怎样用三格图讲清一个候选基因的来历？ | Wang et al. · Science 2023 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10688608/#F1) | A–B | [10.1126/science.ade0522](https://doi.org/10.1126/science.ade0522) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 多组比较 | 多种扰动，哪些让表达状态向发育期靠近？ | Singh et al. · Cell 2024 | [Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC11970524/#F6) | B–C、E–G | [10.1016/j.cell.2024.04.048](https://doi.org/10.1016/j.cell.2024.04.048) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 时间变化 | 神经元成熟的转折点，如何从时间序列读出？ | Ciceri et al. · Nature 2024 | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10881400/#Fig2) | a–c | [10.1038/s41586-023-06984-8](https://doi.org/10.1038/s41586-023-06984-8) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 表型关联 | 表达差异能在表皮分化表型上看到吗？ | Engelman et al. · Nature 2026 | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808880/#Fig5) | a–c | [10.1038/s41586-026-11159-2](https://doi.org/10.1038/s41586-026-11159-2) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 候选筛选 | 代谢基因热图之后，哪几个靶点值得复核？ | Mossmann et al. · Cell 2023 | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10642370/#fig3) | E–F | [10.1016/j.cell.2023.09.011](https://doi.org/10.1016/j.cell.2023.09.011) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 通路发现 | 组织里的差异信号，可能来自哪些细胞？ | Pelaz et al. · Nature 2026 | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13558064/#Fig5) | e–g、i–l | [10.1038/s41586-026-10874-0](https://doi.org/10.1038/s41586-026-10874-0) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 细胞来源 | 免疫抑制特征最早出现在哪个发育阶段？ | Garner et al. · Cancer Cell 2025 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12270473/#fig4) | B–D | [10.1016/j.ccell.2025.04.007](https://doi.org/10.1016/j.ccell.2025.04.007) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 细胞来源 | ZBTB7A 相关的组织变化由哪类细胞贡献？ | Fulton et al. · Neuron 2025 | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC12210276/#F3) | K–M | [10.1016/j.neuron.2025.05.023](https://doi.org/10.1016/j.neuron.2025.05.023) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 表型关联 | 为什么细胞扩增了，效应功能却未必维持？ | Jung et al. · Science Translational Medicine 2022 | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC10257143/#F5) | A–B | [10.1126/scitranslmed.abn7336](https://doi.org/10.1126/scitranslmed.abn7336) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 通路发现 | 炎症信号为什么会引出细胞衰老的假设？ | Park et al. · Neuron 2025 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12834227/#F1) | A–E | [10.1016/j.neuron.2025.09.022](https://doi.org/10.1016/j.neuron.2025.09.022) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 通路发现 | 从损伤差异表里，怎样读出心脏再生线索？ | Bruton et al. · Developmental Cell 2022 | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC9616726/#fig5) | B–C | [10.1016/j.devcel.2022.05.014](https://doi.org/10.1016/j.devcel.2022.05.014) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 细胞来源 | 肥胖者血浆囊泡中的 RNA 像哪种组织来源？ | Chatterjee et al. · Cell Genomics 2025 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12534702/#fig1) | D–F | [10.1016/j.xgen.2025.100925](https://doi.org/10.1016/j.xgen.2025.100925) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 时间变化 | 起点没有显著差异，分化时为什么值得再看？ | Velychko et al. · Cell Stem Cell 2019 | [Fig. 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC6900749/#fig7) | E–I | [10.1016/j.stem.2019.10.002](https://doi.org/10.1016/j.stem.2019.10.002) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 多组比较 | 怎样分开共同刺激应答和 DC3 自身的特点？ | Bourdely et al. · Immunity 2020 | [Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC7445430/#fig6) | A–D、F、H | [10.1016/j.immuni.2020.06.002](https://doi.org/10.1016/j.immuni.2020.06.002) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 跨数据验证 | 低氧相关分化是否依赖 HIF1α？ | Dong et al. · Cell Stem Cell 2025 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC7618356/#F4) | D–F | [10.1016/j.stem.2025.09.007](https://doi.org/10.1016/j.stem.2025.09.007) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 细胞来源 | 生成的细胞有多像表皮朗格汉斯细胞？ | Appios et al. · Science Immunology 2024 | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC7616733/#F5) | D–G | [10.1126/sciimmunol.adp0344](https://doi.org/10.1126/sciimmunol.adp0344) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 表型关联 | 不同物种的发育节奏与哪些表达变化同行？ | Lázaro et al. · Cell Stem Cell 2023 | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC10321541/#fig5) | A–C | [10.1016/j.stem.2023.05.014](https://doi.org/10.1016/j.stem.2023.05.014) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 时间变化 | 怎样从六条损伤应答轨迹中选出 p57？ | Lee et al. · Cell Stem Cell 2022 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC9097776/#fig1) | C–F | [10.1016/j.stem.2022.04.001](https://doi.org/10.1016/j.stem.2022.04.001) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 时间变化 | 哪些基因与神经分化效率相关？ | Bressan et al. · Cell Genomics 2023 | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10025424/#fig3) | A–J | [10.1016/j.xgen.2023.100261](https://doi.org/10.1016/j.xgen.2023.100261) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 通路发现 | 怎样从衰老分泌表型追踪到干扰素应答？ | Salladay-Perez et al. · Nature Aging 2026 | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13099426/#Fig2) | a–c、p–r | [10.1038/s43587-026-01101-6](https://doi.org/10.1038/s43587-026-01101-6) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 细胞来源 | 皮层和脊髓的差异是否指向相同细胞群？ | Zhang et al. · Nature Neuroscience 2026 | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13337491/#Fig3) | a–h | [10.1038/s41593-026-02300-5](https://doi.org/10.1038/s41593-026-02300-5) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 跨数据验证 | 差异基因来自癌细胞还是肿瘤中的其他成分？ | Egan et al. · Cell Reports Medicine 2026 | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13522794/#fig2) | D–E | [10.1016/j.xcrm.2026.102981](https://doi.org/10.1016/j.xcrm.2026.102981) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 多组比较 | 同一基因缺失，在两个脑区有多一致？ | Choi et al. · Science Advances 2026 | [Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC12851034/#F6) | A–H | [10.1126/sciadv.ady6978](https://doi.org/10.1126/sciadv.ady6978) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 通路发现 | 患者细胞偏离对照，集中在哪些功能？ | Zhao et al. · Science Advances 2026 | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13048245/#F2) | A–D | [10.1126/sciadv.aeb1134](https://doi.org/10.1126/sciadv.aeb1134) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 通路发现 | ZEB1 下降后，如何平行讲两条功能线索？ | Beazley-Long et al. · Communications Biology 2026 | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13720079/#Fig5) | A–G | [10.1038/s42003-026-10630-0](https://doi.org/10.1038/s42003-026-10630-0) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 候选筛选 | 几千个差异基因怎样收窄到 Ino80？ | Lin et al. · Cell Reports 2026 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13042203/#F4) | A–E、F–G 的皮层部分 | [10.1016/j.celrep.2026.117027](https://doi.org/10.1016/j.celrep.2026.117027) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 时间变化 | 肝脏损伤早期的促纤维化应答持续多久？ | Wang et al. · Science Advances 2026 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13763935/#F1) | D–H | [10.1126/sciadv.aej0496](https://doi.org/10.1126/sciadv.aej0496) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 表型关联 | 先看到氧化表型，转录组该怎样接着讲？ | Wang et al. · Science Advances 2026 | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13440387/#F3) | I–M | [10.1126/sciadv.aee2483](https://doi.org/10.1126/sciadv.aee2483) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 通路发现 | 抗原呈递标志升高，是孤立事件还是整套应答？ | Li et al. · Science Advances 2026 | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13733896/#F2) | M–Q | [10.1126/sciadv.aei0410](https://doi.org/10.1126/sciadv.aei0410) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 跨数据验证 | 衰老相关转录变化与哪些染色质变化一致？ | Wang et al. · Science Advances 2026 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13632734/#F1) | A–D、F–G、I–J 联合分析 | [10.1126/sciadv.aeg1622](https://doi.org/10.1126/sciadv.aeg1622) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 多组比较 | 来源不同的肺泡巨噬细胞怎样共享烟雾应答？ | Hering et al. · Communications Biology 2026 | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13793613/#Fig3) | b–h | [10.1038/s42003-026-10741-8](https://doi.org/10.1038/s42003-026-10741-8) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 候选筛选 | 如何从共表达模块走到候选因子 IRF8？ | Sek et al. · Nature Communications 2025 | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC12229354/#Fig5) | A–K | [10.1038/s41467-025-59021-9](https://doi.org/10.1038/s41467-025-59021-9) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 时间变化 | 疾病分期之间的距离，能否用干扰素信号解释？ | Cenzano et al. · Nature Communications 2026 | [Fig. 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC13443197/#Fig7) | B–E | [10.1038/s41467-026-74389-y](https://doi.org/10.1038/s41467-026-74389-y) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 通路发现 | 从差异表到运输结构，怎样画清马达蛋白的位置？ | Saenz-de-Santa-Maria et al. · Nature Communications 2026 | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13578765/#Fig5) | B–G | [10.1038/s41467-026-76619-9](https://doi.org/10.1038/s41467-026-76619-9) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 表型关联 | 形态分组能否对应不同的功能依赖？ | Gong et al. · Science Advances 2025 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12533583/#F4) | B–E、G | [10.1126/sciadv.adx0632](https://doi.org/10.1126/sciadv.adx0632) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 通路发现 | 为什么在差异总览与富集之间插入定量复核？ | Sirohi et al. · Science Advances 2026 | [Fig. 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC12904207/#F8) | A–B、I–J | [10.1126/sciadv.adj4926](https://doi.org/10.1126/sciadv.adj4926) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 多组比较 | 三组样本里，怎样展示某一簇基因的功能变化？ | Jang et al. · Science Advances 2025 | [Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC12219548/#F6) | A–E | [10.1126/sciadv.adp0467](https://doi.org/10.1126/sciadv.adp0467) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 跨数据验证 | 四种情境下的表达变化，哪些与人脑数据一致？ | Holt et al. · Science Advances 2025 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12710716/#F1) | C–J | [10.1126/sciadv.aea2419](https://doi.org/10.1126/sciadv.aea2419) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 多组比较 | PCA 没有明显分群，还能展示组间差异吗？ | Ong et al. · Science Advances 2025 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC11708880/#F1) | C–D | [10.1126/sciadv.ado6705](https://doi.org/10.1126/sciadv.ado6705) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 表型关联 | 从 PIEZO1 相关转录变化怎样过渡到极化表型？ | Zhuang et al. · Nature Communications 2026 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13751625/#Fig4) | a–e | [10.1038/s41467-026-78397-w](https://doi.org/10.1038/s41467-026-78397-w) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 跨数据验证 | EZHIP 相关祖细胞特征能否跨模型重现？ | Jawhar et al. · Nature Communications 2025 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12284272/#Fig4) | a、c–f | [10.1038/s41467-025-61558-8](https://doi.org/10.1038/s41467-025-61558-8) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 多组比较 | 一个治疗前后比较，为什么要放两张富集图？ | Papagiannis et al. · Nature Communications 2025 | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12749967/#Fig2) | a–c | [10.1038/s41467-025-66590-2](https://doi.org/10.1038/s41467-025-66590-2) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 时间变化 | 症状出现前后的差异里，哪些跨阶段保留？ | Li et al. · Science Advances 2026 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13251834/#F1) | A–D | [10.1126/sciadv.aeb4265](https://doi.org/10.1126/sciadv.aeb4265) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 多组比较 | 改变饮食背景后，哪些暴露反应仍然存在？ | Jung et al. · Science Advances 2026 | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13274612/#F2) | A–K | [10.1126/sciadv.aec8681](https://doi.org/10.1126/sciadv.aec8681) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 时间变化 | 心脏晚期出现的转录异常，早期能看见多少？ | Wu et al. · Communications Biology 2026 | [Fig. 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC13639047/#Fig7) | A–K | [10.1038/s42003-026-10503-6](https://doi.org/10.1038/s42003-026-10503-6) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 细胞来源 | 发育中的皮层怎样从增殖相关程序转向突触功能？ | Mahesh et al. · Nature Communications 2026 | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13645745/#Fig3) | A–C、F–I | [10.1038/s41467-026-77195-8](https://doi.org/10.1038/s41467-026-77195-8) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 跨数据验证 | 肝类器官更接近胎肝，还是已具备成人肝的特征？ | Cotovio et al. · iScience 2026 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13742495/#fig4) | A–E | [10.1016/j.isci.2026.118054](https://doi.org/10.1016/j.isci.2026.118054) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 通路发现 | 淋巴结病灶的表达差异指向哪种发育程序？ | Wu et al. · Science Advances 2026 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13378589/#F4) | A–E | [10.1126/sciadv.aec6749](https://doi.org/10.1126/sciadv.aec6749) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 细胞来源 | 细胞类型特有的性别偏差，在整块垂体里还看得到吗？ | Kövér et al. · Cell Reports 2026 | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13397322/#F3) | D、L | [10.1016/j.celrep.2026.117407](https://doi.org/10.1016/j.celrep.2026.117407) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 跨数据验证 | 怎样从呼吸链相关表达差异追到 NAD⁺ 水平？ | Fang et al. · Science Advances 2025 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC11922016/#F4) | A–C | [10.1126/sciadv.adr8648](https://doi.org/10.1126/sciadv.adr8648) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 多组比较 | 起始大小变化到什么程度，表达模式才明显偏离？ | Bennabi et al. · Science Advances 2025 | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC12372888/#F3) | A–D | [10.1126/sciadv.adv7790](https://doi.org/10.1126/sciadv.adv7790) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 多组比较 | 去掉 PTBP1 后，基础状态和刺激状态的差异相同吗？ | Ricketts et al. · Nature Communications 2026 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13658770/#Fig4) | a–h | [10.1038/s41467-026-77609-7](https://doi.org/10.1038/s41467-026-77609-7) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 跨数据验证 | 小鼠肾脏的哪些改变也出现在人多囊肾和损伤修复中？ | Gagnieux et al. · iScience 2026 | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13469810/#fig5) | A–F | [10.1016/j.isci.2026.117020](https://doi.org/10.1016/j.isci.2026.117020) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 候选筛选 | 炎症和肿瘤共同上调的分泌因子，如何追到肿瘤分级？ | Frädrich et al. · Cell Reports Medicine 2026 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12866174/#fig1) | G–I | [10.1016/j.xcrm.2025.102546](https://doi.org/10.1016/j.xcrm.2025.102546) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 细胞来源 | 小肠 NKT 细胞的特征怎样与其他组织区分？ | Lebrusant-Fernandez et al. · Cell Reports 2024 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC11876105/#fig1) | C–E | [10.1016/j.celrep.2024.114948](https://doi.org/10.1016/j.celrep.2024.114948) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 表型关联 | 两代细胞外观相似，哪些分子特征仍有差别？ | Tessmer et al. · iScience 2026 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13676745/#fig1) | E–J | [10.1016/j.isci.2026.117750](https://doi.org/10.1016/j.isci.2026.117750) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 候选筛选 | 怎样从大量 SMAD 结合区中找到值得追踪的分区基因？ | Logerfo et al. · Science Advances 2026 | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13781100/#F5) | D–E、G | [10.1126/sciadv.aef4991](https://doi.org/10.1126/sciadv.aef4991) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 跨数据验证 | ACSS2 相关表达变化，怎样接到糖代谢和收缩表型？ | Zhang et al. · Science Advances 2026 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13510649/#F4) | A–C、J | [10.1126/sciadv.aef6065](https://doi.org/10.1126/sciadv.aef6065) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 候选筛选 | 相对两种正常核型，45,X 胎盘都偏低的基因有哪些？ | Suntharalingham et al. · Communications Biology 2025 | [Fig. 9](https://pmc.ncbi.nlm.nih.gov/articles/PMC11830783/#Fig9) | b–i | [10.1038/s42003-025-07699-4](https://doi.org/10.1038/s42003-025-07699-4) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 多组比较 | 剪接异常主要集中在哪些脑区，是否指向共同调控？ | Farsi et al. · iScience 2026 | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC12886552/#fig3) | A–G | [10.1016/j.isci.2026.114700](https://doi.org/10.1016/j.isci.2026.114700) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 时间变化 | 脂肪中的神经生长相关信号，在短期和长期是否一致？ | Vo et al. · iScience 2026 | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13475672/#fig2) | A–D | [10.1016/j.isci.2026.117028](https://doi.org/10.1016/j.isci.2026.117028) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 细胞来源 | 组织炎症减轻时，哪些变化能定位到成纤维细胞？ | Imanishi et al. · Cell Reports 2025 | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC12449769/#F5) | F–H | [10.1016/j.celrep.2025.116114](https://doi.org/10.1016/j.celrep.2025.116114) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 通路发现 | 只有两个面板，怎样同时交代基因差异和功能方向？ | Nikpour et al. · iScience 2026 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13734797/#fig4) | A–B | [10.1016/j.isci.2026.118031](https://doi.org/10.1016/j.isci.2026.118031) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 时间变化 | 长期传代之后，细胞身份和分化能力如何分别检查？ | Al-Akashi et al. · Cell Reports Methods 2026 | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13107045/#fig2) | D–G | [10.1016/j.crmeth.2026.101372](https://doi.org/10.1016/j.crmeth.2026.101372) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 候选筛选 | 从无监督分群到细胞状态命名，中间需要哪几步？ | Pommerenke et al. · iScience 2026 | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13312023/#fig2) | A–F | [10.1016/j.isci.2026.116469](https://doi.org/10.1016/j.isci.2026.116469) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 跨数据验证 | 饮食改变后的代谢差异，怎样与海马转录反应接上？ | Tiwari et al. · iScience 2026 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13583979/#fig1) | H–I | [10.1016/j.isci.2026.117487](https://doi.org/10.1016/j.isci.2026.117487) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 多组比较 | 缺失 β7 整合素的响应在两个肠段一样强吗？ | Eswaran et al. · iScience 2026 | [Fig. 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC13733324/#fig8) | A–C | [10.1016/j.isci.2026.118042](https://doi.org/10.1016/j.isci.2026.118042) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 通路发现 | B 细胞激活改变了哪些剪接事件，怎样让读者看懂？ | Aguiar et al. · Nature Communications 2026 | [Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC13789866/#Fig6) | a–f | [10.1038/s41467-026-78656-w](https://doi.org/10.1038/s41467-026-78656-w) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 表型关联 | 判断一种干预能否部分恢复表型，需要保留哪几组？ | Alsolami et al. · Communications Biology 2026 | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13324789/#Fig5) | E–G | [10.1038/s42003-026-10013-5](https://doi.org/10.1038/s42003-026-10013-5) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 时间变化 | 诱导后的细胞在什么时候、从哪些方面接近小胶质细胞？ | Liu et al. · Nature Communications 2025 | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC12152180/#Fig3) | a–e | [10.1038/s41467-025-59596-3](https://doi.org/10.1038/s41467-025-59596-3) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 表型关联 | 两种转录因子缺失如何影响上皮到间充质的不同状态？ | Pérez-González et al. · Nature Communications 2026 | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13482804/#Fig5) | E–P | [10.1038/s41467-026-75521-8](https://doi.org/10.1038/s41467-026-75521-8) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 跨数据验证 | 体外诱导的星形胶质反应，与患者组织有多相似？ | Pervaiz et al. · Communications Biology 2026 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13526774/#Fig1) | A–B、C–E含对照 | [10.1038/s42003-026-10323-8](https://doi.org/10.1038/s42003-026-10323-8) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 时间变化 | 同一干预在急性期和慢性期分别关联哪些程序？ | Li et al. · Nature Communications 2026 | [Fig. 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC13550483/#Fig7) | a–j | [10.1038/s41467-026-76302-z](https://doi.org/10.1038/s41467-026-76302-z) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 时间变化 | 早产后的肾祖细胞差异，是发育变化还是应激线索？ | Amleh et al. · iScience 2026 | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13573688/#fig3) | A–D | [10.1016/j.isci.2026.117482](https://doi.org/10.1016/j.isci.2026.117482) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 表型关联 | 化疗难治肿瘤的通路差异，怎样接到患者预后？ | Afenteva et al. · Cell Reports Medicine 2025 | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC12490218/#fig3) | A–F | [10.1016/j.xcrm.2025.102316](https://doi.org/10.1016/j.xcrm.2025.102316) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 多组比较 | 两种方法都得到内皮细胞，它们还保留哪些来源差别？ | Cao et al. · iScience 2025 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12546991/#fig1) | E–G | [10.1016/j.isci.2025.113611](https://doi.org/10.1016/j.isci.2025.113611) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 多组比较 | 两类神经系统细胞的应答能否从常规基因延伸到重复元件？ | Garza et al. · Science Advances 2026 | [Fig. 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC13537272/#F7) | D、F–O、S–X（轨迹含汇总对照） | [10.1126/sciadv.aed2952](https://doi.org/10.1126/sciadv.aed2952) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 表型关联 | 肿瘤体积变化不同，哪些转录响应却是共有的？ | Zeng et al. · Cell Reports Medicine 2026 | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13293951/#fig3) | E–H | [10.1016/j.xcrm.2026.102820](https://doi.org/10.1016/j.xcrm.2026.102820) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 候选筛选 | 三份应激基因名单重叠很少，如何构建一个可读的评分？ | Smith et al. · Communications Biology 2026 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13493765/#Fig1) | B–G | [10.1038/s42003-026-10312-x](https://doi.org/10.1038/s42003-026-10312-x) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 细胞来源 | Bcl11b 阳性肿瘤细胞同时具备哪些身份和耐药线索？ | Qi et al. · Science Advances 2026 | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13557094/#F3) | A–D | [10.1126/sciadv.aec5436](https://doi.org/10.1126/sciadv.aec5436) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 通路发现 | 长长的上游因子名单，为什么重点看 TGFβ？ | Abu-Sultanah et al. · Science Advances 2025 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12180511/#F1) | A–E | [10.1126/sciadv.adu0772](https://doi.org/10.1126/sciadv.adu0772) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 跨数据验证 | 肿瘤中随年龄变化的基因，在正常结肠里也会变吗？ | Porter et al. · Nature Medicine 2026 | [Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13863461/#Fig5) | e–f | [10.1038/s41591-026-04721-y](https://doi.org/10.1038/s41591-026-04721-y) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 跨数据验证 | 图谱推测的细胞间信号，能在体外重现特定成纤维细胞状态吗？ | Januszyk et al. · Nature 2026 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13851623/#Fig4) | d–h | [10.1038/s41586-026-11270-4](https://doi.org/10.1038/s41586-026-11270-4) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 细胞来源 | 代谢异常伴随的脂肪组织变化，哪些也能在巨噬细胞中看到？ | Aznar et al. · Nature Metabolism 2026 | [Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13785046/#Fig2) | f、k–l | [10.1038/s42255-026-01639-0](https://doi.org/10.1038/s42255-026-01639-0) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 表型关联 | 治疗期间的免疫评分相关性，在同一患者前后也有变化吗？ | Bi et al. · Cancer Cell 2021 | [Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC8115394/#fig6) | B–D | [10.1016/j.ccell.2021.02.015](https://doi.org/10.1016/j.ccell.2021.02.015) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 细胞来源 | 发育风险基因的富集，在整块皮层里会被稀释吗？ | Yim et al. · Cell Genomics 2025 | [Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC12648110/#fig6) | E–F | [10.1016/j.xgen.2025.100986](https://doi.org/10.1016/j.xgen.2025.100986) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 跨数据验证 | 心肌微组织的整体表达变化，涉及哪些心肌功能？ | Giacomelli et al. · Cell Stem Cell 2020 | [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC7284308/#fig3) | A、C–I | [10.1016/j.stem.2020.05.004](https://doi.org/10.1016/j.stem.2020.05.004) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 表型关联 | 肿瘤生长曲线分开后，怎样为免疫依赖性寻找分子解释？ | Hutton et al. · Cancer Cell 2021 | [Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC8443274/#fig6) | H–J | [10.1016/j.ccell.2021.06.017](https://doi.org/10.1016/j.ccell.2021.06.017) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 候选筛选 | 开放的调控基序，怎样追到真实表达响应和结合位置？ | Meijer et al. · Neuron 2022 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC9810341/#F4) | C–D、F、H含整合 | [10.1016/j.neuron.2021.12.034](https://doi.org/10.1016/j.neuron.2021.12.034) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| 跨数据验证 | 两组干预共有的表达特征，能在患者哪些细胞中找到？ | Rahman et al. · Immunity 2025 | [Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC12302006/#F6) | A–C | [10.1016/j.immuni.2025.05.003](https://doi.org/10.1016/j.immuni.2025.05.003) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 跨数据验证 | 空间图指向软腭发育异常，怎样找到相关信号通路？ | Cha et al. · Nature Communications 2026 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13588789/#Fig4) | e–i | [10.1038/s41467-026-74959-0](https://doi.org/10.1038/s41467-026-74959-0) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 候选筛选 | 差异长非编码 RNA 有几十个，为什么继续看 LINC-PINT？ | Laugero et al. · Science Advances 2025 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12710707/#F1) | A–F | [10.1126/sciadv.aea2960](https://doi.org/10.1126/sciadv.aea2960) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 表型关联 | 同一干预对脂质和纤维化读数的影响，能用一条轴解释吗？ | Cadavid et al. · Science Advances 2026 | [Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC13588199/#F6) | D–F | [10.1126/sciadv.aef7756](https://doi.org/10.1126/sciadv.aef7756) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| 多组比较 | 两类脑类器官都出现表达改变，该选哪一类深入分析？ | Yang et al. · Nature Communications 2026 | [Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13793624/#Fig1) | d–j | [10.1038/s41467-026-78547-0](https://doi.org/10.1038/s41467-026-78547-0) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 细胞来源 | 整块肿瘤的治疗响应，怎样拆到肿瘤区和间质区？ | Cobb et al. · Nature Communications 2026 | [Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC13457953/#Fig6) | b | [10.1038/s41467-026-74571-2](https://doi.org/10.1038/s41467-026-74571-2) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| 时间变化 | 两个分化终点不同，细胞命运可能在哪段时间开始分开？ | Zhou et al. · Science Advances 2026 | [Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13398490/#F4) | D | [10.1126/sciadv.aee5316](https://doi.org/10.1126/sciadv.aee5316) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+只看中间那颗红点，读者会问两件事。**为什么看这个基因？换种方法还能看到同样的变化吗？** 左右两格正好接住了这两个问题。
 
-## 图中单独标注的素材
+| 面板 | 读者想知道什么 | 这一步怎样接到下一步 |
+| :--- | :--- | :--- |
+| **A · 分类** | 候选来自哪里？ | 1,471 个差异基因中有 60 个非蛋白编码基因，其中 42 个归入 lncRNA gene 类。读者知道了为什么接下来聚焦长非编码 RNA。 |
+| **B · 火山图** | *Snhg9* 在哪一侧？ | 横轴标明常规饲养组相对无菌组的变化方向。*Snhg9* 位于左侧，下一格就能核对常规组的表达量是否更低。 |
+| **C · qPCR** | 换一种测量方法，方向还一致吗？ | 保留原来两组，加入抗生素处理组，每个点代表一只小鼠。读者既能看组间方向，也能看组内差异。 |
 
-- Huang et al. [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC12367551/#Fig1) · [图 a 示意图由 Mass, E. 使用 BioRender 绘制（2025）。](https://BioRender.com/3ecv7rv)
-- Pelaz et al. [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13558064/#Fig5) · [图 d、h、o、r 的图标由 Pelaz, S. 使用 BioRender 绘制（2026）。](https://biorender.com/evoeh1p)
-- Wang et al. [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13763935/#F1) · [BioRender · Wang, N. I.](https://BioRender.com/tny8bpd)
-- Wang et al. [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13440387/#F3) · [BioRender · A, H.](https://BioRender.com/dcf1ofc)
-- Hering et al. [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13793613/#Fig3) · [BioRender · 见原图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13793613/#Fig3)
-- Cenzano et al. [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13443197/#Fig7) · [BioRender · 见原图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13443197/#Fig7)
-- Saenz-de-Santa-Maria et al. [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13578765/#Fig5) · [BioRender · Saenz-de-Santa-Maria, I. 及 Damona project](https://BioRender.com/wjzuwqe)
-- Li et al. [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13251834/#F1) · [BioRender · Li, Y.](https://BioRender.com/d8t1ywf)
-- Mahesh et al. [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13645745/#Fig3) · [BioRender · Lusby, R. · 原位图见 GenePaint Atlas](https://BioRender.com/y3fhl2q)
-- Frädrich et al. [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC12866174/#fig1) · [BioRender · 见原图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC12866174/#fig1)
-- Alsolami et al. [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13324789/#Fig5) · [BioRender · 见原图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13324789/#Fig5)
-- Smith et al. [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13493765/#Fig1) · [BioRender · 见原图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13493765/#Fig1)
-- Januszyk et al. [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13851623/#Fig4) · [BioRender · Wang, H.](https://biorender.com/q41gtvr)
-- Yang et al. [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13793624/#Fig1) · [BioRender · Yang, Y.](https://BioRender.com/was3lzs)
-- Cobb et al. [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC13457953/#Fig6) · [BioRender · Dai, Y.](https://BioRender.com/mw9b6xx)
+**移到自己的论文里**，先写下候选的筛选依据，再决定标哪个点。这里的 qPCR 支持表达变化，单凭这三格还解释不了基因的功能。
 
-## 维护
+同样是火山图，[Hoagland 等的 Science 图 4](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-osm)要回答的是哪些变化能在补回 OSM 后恢复。作者把两列火山图并排放，接着用分簇热图比较多组表达模式。**下一格接 qPCR 还是热图，取决于你想复核一个候选，还是追踪一批基因。** [并排对读这两篇 →](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs)
 
-papers.js 和 stories.js 保留首批十篇文献与解读。more.js 收录新增论文、解读、分区坐标及对读。templates.js 保存问题、面板、图题和原图案例映射。sketches.js 绘制排版示意图，planner.js 与 templates.css 控制模板页。修改后运行 node package-offline.mjs 检查数据并更新本表和单文件页面。
+## 🧩 按研究问题选一套排法
+
+点开模板名，先看 **核心版 A–D**。如果确实有额外证据，再切到 **扩展版 A–F**。点任一面板能看到它要回答的问题，点下方的论文案例能直接定位到原图。示意图只展示排版，字母沿用模板自己的顺序。
+
+| 你的研究问题 | 打开模板 | 组图顺序 | 案例 |
+| :--- | :--- | :--- | ---: |
+| 两组之间，哪些功能发生了变化？ | [从差异到通路](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/pathway) | 定义比较 → 找出差异 → 解释功能 | 11 |
+| 几百个差异基因，为什么选这一个？ | [筛选候选基因](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/candidate) | 圈定范围 → 逐层筛选 → 核对候选 | 10 |
+| 多个比较里，哪些变化反复出现？ | [共同与特异变化](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/shared) | 对齐方向 → 比较交集 → 还原效应 | 8 |
+| 同一种处理，在两种背景下作用一样吗？ | [双因素与交互](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/context) | 固定对照 → 分层比较 → 核对效应差 | 9 |
+| 干预后，异常表达真的恢复了吗？ | [干预与恢复](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/rescue) | 定义异常 → 判断逆转 → 检查恢复程度 | 3 |
+| 变化从什么时候开始，又持续了多久？ | [时间轨迹与转折](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/time) | 排好时间 → 区分轨迹 → 解释关键阶段 | 7 |
+| 已经看到表型变化，转录组该怎样接上？ | [从表型寻找解释](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/phenotype) | 量化现象 → 寻找解释 → 回到功能 | 8 |
+| 哪个表达特征跟表型强弱最相关？ | [连续性状与表达](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/trait) | 对齐个体 → 衡量关联 → 拆开特征 | 8 |
+| 组织里的差异，可能来自哪类细胞？ | [组织信号的来源](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/origin) | 定位组织差异 → 提出细胞来源 → 分层核对 | 11 |
+| 我的模型有多像目标细胞或组织？ | [细胞身份与成熟度](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/identity) | 选定参照 → 比较整体 → 检查缺口 | 10 |
+| 转录组提出的线索，能在另一层看到吗？ | [跨层证据衔接](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/omics) | 提出线索 → 配对证据 → 对照方向 | 8 |
+| 换一批样本，原来的结论还成立吗？ | [跨队列复核](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/replicate) | 固定发现 → 换数据复查 → 界定适用范围 | 7 |
+
+每个案例按最值得借鉴的一步归入一套模板。案例数反映本项目的选例分布，不能推断某种排法在全部论文中的使用频率。
+
+## 🧭 三种浏览方式
+
+| 手头有什么 | 从哪里开始 | 能带走什么 |
+| :--- | :--- | :--- |
+| 一个研究问题 | [组图模板](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) | 数据需求、每格的任务、删减建议和可改写的图题。可复制提纲或下载 Markdown。 |
+| 一张想读懂的论文图 | [组图画廊](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) | 按期刊、问题或图型筛选。点解读步骤定位原图，再点一次回到整版。可复制中文提纲和单图链接。 |
+| 几张待排版的图 | [同图型对读](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) | 对照两篇论文，比较同类图如何承担不同任务。共 8 组，涵盖火山图、热图、PCA、富集分析等。 |
+
+**读图快捷键**　按 `/` 搜索，多个关键词用空格隔开。打开原图后，按 `←`、`→` 切换，按 `Esc` 关闭。也可拖动、滚轮或双指缩放。
+
+**🎨 取色与收藏**　点色块复制 HEX，点 `R` 复制整组配色向量。颜色从原图像素近似提取。星标收藏只在当前浏览器保存，图题草稿请在离开页面前导出。
+
+## 🤖 请 AI 帮你检查组图逻辑
+
+选好模板，下载 Markdown 提纲，附上自己的研究问题和可分享的结果摘要。下面这段话可以直接复制。
+
+```text
+我要回答的问题是【填写问题】。我已有的结果是【列出结果和比较方向】。
+请对照我提供的组图提纲，为每个面板写一句它能支持的结论。
+如果删掉这一格，读者会缺少什么证据？如果两格回答同一个问题，建议保留哪一格？
+最后列出目前证据无法支持的结论。不要补造实验、数值或显著性。
+```
+
+## 📊 收录范围
+
+论文发表于 2019–2026 年，每篇选一张正文组图，共整理出 **309 步面板解读**。
+
+| 出版系列 | 期刊数 | 正刊组图 | 系列期刊组图 | 合计 |
+| :--- | ---: | ---: | ---: | ---: |
+| Cell Press（含 iScience） | 11 | 3 | 37 | 40 |
+| Nature Portfolio | 7 | 6 | 26 | 32 |
+| Science 系列 | 4 | 2 | 26 | 28 |
+| **合计** | 22 | 11 | 89 | 100 |
+
+收录组织、分选细胞、培养细胞群体等样本的 bulk RNA-seq 结果。仅由单细胞数据汇总得到的组图不计入。混合技术的 Figure 会标出 bulk 面板，包含由这些结果得到的富集分析等。
+
+[**查看 100 篇论文的完整索引 →**](docs/figures.md) 每条都能查到组图解读、论文 DOI、图号、PMC 图注、bulk 面板及文章许可。
+
+## 🚀 在线和离线使用
+
+- **直接浏览**　打开 [在线画廊](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)，无需安装软件。
+- **离线看图**　[下载项目 ZIP](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/heads/main.zip)，解压后双击 `index.html`。查看论文原文需要联网。
+
+<details>
+<summary>维护项目或生成单文件离线版</summary>
+
+安装 Node.js 后，在项目根目录执行以下命令，无需安装 npm 依赖。
+
+```bash
+node package-offline.mjs
+```
+
+脚本检查图片、面板和模板对应关系，更新 README、横幅与来源索引，并在上一级目录生成 `Bulk-RNA-seq-组图指南.html`。
+
+| 文件 | 用途 |
+| --- | --- |
+| `papers.js`、`stories.js`、`more.js`、`figures/` | 论文元数据、原图、中文解读、定位区域及对读案例 |
+| `templates.js`、`sketches.js`、`planner.js` | 模板、面板示意与提纲导出 |
+| `index.html`、`gallery.js`、`gallery.css`、`templates.css` | 静态网页与交互 |
+| `readme-intro.md`、`docs/build-readme.mjs` | 中文 README 文案和自动生成的表格、横幅、索引 |
+
+</details>
+
+<a id="support"></a>
+
+## ♡ 支持作者
+
+如果你在这里找到了一张值得带去组会的图，欢迎在 [GitHub 仓库](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery) 右上角点 **Star**，也可以通过网页的「支持作者」复制链接分享给同学。
+
+[推荐一张好图](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new?title=Figure%20suggestion) 时，请附上 **DOI、图号，以及你觉得哪两格衔接得好**。[反馈解读或标注问题](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new?title=Figure%20correction) 时，注明对应面板，方便逐格核对。
+
+## 📌 引用、版权与致谢
+
+引用论文结果或图片时，请引用原论文并注明图号。引用本项目整理的模板或中文解读时，可使用下面的格式，并补上访问日期。
+
+> [zhangj1115](https://github.com/zhangj1115). *Bulk RNA-seq Figure Gallery · 转录组论文组图指南*. [https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)
+
+原图版权归原作者及相应权利人所有。项目供非商业学习交流，图片文件保持原样，定位框是可以关闭的网页标记。请查阅[逐图许可及第三方素材说明](docs/figures.md)。组图顺序、取舍建议和证据边界是本项目的解读。
+
+感谢原论文作者、[PubMed Central](https://pmc.ncbi.nlm.nih.gov/) 和 [Europe PMC](https://europepmc.org/)。画廊界面及本页编排参考了 [daydayup-xq 的 CNS Paper Figure Gallery](https://github.com/daydayup-xq/cns-paper-figure-gallery)。
