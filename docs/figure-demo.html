@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>火山图该放在哪里？ · Bulk RNA-seq Figure Gallery</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f0;color:#162f31;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1100px;margin:auto;padding:30px 34px}button,a{font:inherit;cursor:pointer}header,footer,.cap,.note{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{border-bottom:1px solid #cbd4cc;padding-bottom:14px;font-size:13px;font-weight:600}h1,h2,p{margin:0}h1{font-size:clamp(28px,4.5vw,48px);line-height:1.3;margin:25px 0 8px;font-family:Georgia,"Songti SC",serif;font-weight:700;letter-spacing:-.02em}
+.intro,footer,.cap{font-size:14px;color:#506668}.switch{display:flex;gap:4px;padding:4px;border-radius:10px;width:fit-content;margin:18px 0 12px;background:#e5e9e1}
+button{border:0;background:none;color:inherit;border-radius:7px}.switch button{font-size:14px;padding:7px 18px;font-weight:600}.switch [aria-pressed=true]{background:#153f40;color:white}
+button:focus-visible,a:focus-visible{outline:3px solid #d78739;outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+article{background:#fff;border:1px solid #d5dbd3;border-radius:14px;padding:22px 24px 19px}.cap{font:600 12px/1.5 -apple-system,sans-serif;letter-spacing:.02em}.cap span{color:#12675e}
+a{color:#315e5c;text-decoration:underline;text-underline-offset:3px}h2{font-size:21px;margin:9px 0 3px}.sub{font-size:14px;color:#526567;margin-bottom:17px}
+.row{width:100%;position:relative;border:1px solid transparent;padding:9px 12px;display:flex;gap:13px;align-items:center;text-align:left;background:#f4f6f3;margin:0 0 13px}
+.row:last-child{margin-bottom:0}.row:not(:last-child):after{position:absolute;content:"";bottom:-15px;left:29px;height:14px;border-left:1px dashed #90aaa4}
+.row:hover{border-color:#388278}.row b{display:grid;place-items:center;min-width:40px;color:#305651;font:600 15px/1.6 Georgia,serif}
+.row strong{display:block;font-size:15px}.row small{display:block;font-size:13px;color:#516465}
+.row.hit{background:#faeddc;border-color:#e0b988}.hit b,.hit strong{color:#94491b}
+.row[aria-pressed=true]{background:#dff2ea;border-color:#30786a}.row[aria-pressed=true] b,.row[aria-pressed=true] strong{color:#145f54}
+.note{padding:18px 23px;background:#163e40;color:#fff;margin-top:12px;border-radius:12px;gap:24px}.note b{color:#ffe1b6;min-width:105px}.note p{flex:1;font-size:15px;line-height:1.75}
+details{background:#fff;border:1px solid #d5dbd3;border-radius:12px;margin-top:14px;padding:14px 22px}summary{font-weight:600;cursor:pointer}details p{margin-top:8px;font-size:15px}footer{font-size:12px;flex-wrap:wrap;margin-top:16px}
+@media(max-width:790px){main{padding:19px 15px}.grid{grid-template-columns:1fr;gap:12px}article{padding:17px}.note{display:block;padding:15px 17px}.note p{margin-top:6px}.switch{width:100%}.switch button{flex:1;padding:6px 2px;font-size:13px}header{font-size:11px}.sub{margin-bottom:12px}.cap{font-size:11px}.row{padding:7px 9px}.row strong{font-size:14px}.row small{font-size:12px}}
+.row[aria-pressed=true] .loss{margin-top:6px;color:#174b40;font-weight:500;line-height:1.6}
+.grid{margin-top:15px}
+.row .loss[hidden]{display:none}
+@media(max-width:790px){.note{margin:0}}
+</style></head><body>
+<main><header><a href="../index.html">← Bulk RNA-seq Figure Gallery</a><span>交互示意</span></header>
+<h1>火山图该放在 B，还是 E？</h1>
+<p class="intro">先想清楚读者此刻最想知道什么。切换图型比较两篇论文，或点任意面板，看看删掉它会少哪条信息。</p>
+<nav aria-label="同一图型在两篇论文中的位置" class="switch"><button data-mode="v">火山图</button><button data-mode="o">功能富集</button><button data-mode="h">热图</button><button data-mode="e">最后一格</button></nav>
+<aside class="note" aria-live="polite" aria-atomic="true"><b id="label"></b><p id="why"></p></aside>
+<section class="grid">
+<article><div class="cap"><span>01　JITC · FIGURE 6</span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12519724/pdf/#page=11" target="_blank" rel="noopener">查看原图 ↗</a></div>
+<h2>处理后，哪些免疫过程发生了变化？</h2><p class="sub">先铺开差异，再把变化归纳到功能上。</p>
+<div id="one"></div></article>
+<article><div class="cap"><span>02　BONE RESEARCH · FIGURE 2</span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11735842/pdf/#page=4" target="_blank" rel="noopener">查看原图 ↗</a></div>
+<h2>沿着铁死亡线索，怎样选出候选基因？</h2><p class="sub">先说清为什么关注这条通路，再缩小基因范围。</p>
+<div id="two"></div></article>
+</section>
+<details><summary>试一试　只有一个模型的数据，右边这版图该在哪里收尾？</summary>
+<p>可以在 F 收尾，说明铁死亡相关基因在这个模型中的表达变化。若想保留 G 的跨来源筛选逻辑，还需要另一来源的可比结果。用同一份数据再画一张图，无法回答这些候选在其他样本中是否也会出现。</p></details>
+<footer><span>示意按阅读顺序合并相邻面板，取舍建议为编辑解读。查看原始数据图请点各栏原图链接。</span><span><a href="https://jitc.bmj.com/content/13/10/e012510" target="_blank" rel="noopener">论文 01</a>　<a href="https://www.nature.com/articles/s41413-024-00384-y" target="_blank" rel="noopener">论文 02</a></span></footer>
+</main>
+<script>
+const papers=[
+[
+['A','PCA · 四组样本','各组在整体表达空间里怎样分布？','p','拿掉 A，读者会直接进入一个两组比较，不一定知道研究还有两个单独处理组。若设计图已介绍四组，样本概览可以放入补充材料。'],
+['B','火山图 · 联合处理与对照','哪些基因改变了，方向和幅度如何？','v','拿掉 B，读者会从样本分布跳到功能名称，看不到基因层面的差异。B 还标出了免疫相关基因，给 C、D 留下可追踪的线索。'],
+['C','GO 富集 · 差异基因涉及的过程','几个被标出的基因，能代表哪类功能变化？','o','拿掉 C，读者可能会问，为什么热图偏偏挑这几个功能？富集结果提供了选择依据，仍需说明条目和成员的筛选规则。'],
+['D','分块热图 · 回到四组样本','哪些基因支撑这些过程？样本间有何差异？','he','拿掉 D，结论停在通路名称，看不到四组中各基因的表达。保留它也不能靠颜色断言联合处理具有协同效应。']
+],
+[
+['A','PCA · 两组细胞样本','模型中的总体表达格局如何？','p','拿掉 A，读者会失去判断组内差异的一个直观入口。若版面有限，可在补充材料展示，并在主图标出样本数与分组。'],
+['B–D','KEGG、GO、GSEA · 聚焦铁死亡','为什么接下来要看铁死亡相关基因？','o','拿掉这组图，读者很难判断为何选中铁死亡。若只留一格，优先保留能回答研究问题的那项分析，并交代前一版图提供的线索。'],
+['E–F','火山图与热图 · 寻找通路成员','哪些成员变化突出？逐样本表现怎样？','vh','E 把通路成员放回差异背景，F 保留样本间的表达差异。删掉其中一格时，先判断读者更需要变化幅度还是逐样本表现。'],
+['G','基因交集 · 组织与细胞模型','哪些候选在两个来源中都出现？','e','拿掉 G，结论仍可落在细胞模型的表达变化。保留 G 可以解释五个候选的由来，后续还要用功能证据区分它们的作用。']
+]];
+const messages={
+v:['B 与 E','左边先问哪些基因变了，火山图带出后面的功能问题。右边已经有铁死亡这条线索，火山图才出场，帮助读者在差异背景中定位通路成员。'],
+o:['C 与 B–D','左边用功能富集归纳已经看到的基因变化。右边先沿着前一版图的发现聚焦铁死亡，再解释为什么要重点看这批基因。'],
+h:['D 与 F','左边的热图回到四组样本，按功能分块收尾。右边的热图只完成了候选定位，下一问是这些基因在组织数据中是否也出现。'],
+e:['D 与 G','如果结论落在一组生物过程，最后一格可以展示支撑它们的基因。如果结论落在共同候选，最后一格就要说清楚筛选依据。']
+};
+const get=id=>document.getElementById(id);
+const rows=[],tabs=[...document.querySelectorAll('[data-mode]')];
+let activeMode='v';
+function show(mode,index){
+ activeMode=mode;
+ tabs.forEach(t=>t.setAttribute('aria-pressed',String(mode===t.dataset.mode)));
+ rows.forEach((r,i)=>{r.el.classList.toggle('hit',!!mode&&r.data[3].includes(mode));r.el.setAttribute('aria-pressed',String(i===index))});
+ rows.forEach((r,i)=>{r.el.querySelector('.loss').hidden=i!==index});
+ const [head,text]=messages[mode];
+ get('label').textContent=head;get('why').textContent=text;
+}
+papers.forEach((p,paper)=>p.forEach(data=>{
+ const el=document.createElement('button'),index=rows.length;
+ el.className='row';el.innerHTML='<b>'+data[0]+'</b><span><strong>'+data[1]+'</strong><small>'+data[2]+'</small><small class="loss" hidden>'+data[4]+'</small></span>';
+ rows.push({el,data,paper});el.onclick=()=>show(activeMode,el.getAttribute('aria-pressed')==='true'?undefined:index);get(['one','two'][paper]).append(el)
+}));
+tabs.forEach(t=>t.onclick=()=>show(t.dataset.mode));
+show('v');
+</script></body></html>

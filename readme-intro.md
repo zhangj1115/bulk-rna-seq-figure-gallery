@@ -4,9 +4,19 @@
 
 <a href="https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/"><img src="docs/banner.svg" alt="Bulk RNA-seq Figure Gallery，点击进入在线画廊。右侧为六格组图示意。" width="920"></a>
 
-# 🧬 Bulk RNA-seq 论文组图指南
+# Bulk RNA-seq Figure Gallery
 
-**火山图、热图和富集图都画好了，怎么把它们排成一张能回答研究问题的 Figure？**
+**一个专门教你如何用转录组数据讲好科研故事的组图灵感库。**
+
+</div>
+
+我认为这个网站最有价值的地方，在于帮助用户解决一个问题
+
+> 我已经做完了转录组分析，手里有几十张结果图，到底应该选哪几张，按照什么顺序，组成一张有说服力的 Figure？
+
+我做了一个[**可以点击的交互示意**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/docs/figure-demo.html)，你可以切换不同图型，比较它们在两篇论文中的作用，也可以点击每个面板，看看删掉它会损失什么信息。
+
+<div align="center">
 
 <!-- badges -->
 
