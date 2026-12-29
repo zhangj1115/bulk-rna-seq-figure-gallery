@@ -10,18 +10,18 @@
 <meta property="og:description" content="读懂 105 张论文组图的科研逻辑，按研究问题选择 12 套组图模板。">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f766e'/%3E%3Cpath fill='white' d='M6 6h8v8H6zm11 0h9v8h-9zM6 17h8v9H6zm11 0h9v9h-9z'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="gallery.css?v=0.1.0">
-<link rel="stylesheet" href="templates.css?v=0.1.0">
-<link rel="stylesheet" href="studio.css?v=0.1.0">
-<script defer src="papers.js?v=0.1.0"></script>
-<script defer src="stories.js?v=0.1.0"></script>
-<script defer src="more.js?v=0.1.0"></script>
-<script defer src="templates.js?v=0.1.0"></script>
-<script defer src="sketches.js?v=0.1.0"></script>
-<script defer src="planner.js?v=0.1.0"></script>
-<script defer src="figure-design.js?v=0.1.0"></script>
-<script defer src="studio.js?v=0.1.0"></script>
-<script defer src="gallery.js?v=0.1.0"></script>
+<link rel="stylesheet" href="gallery.css?v=0.2.0">
+<link rel="stylesheet" href="templates.css?v=0.2.0">
+<link rel="stylesheet" href="studio.css?v=0.2.0">
+<script defer src="papers.js?v=0.2.0"></script>
+<script defer src="stories.js?v=0.2.0"></script>
+<script defer src="more.js?v=0.2.0"></script>
+<script defer src="templates.js?v=0.2.0"></script>
+<script defer src="sketches.js?v=0.2.0"></script>
+<script defer src="planner.js?v=0.2.0"></script>
+<script defer src="figure-design.js?v=0.2.0"></script>
+<script defer src="studio.js?v=0.2.0"></script>
+<script defer src="gallery.js?v=0.2.0"></script>
 </head>
 <body>
 <header><div class="wrap mast">
@@ -36,7 +36,7 @@
  </svg>
  <div><div class="wordmark"><h1>Bulk RNA-seq Figure Gallery</h1><span class="codebadge">CNS 系列</span></div>
  <div class="tagline"><p>转录组论文组图指南<span> · 从研究问题出发，读懂每一格图的作用</span></p>
- <button id="versions" title="查看版本记录" aria-haspopup="dialog" aria-controls="versionDialog"><i data-icon="history"></i><span id="versionTag">v0.1.0</span><time id="versionDate" datetime="2026-12-29">更新于 2026-12-29</time></button></div></div></div>
+ <button id="versions" title="查看版本记录" aria-haspopup="dialog" aria-controls="versionDialog"><i data-icon="history"></i><span id="versionTag">v0.2.0</span><time id="versionDate" datetime="2026-12-29">更新于 2026-12-29</time></button></div></div></div>
  <div class="headtools"><button id="saved" class="btn gold" title="收藏夹"><i data-icon="star"></i>收藏夹 <b id="nSaved">0</b></button>
  <button class="btn" id="about" title="收录说明" aria-label="收录说明"><i data-icon="info"></i>收录说明</button>
  <button class="btn support-btn" id="support" aria-haspopup="dialog" aria-controls="supportDialog"><i data-icon="heart"></i>支持作者</button>
@@ -91,10 +91,17 @@
 <dialog id="versionDialog" aria-labelledby="versionTitle">
  <button class="ico x" id="closeVersions" aria-label="关闭版本记录" autofocus><i data-icon="x"></i></button>
  <h2 id="versionTitle">版本记录</h2>
- <section class="release preview-note"><h3>v0.2.0<small>本机预览</small></h3><ul><li>按实验设计、已有结果和研究目标推荐排法。</li><li>在工作台编辑并保存多套方案，导出提纲和 SVG 草图。</li></ul></section>
  <!-- releases:start -->
  <section class="release">
-  <h3>v0.1.0<small>当前版本</small><time datetime="2026-12-29">2026-12-29</time></h3>
+  <h3>v0.2.0<small>当前版本</small><time datetime="2026-12-29">2026-12-29</time></h3>
+  <ul><li>将「我要组图」和「我的工作台」放入首页主导航，与画廊、模板、对读并列。</li><li>「我要组图」根据研究目标、实验设计和已有结果推荐面板顺序，提示还缺哪些证据，并提供论文原图参考。</li><li>「我的工作台」支持从推荐方案或模板开始，调整面板顺序、编辑图题和解读，在当前浏览器保存多套方案，导出 Markdown 提纲和 SVG 草图。</li><li>在研究问题上方增加出版系列和发表年份筛选，支持按 WGCNA 查找原图。</li><li>新增 5 张组图和 WGCNA 对读，现有 24 本期刊的 105 张组图、333 步解读、12 套模板和 9 组对读。</li></ul>
+  <div class="release-links">
+   <a class="btn primary" href="https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/tags/v0.2.0.zip" aria-label="下载 v0.2.0 ZIP">下载此版 ZIP</a>
+   <a href="https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/v0.2.0" target="_blank" rel="noopener noreferrer">GitHub 发布页 ↗</a>
+  </div>
+ </section>
+ <section class="release">
+  <h3>v0.1.0<time datetime="2026-12-29">2026-12-29</time></h3>
   <ul><li>初版收录 22 本期刊的 100 张论文组图，提供 309 步面板解读。</li><li>按研究问题提供 12 套组图模板，可切换四格与六格布局，导出 Markdown 提纲。</li><li>提供 8 组同图型对读，支持收藏、取色和分享组图链接。</li><li>提供中英文项目说明、逐图来源与许可索引，支持离线浏览。</li></ul>
   <div class="release-links">
    <a class="btn primary" href="https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/tags/v0.1.0.zip" aria-label="下载 v0.1.0 ZIP">下载此版 ZIP</a>
@@ -134,6 +141,7 @@
  <p>每篇研究论文只选一张正文组图。正刊 11 篇，系列期刊 94 篇。按出版系列分为 Cell Press（含 iScience）、Nature Portfolio 和 Science 系列。每版都包含以组织、分选细胞、细胞群体或整枚胚胎等为单位的 bulk RNA-seq 结果。仅有单细胞数据汇总的组图不在收录范围。</p>
  <h3>如何读图</h3><p>打开卡片看整版原图，点击步骤查看原图的大致区域，面板以字母为准。再次点击可返回整版。混合技术的组图另标出 bulk 面板。图题、取舍和证据边界为本站解读，原文链接见每版下方。</p>
  <h3>如何选模板</h3><p>「组图模板」把 105 个案例按可借鉴的思路归为 12 套。先选研究问题，切换核心版或扩展版，再点击面板查看它要回答的问题。布局由本站归纳，示意图不含实验数据。图题草稿仅在本次页面打开期间保留。</p>
+ <h3>如何保存组图方案</h3><p>在「我要组图」选好实验设计和已有结果，或打开一套模板，点击「带入工作台」。在「我的工作台」调整面板和图题，方案自动保存在当前浏览器。换设备前可导出 Markdown 提纲和 SVG 草图。</p>
  <h3>来源和使用</h3><p>图片取自 PMC 开放库或期刊官网，保留完整原图。每张图都有作者、DOI 和对应许可。部分图片仅限非商业使用，另有禁止改编的图片。独立署名的第三方材料依各自条款使用。</p>
  <p>色卡从原图像素近似提取。点击色块复制 HEX，点击 R 复制整组色值。收藏只保存在当前浏览器。</p>
  <button id="introBack" class="btn primary">继续浏览</button>

@@ -68,6 +68,15 @@ test('the gallery and both studio tools share one navigation strip',()=>{
  assert.deepEqual(Array.from(nav.matchAll(/<button id="([^"]+)"/g),m=>m[1]),sections);
  for(const id of sections)assert.equal(html.split('id="'+id+'"').length,2);
 });
+test('gallery filters stay in reading order and studio assets load before the router',()=>{
+ const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
+ const filters=html.split('id="facets"')[1].split('id="pairFilters"')[0];
+ const ids=Array.from(filters.matchAll(/id="(journals|years|topics|types)"/g),m=>m[1]);
+ assert.deepEqual(ids,['journals','years','topics','types']);
+ const scripts=Array.from(html.matchAll(/<script defer src="([^"?]+)\?/g),m=>m[1]);
+ assert.deepEqual(scripts.slice(-3),['figure-design.js','studio.js','gallery.js']);
+ assert.ok(html.includes('href="studio.css?'));
+});
 test('two-group previews and exported drawings keep the same group labels',()=>{
  const panels=recommendFigure({design:'two',evidence:FIGURE_PRESETS[0][3].split(' ')}).panels;
  const svg=studioSVG({title:'示例',question:'',design:'two',columns:3,panels});

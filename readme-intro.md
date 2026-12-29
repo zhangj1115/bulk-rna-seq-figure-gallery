@@ -53,17 +53,19 @@
 
 每个案例按最值得借鉴的一步归入一套模板。案例数反映本项目的选例分布，不能推断某种排法在全部论文中的使用频率。
 
-## 🧭 三种浏览方式
+## 🧭 从哪里开始
 
 | 手头有什么 | 从哪里开始 | 能带走什么 |
 | :--- | :--- | :--- |
 | 一个研究问题 | [组图模板](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) | 数据需求、每格的任务、删减建议和可改写的图题。可复制提纲或下载 Markdown。 |
-| 一张想读懂的论文图 | [组图画廊](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) | 按期刊、问题或图型筛选。点解读步骤定位原图，再点一次回到整版。可复制中文提纲和单图链接。 |
+| 一张想读懂的论文图 | [组图画廊](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) | 按出版系列、年份、期刊、问题或图型筛选。点解读步骤定位原图，再点一次回到整版。可复制中文提纲和单图链接。 |
 | 几张待排版的图 | [同图型对读](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) | 对照两篇论文，比较同类图如何承担不同任务。共 9 组，涵盖 WGCNA、火山图、热图、PCA、富集分析等。 |
+| 已有实验设计和分析结果 | [我要组图](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#design) | 选择研究目标和手头的结果，查看建议的面板顺序、证据缺口和可对照的原图。 |
+| 一份想继续修改的方案 | [我的工作台](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#studio) | 从推荐方案、模板或空白画布开始，调整面板、撰写图题，导出 Markdown 提纲和 SVG 草图。 |
 
 **读图快捷键**　按 `/` 搜索，多个关键词用空格隔开。打开原图后，按 `←`、`→` 切换，按 `Esc` 关闭。也可拖动、滚轮或双指缩放。
 
-**🎨 取色与收藏**　点色块复制 HEX，点 `R` 复制整组配色向量。颜色从原图像素近似提取。星标收藏只在当前浏览器保存，图题草稿请在离开页面前导出。
+**🎨 取色与保存**　点色块复制 HEX，点 `R` 复制整组配色向量。颜色从原图像素近似提取。收藏和工作台方案保存在当前浏览器。要保留模板页的图题草稿，可点击「带入工作台」或直接导出提纲。
 
 ## 🤖 请 AI 帮你检查组图逻辑
 
@@ -105,6 +107,7 @@ node package-offline.mjs
 | --- | --- |
 | `papers.js`、`stories.js`、`more.js`、`figures/` | 论文元数据、原图、中文解读、定位区域及对读案例 |
 | `templates.js`、`sketches.js`、`planner.js` | 模板、面板示意与提纲导出 |
+| `figure-design.js`、`studio.js`、`studio.css` | 组图推荐、工作台编辑与浏览器本地保存 |
 | `index.html`、`gallery.js`、`gallery.css`、`templates.css` | 静态网页与交互 |
 | `readme-intro.md`、`docs/build-readme.mjs` | 中文 README 文案和自动生成的表格、横幅、索引 |
 | `CHANGELOG.md`、`docs/versions.mjs` | 版本号、发布日期、更新说明和校验规则 |
@@ -115,7 +118,7 @@ node package-offline.mjs
 <summary>发布下一个版本</summary>
 
 1. 在 `CHANGELOG.md` 最上方的版本条目前增加新记录，标题格式为 `## vX.Y.Z (YYYY-MM-DD)`，下方用 `- ` 逐条列出改动。保留旧版记录。
-2. 运行 `node package-offline.mjs` 和 `node --test docs/versions.test.mjs`，检查网页、离线版与 README 中的版本信息。
+2. 运行 `node package-offline.mjs` 和 `node --test docs/*.test.mjs`，检查网页、离线版、工作台与 README 中的版本信息。
 3. 将改动提交到 `main`，为同一提交创建同名 Git 标签并推送。在 GitHub Releases 选择该标签，将这一版的更新说明作为发布内容。已发布的标签保持不变，修正另发新版本。
 
 </details>

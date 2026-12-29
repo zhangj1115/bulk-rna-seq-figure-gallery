@@ -49,6 +49,8 @@ Start with **核心版** (four panels). Switch to **扩展版** (six panels) whe
 
 ## 🧭 Using the gallery
 
+Filter figures by journal family, publication year, research question or chart type. [我要组图](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#design) suggests a panel order based on your design, results and research goal. Select **带入工作台** to edit a recommendation or template in [我的工作台](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#studio). Plans are saved in the current browser. You can export a Markdown outline and an SVG sketch.
+
 Press `/` to search. Open a figure and select a reading step to locate its panels. Use the arrow keys to browse, and `Esc` to close. Select a swatch to copy its approximate HEX value, or `R` to copy a palette vector. Favorites are stored in the current browser.
 
 To use a specific version offline, choose a [GitHub release](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases), download its source ZIP, extract it and open `index.html`. To generate a standalone HTML file with Node.js, run `node package-offline.mjs` from the repository root.
