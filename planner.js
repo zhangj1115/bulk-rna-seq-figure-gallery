@@ -25,6 +25,7 @@ function showPlans(id='',push=true){
 }
 function linkFromPaper(it){
  const p=guideForPaper.get(it.id);
+ if(studioMode())return '<button class="planFromPaper" data-return-plan>← 返回'+(mode==='design'?'推荐方案':'我的工作台')+'</button>';
  if(mode==='plan')return '<button class="planFromPaper" data-return-plan>← 返回模板 · '+p.name+'</button>';
  return '<button class="planFromPaper" data-plan="'+p.id+'">'+icon('plan')+'查看组图模板 · '+p.name+' →</button>';
 }
@@ -108,7 +109,7 @@ function drawPlan(p){
  '<div id="plateLayout"></div><div id="panelNote" aria-live="polite"></div><details id="allSteps"><summary>展开全部面板解读</summary><div id="allPanelText"></div></details></section>'+
  '<section class="takeaway"><h3>这张图怎么讲</h3><p class="flowLine">'+p.route+'</p><p>'+p.layout+'</p><div class="guideFact" id="variantText"></div><div class="guideFact trimGuide"><b>怎么精简</b>'+PLAN_TRIM[p.id]+'</div><div class="guideFact caution"><b>结论边界</b>'+p.limit+'</div>'+
  '<label class="draftLabel" for="titleDraft">试写图题 <small>可直接改写，随提纲一起导出</small></label><textarea id="titleDraft" rows="2" spellcheck="false" maxlength="500"></textarea>'+
- '<div class="guideActions"><button class="btn primary" data-guide-copy>'+icon('copy')+'复制组图提纲</button><button class="btn" data-guide-save>'+icon('download')+'下载提纲</button></div></section></div>'+
+ '<button class="btn primary toStudio" data-import-plan>'+icon('desk')+'带入工作台</button><div class="guideActions"><button class="btn primary" data-guide-copy>'+icon('copy')+'复制组图提纲</button><button class="btn" data-guide-save>'+icon('download')+'下载提纲</button></div></section></div>'+
  '<div class="otherPlan">'+p.fork+' <button data-plan="'+other.id+'">看看「'+other.name+'」 →</button></div>'+
  '<section class="refSection"><h3 tabindex="-1" id="caseHead">对照论文原图 <small>'+n+' 个案例</small></h3><p>下列字母对应论文原图。点击案例直接看值得借鉴的那一步。</p><div class="refList">'+planRefs(p)+'</div></section>';
  drawPlanVariant(p);
@@ -137,6 +138,7 @@ function guideAction(b){
   if('walk' in d)$('plateLayout').querySelector('[aria-pressed=true]').focus({preventScroll:true})
  }
  else if(p&&'cases' in d){$('caseHead').focus({preventScroll:true});$('caseHead').scrollIntoView({block:'start'})}
+ else if(p&&'importPlan' in d)importTemplate(p,guideState.full,guideTitle(p));
  else if(p&&'guideCopy' in d)copyText(planExport(p),'模板提纲');
  else if(p&&'guideSave' in d)downloadPlan(p)
 }

@@ -1,6 +1,13 @@
 'use strict';
 const $=id=>document.getElementById(id);
 const paths={
+ compass:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M16.5 7.5l-3 6-6 3 3-6z',
+ desk:'M3 4h18v14H3zM8 21h8M12 18v3M7 8h5v6H7zM15 8h3M15 11h3',
+ check:'M4 12l5 5L20 6',drag:'M9 5v.3M15 5v.3M9 12v.3M15 12v.3M9 19v.3M15 19v.3',
+ swap:'M3 8h17l-4-4m5 12H4l4 4',trash:'M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7M14 10v7',
+ save:'M4 3h12l5 5v13H3V3zM8 3v6h8V3M7 21v-8h10v8',
+ undo:'M9 5l-6 6 6 6M3 11h11a7 7 0 0 1 7 7',
+
  history:'M3 11a9 9 0 1 1 2 7M3 4v7h7M12 7v5l3 2',
  heart:'M20.6 5.4a5.6 5.6 0 0 0-7.9 0L12 6.1l-.7-.7a5.6 5.6 0 0 0-7.9 7.9L12 21l8.6-7.7a5.6 5.6 0 0 0 0-7.9Z',
  plan:'M4 3h16v18H4zM4 10h16M13 10v11M7 6.5h7M7 14h3M7 17h3',
@@ -85,12 +92,16 @@ function controls(){
  pressed($('wallBtn'),wall);pressed($('pairsBtn'),pair);pressed($('plansBtn'),plan);pressed($('saved'),onlySaved&&wall);
  $('nSaved').textContent=saved.size;
  $('wallFilters').hidden=!wall;$('pairFilters').hidden=!pair;$('pairPage').hidden=!pair;$('journals').hidden=!wall;
- $('planPage').hidden=!plan;$('status').parentElement.hidden=plan;
+ const designing=studioMode();
+ $('planPage').hidden=!plan;$('status').parentElement.hidden=plan||designing;
+ $('studioPage').hidden=!designing;$('random').hidden=designing;
+ pressed($('designBtn'),mode==='design');pressed($('studioBtn'),mode==='studio');
+ $('designBtn').closest('.topline').classList.toggle('creating',designing);
  $('random').title=plan?'随机选一套模板':'随机灵感';
- $('toTop').lastChild.textContent=plan?'顶部':'筛选';
- $('toTop').title=plan?'返回顶部':'返回筛选区';
+ $('toTop').lastChild.textContent=plan||designing?'顶部':'筛选';
+ $('toTop').title=plan||designing?'返回顶部':'返回筛选区';
  $('toTop').setAttribute('aria-label',$('toTop').title);
- if(plan)return;
+ if(plan||designing)return;
  $('guide').textContent=pair?'点击下方图片，在原图中定位':'点击整版图查看面板拆解';
  if(pair){
   chips('pairChoices',PAIRS.map(a=>a[0]),PAIRS[pairIndex][0],s=>pairIndex=PAIRS.findIndex(a=>a[0]===s));return
@@ -151,6 +162,12 @@ function matches(x,q){
 }
 function render(){
  controls();
+ if(studioMode()){
+  $('gallery').hidden=true;$('empty').hidden=true;
+  for(const id of ['gallery','pairPage','planPage'])$(id).replaceChildren();
+  renderStudio();return
+ }
+ $('studioPage').replaceChildren();
  if(mode==='plan'){
   $('gallery').hidden=true;$('empty').hidden=true;
   $('gallery').replaceChildren();$('pairPage').replaceChildren();renderPlans();return
@@ -175,6 +192,8 @@ $('search').oninput=render;$('sort').onchange=render;
 $('wallBtn').onclick=()=>{changePath('',mode!=='wall');mode='wall';onlySaved=false;render()};
 $('pairsBtn').onclick=()=>{changePath('#pairs',mode!=='pair');mode='pair';render()};
 $('plansBtn').onclick=()=>showPlans();
+$('designBtn').onclick=()=>showStudio('design');
+$('studioBtn').onclick=()=>showStudio('studio');
 $('saved').onclick=()=>{const on=mode!=='wall'||!onlySaved;clearFilters();onlySaved=on;render()};
 $('about').onclick=()=>$('intro').showModal();$('introBack').onclick=$('closeAbout').onclick=()=>$('intro').close();
 const versionDialog=$('versionDialog');
@@ -274,7 +293,7 @@ function copyOutline(){
 }
 function openDetail(id,step=-1){
  if(!detail.open){
-  returnFocus=document.activeElement;sequence=mode==='plan'?planCaseIds():mode==='pair'?PAIRS[pairIndex].slice(2,4).map(x=>find(x[0])):[...filtered]
+  returnFocus=document.activeElement;sequence=studioMode()?studioReferences().map(row=>find(row[0])):mode==='plan'?planCaseIds():mode==='pair'?PAIRS[pairIndex].slice(2,4).map(x=>find(x[0])):[...filtered]
  }
  const it=current=find(id),index=sequence.indexOf(it);pointers.clear();
  $('detailHead').innerHTML='<div class="detailbar">'+label(it,true)+figTag(it)+'<span class="bulkTag">Bulk '+it.bulk+'</span><div class="detailActions">'+favorite(it)+'<button class="ico" id="prev" aria-label="上一版" title="上一版（←）">'+icon('left')+'</button><span class="counter">'+(index+1)+' / '+sequence.length+'</span><button class="ico" id="next" aria-label="下一版" title="下一版（→）">'+icon('right')+'</button><button class="ico" id="close" aria-label="关闭组图" title="关闭（Esc）">'+icon('x')+'</button></div></div>';
@@ -299,9 +318,9 @@ function openDetail(id,step=-1){
 function browse(dir){
  if(sequence.length<=1)return;
  const next=sequence[(sequence.indexOf(current)+dir+sequence.length)%sequence.length];
- openDetail(next.id,mode==='plan'?planAnchor(next.id):mode==='pair'?PAIRS[pairIndex].slice(2,4).find(a=>a[0]===next.id)[1]:-1)
+ openDetail(next.id,studioMode()?studioReferences().find(row=>row[0]===next.id)[1]:mode==='plan'?planAnchor(next.id):mode==='pair'?PAIRS[pairIndex].slice(2,4).find(a=>a[0]===next.id)[1]:-1)
 }
-detail.onclose=()=>{if(location.hash.startsWith('#fig-'))changePath(mode==='plan'?guideHash():mode==='pair'?'#pairs':'');current=null;activeStep=-1;$('toast').hidden=true;if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true})};
+detail.onclose=()=>{if(location.hash.startsWith('#fig-'))changePath(studioMode()?'#'+mode:mode==='plan'?guideHash():mode==='pair'?'#pairs':'');current=null;activeStep=-1;$('toast').hidden=true;if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true})};
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');
  if(!b)return;
@@ -313,12 +332,12 @@ document.addEventListener('click',e=>{
  else if(d.r)copyText('c('+find(d.r).palette.map(c=>'"'+c+'"').join(', ')+')','R 配色向量')
  else if(b.closest('#planPage')||b.classList.contains('planFromPaper'))guideAction(b)
 });
-for(const dlg of [detail,$('intro'),supportDialog,versionDialog])dlg.addEventListener('click',e=>{
+for(const dlg of [detail,$('intro'),supportDialog,versionDialog,$('studioDialog')])dlg.addEventListener('click',e=>{
  if(e.target!==dlg)return;
  const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()
 });
 document.addEventListener('keydown',e=>{
- if(e.altKey||e.ctrlKey||e.metaKey||$('intro').open||supportDialog.open||versionDialog.open)return;
+ if(e.altKey||e.ctrlKey||e.metaKey||$('intro').open||supportDialog.open||versionDialog.open||$('studioDialog').open)return;
  if(detail.open){
   if(e.key==='ArrowLeft')browse(-1);if(e.key==='ArrowRight')browse(1);
   if(e.key==='+'||e.key==='=')zoom(z*1.4);if(e.key==='-')zoom(z/1.4);if(e.key==='0')focusStep(-1)
@@ -328,11 +347,13 @@ document.addEventListener('keydown',e=>{
  }
 });
 window.addEventListener('resize',()=>{if(mode==='wall'&&lastCols!==countColumns())drawWall()});
-$('toTop').onclick=()=>{window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});$(mode==='plan'?'plansBtn':mode==='pair'?'pairsBtn':'wallBtn').focus({preventScroll:true})};
+$('toTop').onclick=()=>{window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});$(studioMode()?mode+'Btn':mode==='plan'?'plansBtn':mode==='pair'?'pairsBtn':'wallBtn').focus({preventScroll:true})};
 window.addEventListener('scroll',()=>{$('toTop').hidden=scrollY<650},{passive:true});
 new ResizeObserver(()=>{if(detail.open)focusStep(activeStep)}).observe(stage);
 function readRoute(){
  const hash=location.hash;
+ if($('studioDialog').open)$('studioDialog').close();
+ if(hash==='#design'||hash==='#studio'){showStudio(hash.slice(1),false);return}
  if(hash==='#templates'||hash.startsWith('#templates/')){
   showPlans(hash.split('/')[1],false);return
  }
@@ -346,5 +367,6 @@ function readRoute(){
  if(detail.open)detail.close();
  mode=hash==='#pairs'?'pair':'wall';render()
 }
+startStudio();
 window.addEventListener('hashchange',readRoute);
 readRoute();

@@ -12,12 +12,15 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f766e'/%3E%3Cpath fill='white' d='M6 6h8v8H6zm11 0h9v8h-9zM6 17h8v9H6zm11 0h9v9h-9z'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="gallery.css?v=0.1.0">
 <link rel="stylesheet" href="templates.css?v=0.1.0">
+<link rel="stylesheet" href="studio.css?v=0.1.0">
 <script defer src="papers.js?v=0.1.0"></script>
 <script defer src="stories.js?v=0.1.0"></script>
 <script defer src="more.js?v=0.1.0"></script>
 <script defer src="templates.js?v=0.1.0"></script>
 <script defer src="sketches.js?v=0.1.0"></script>
 <script defer src="planner.js?v=0.1.0"></script>
+<script defer src="figure-design.js?v=0.1.0"></script>
+<script defer src="studio.js?v=0.1.0"></script>
 <script defer src="gallery.js?v=0.1.0"></script>
 </head>
 <body>
@@ -46,6 +49,10 @@
  <button id="wallBtn" aria-pressed="true"><i data-icon="wall"></i>组图画廊 <b>100</b></button>
  <button id="plansBtn" aria-pressed="false"><i data-icon="plan"></i>组图模板 <b>12</b></button>
  <button id="pairsBtn" aria-pressed="false"><i data-icon="pair"></i>同图型对读 <b>8</b></button>
+ </nav>
+ <nav class="studio-nav" aria-label="设计组图">
+ <button class="btn" id="designBtn" aria-pressed="false"><i data-icon="compass"></i>我要组图</button>
+ <button class="btn" id="studioBtn" aria-pressed="false"><i data-icon="desk"></i>我的工作台</button>
  </nav><div id="journals" class="chips"></div>
  <button id="random" title="随机灵感" class="btn random"><i data-icon="dice"></i>随机灵感</button></div>
  <div id="wallFilters">
@@ -68,13 +75,16 @@
  <section id="gallery" aria-label="论文组图"></section>
  <section id="pairPage" hidden></section>
  <section id="planPage" aria-label="科研组图逻辑模板" hidden></section>
+ <section id="studioPage" aria-label="组图设计" hidden></section>
  <section id="empty" hidden><i data-icon="search"></i><h2>暂无匹配组图</h2><p>可以清空筛选，或换一个研究问题。</p><button id="clearAll" class="btn primary">查看全部组图</button></section>
 </main>
 <button class="btn" id="toTop" title="返回筛选区" aria-label="返回筛选区" hidden><i data-icon="up"></i>筛选</button>
 <footer><div class="wrap"><span>Bulk RNA-seq Figure Gallery　·　22 本期刊 · 100 篇论文 · 100 版组图</span><button id="supportFooter" aria-haspopup="dialog" aria-controls="supportDialog"><i data-icon="heart"></i>支持作者</button><span>原图版权归各论文作者及相应权利人所有　·　<a href="https://daydayup-xq.github.io/cns-paper-figure-gallery/" target="_blank" rel="noopener">界面灵感 CNS Paper Figure Gallery ↗</a></span></div></footer>
+<dialog id="studioDialog" aria-labelledby="studioModalTitle"></dialog>
 <dialog id="versionDialog" aria-labelledby="versionTitle">
  <button class="ico x" id="closeVersions" aria-label="关闭版本记录" autofocus><i data-icon="x"></i></button>
  <h2 id="versionTitle">版本记录</h2>
+ <section class="release preview-note"><h3>v0.2.0<small>本机预览</small></h3><ul><li>按实验设计、已有结果和研究目标推荐排法。</li><li>在工作台编辑并保存多套方案，导出提纲和 SVG 草图。</li></ul></section>
  <!-- releases:start -->
  <section class="release">
   <h3>v0.1.0<small>当前版本</small><time datetime="2026-12-29">2026-12-29</time></h3>

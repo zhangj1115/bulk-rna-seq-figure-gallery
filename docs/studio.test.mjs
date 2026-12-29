@@ -1,0 +1,62 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {runInNewContext} from 'node:vm';
+
+const src=['templates','sketches','figure-design','studio'].map(f=>readFileSync(new URL('../'+f+'.js',import.meta.url),'utf8')).join('\n');
+const {
+ PLANS,FIGURE_PRESETS,FIGURE_GOALS,FIGURE_DESIGNS,FIGURE_EVIDENCE,FIGURE_RULES,
+ PANEL_LIBRARY,PLAN_CASES,recommendFigure,panelSketch,figurePanel,studioSVG,figureMarkdown
+}=runInNewContext(src+`;({PLANS,FIGURE_PRESETS,FIGURE_GOALS,FIGURE_DESIGNS,FIGURE_EVIDENCE,FIGURE_RULES,
+ PANEL_LIBRARY,PLAN_CASES,recommendFigure,panelSketch,figurePanel,studioSVG,figureMarkdown})`,{
+ safe:text=>String(text).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+});
+test('all six presets lead to the intended template',()=>{
+ for(const [name,design,id,data] of FIGURE_PRESETS){
+  const result=recommendFigure({design,evidence:data.split(' ')});
+  assert.equal(result.plan.id,id,name);
+  assert.equal(result.gaps.length,0,name);
+  assert.ok(result.panels.length>=3);
+ }
+});
+test('all design and goal combinations have explainable panels and three source figures',()=>{
+ const inputs=Object.keys(FIGURE_EVIDENCE);
+ for(const p of PLANS){
+  assert.equal(FIGURE_RULES[p.id].length,p.panels.length);
+  for(const key of FIGURE_RULES[p.id].join(' ').split(/[ /]/).filter(Boolean))assert.ok(inputs.includes(key),key);
+ }
+ for(const design of Object.keys(FIGURE_DESIGNS)){
+  for(const goal of ['',...Object.keys(FIGURE_GOALS)]){
+   for(const evidence of [[],['de'],inputs]){
+    const result=recommendFigure({design,goal,evidence});
+    assert.ok(result.panels.length>=1);
+    assert.ok(PLAN_CASES[result.plan.id].length>=3);
+    for(const p of result.panels){
+     assert.ok(p.question&&p.label&&p.note&&p.basis);
+     assert.ok(panelSketch(p.kind).includes('<svg'));
+     for(const source of p.basis.split('、')){
+      assert.ok(source===FIGURE_DESIGNS[design][0]||evidence.some(k=>FIGURE_EVIDENCE[k]===source),source);
+     }
+    }
+    if(!evidence.length)assert.ok(result.gaps.length>0)
+   }
+  }
+ }
+});
+test('do not claim rescue from two groups, or invent unsupplied measurements',()=>{
+ const x=recommendFigure({design:'two',goal:'rescue',evidence:['de','pca']});
+ assert.ok(x.mismatch&&x.gaps[0].includes('三组'));
+ assert.deepEqual(Array.from(x.panels,p=>p.kind),['design','pca','volcano']);
+ const y=recommendFigure({design:'two',goal:'mechanism',evidence:['de','gsea']});
+ assert.deepEqual(Array.from(y.panels,p=>p.kind),['design','volcano','gsea']);
+ assert.ok(y.gaps.join('').includes('功能读数'));
+});
+test('export follows reordered panels and quotes XML text',()=>{
+ const panels=PANEL_LIBRARY.map(figurePanel).reverse();
+ const d={title:'RNA <A & B>',question:'共同变化？',columns:3,panels};
+ const svg=studioSVG(d),md=figureMarkdown(d);
+ assert.ok(svg.includes('RNA &lt;A &amp; B&gt;'));
+ assert.equal(svg.match(/<g transform="translate\(\d+,\d+\)">/g).length,panels.length);
+ assert.ok(md.includes('### A · '+panels[0].label));
+ assert.ok(!svg.includes('NaN'));
+});
