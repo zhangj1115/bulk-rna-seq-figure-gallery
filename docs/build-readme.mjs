@@ -37,7 +37,7 @@ function banner(plan,sketch){
 </svg>\n`;
 }
 
-export function buildReadme({records,stories,pairs,plans,examples,sketch,steps,site}){
+export function buildReadme({records,stories,pairs,plans,examples,sketch,steps,site,tag}){
  const all=Object.values(records);
  const years=all.map(r=>r.year);
  const family=r=>r.family||r.journal;
@@ -57,6 +57,7 @@ export function buildReadme({records,stories,pairs,plans,examples,sketch,steps,s
  ].join('\n');
  const badge=(label,value,color,href)=>`[![${label} ${value}](https://img.shields.io/badge/${label}-${value}-${color})](${href})`;
  const badges=[
+  badge('Release',tag,'314555','https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/'+tag),
   badge('Figures',stories.length,'0c766d',site),
   badge('Templates',plans.length,'366caa',site+'#templates'),
   badge('Comparisons',pairs.length,'a15a27',site+'#pairs'),

@@ -81,6 +81,7 @@
 
 - **直接浏览**　打开 [在线画廊](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)，无需安装软件。
 - **离线看图**　[下载项目 ZIP](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/heads/main.zip)，解压后双击 `index.html`。查看论文原文需要联网。
+- **查找旧版**　点击网页标题下的版本号，或查看[更新记录](CHANGELOG.md)。在 [GitHub Releases](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases) 选择对应版本的 ZIP，可以保留组会或论文引用时用过的那一版。
 
 <details>
 <summary>维护项目或生成单文件离线版</summary>
@@ -99,6 +100,16 @@ node package-offline.mjs
 | `templates.js`、`sketches.js`、`planner.js` | 模板、面板示意与提纲导出 |
 | `index.html`、`gallery.js`、`gallery.css`、`templates.css` | 静态网页与交互 |
 | `readme-intro.md`、`docs/build-readme.mjs` | 中文 README 文案和自动生成的表格、横幅、索引 |
+| `CHANGELOG.md`、`docs/versions.mjs` | 版本号、发布日期、更新说明和校验规则 |
+
+</details>
+
+<details>
+<summary>发布下一个版本</summary>
+
+1. 在 `CHANGELOG.md` 最上方的版本条目前增加新记录，标题格式为 `## vX.Y.Z (YYYY-MM-DD)`，下方用 `- ` 逐条列出改动。保留旧版记录。
+2. 运行 `node package-offline.mjs` 和 `node --test docs/versions.test.mjs`，检查网页、离线版与 README 中的版本信息。
+3. 将改动提交到 `main`，为同一提交创建同名 Git 标签并推送。在 GitHub Releases 选择该标签，将这一版的更新说明作为发布内容。已发布的标签保持不变，修正另发新版本。
 
 </details>
 

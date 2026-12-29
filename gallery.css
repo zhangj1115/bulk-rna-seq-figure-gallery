@@ -124,3 +124,24 @@ body:has(dialog[open]){overflow:hidden}dialog{padding:0;margin:auto;border:1px s
  .support-actions{flex-direction:column}
 }
 @media(max-width:340px){.headtools .btn{padding-inline:4px}.headtools .github svg{width:14px}}
+.tagline,#versions,.release h3,.release-links{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tagline{margin-top:4px;row-gap:2px}
+.tagline p,.mast .tagline p{margin-top:0}
+#versions{font:600 11px/1.3 var(--mono);gap:4px;color:var(--accent);border-radius:7px;padding:3px 7px;background:var(--mint)}
+#versions .ic{width:13px;height:13px}
+#versions:hover{box-shadow:inset 0 0 0 1px var(--accent)}
+#versionDialog{width:min(510px,93vw);padding:24px;max-height:85dvh}
+#closeVersions{float:right}
+#versionTitle{font-size:21px;line-height:28px}
+.release{padding-block:17px;border-bottom:1px solid var(--border)}
+.release h3{margin:0;font:650 16px var(--mono)}
+.release h3 small{font:600 12px/1.7 system-ui;color:var(--accent);border-radius:5px;background:var(--mint);padding-inline:7px}
+.release time{color:var(--soft);font:12px var(--mono);margin-left:auto}
+.release ul{padding-left:1.2em;line-height:1.7;color:var(--sub);font-size:13.5px}
+.release li+li{margin-top:6px}
+.release li::marker{color:var(--accent)}
+.release-links{gap:16px;font-size:13px}
+.release-links .btn{text-decoration:none}
+.version-help{color:var(--sub);font-size:12px;margin-top:14px}
+@media(max-width:530px),(min-width:800px) and (max-width:895px),(min-width:961px) and (max-width:1020px){.tagline p span{display:none}}
+@media(max-width:440px){#versionDialog{padding:18px}.release ul{font-size:13px}.release-links{gap:12px}}

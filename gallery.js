@@ -1,6 +1,7 @@
 'use strict';
 const $=id=>document.getElementById(id);
 const paths={
+ history:'M3 11a9 9 0 1 1 2 7M3 4v7h7M12 7v5l3 2',
  heart:'M20.6 5.4a5.6 5.6 0 0 0-7.9 0L12 6.1l-.7-.7a5.6 5.6 0 0 0-7.9 7.9L12 21l8.6-7.7a5.6 5.6 0 0 0 0-7.9Z',
  plan:'M4 3h16v18H4zM4 10h16M13 10v11M7 6.5h7M7 14h3M7 17h3',
  download:'M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5',
@@ -176,6 +177,9 @@ $('pairsBtn').onclick=()=>{changePath('#pairs',mode!=='pair');mode='pair';render
 $('plansBtn').onclick=()=>showPlans();
 $('saved').onclick=()=>{const on=mode!=='wall'||!onlySaved;clearFilters();onlySaved=on;render()};
 $('about').onclick=()=>$('intro').showModal();$('introBack').onclick=$('closeAbout').onclick=()=>$('intro').close();
+const versionDialog=$('versionDialog');
+$('versions').onclick=()=>{versionDialog.showModal();versionDialog.scrollTop=0};
+$('closeVersions').onclick=()=>versionDialog.close();
 const supportDialog=$('supportDialog');
 $('support').onclick=$('supportFooter').onclick=()=>supportDialog.showModal();
 $('closeSupport').onclick=()=>supportDialog.close();
@@ -309,12 +313,12 @@ document.addEventListener('click',e=>{
  else if(d.r)copyText('c('+find(d.r).palette.map(c=>'"'+c+'"').join(', ')+')','R 配色向量')
  else if(b.closest('#planPage')||b.classList.contains('planFromPaper'))guideAction(b)
 });
-for(const dlg of [detail,$('intro'),supportDialog])dlg.addEventListener('click',e=>{
+for(const dlg of [detail,$('intro'),supportDialog,versionDialog])dlg.addEventListener('click',e=>{
  if(e.target!==dlg)return;
  const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()
 });
 document.addEventListener('keydown',e=>{
- if(e.altKey||e.ctrlKey||e.metaKey||$('intro').open||supportDialog.open)return;
+ if(e.altKey||e.ctrlKey||e.metaKey||$('intro').open||supportDialog.open||versionDialog.open)return;
  if(detail.open){
   if(e.key==='ArrowLeft')browse(-1);if(e.key==='ArrowRight')browse(1);
   if(e.key==='+'||e.key==='=')zoom(z*1.4);if(e.key==='-')zoom(z/1.4);if(e.key==='0')focusStep(-1)
