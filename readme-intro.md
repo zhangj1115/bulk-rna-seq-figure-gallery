@@ -14,7 +14,7 @@
 
 > 我已经做完了转录组分析，手里有几十张结果图，到底应该选哪几张，按照什么顺序，组成一张有说服力的 Figure？
 
-我做了一个[**可以点击的交互示意**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/docs/figure-demo.html)，你可以切换不同图型，比较它们在两篇论文中的作用，也可以点击每个面板，看看删掉它会损失什么信息。
+我做了一个[**可以点击的交互示意**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates)，你可以切换不同图型，比较它们在两篇论文中的作用，也可以点击每个面板，看看删掉它会损失什么信息。
 
 <div align="center">
 
