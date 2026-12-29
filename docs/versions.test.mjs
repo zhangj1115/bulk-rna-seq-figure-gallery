@@ -14,6 +14,15 @@ test('published files agree with the changelog',()=>{
  for(const {tag} of releases)assert.ok(html.includes('/archive/refs/tags/'+tag+'.zip'));
 });
 
+test('header follows the latest release date without duplicating it',()=>{
+ const versions=parseReleases(log('v0.1.1','2026-02-03')+log('v0.1.0','2026-01-01'));
+ const html=applyReleases(read('index.html'),versions);
+ const header=html.split('</header>')[0];
+ assert.ok(header.includes('<span id="versionTag">v0.1.1</span><time id="versionDate" datetime="2026-02-03">更新于 2026-02-03</time>'));
+ assert.equal(header.match(/id="versionDate"/g).length,1);
+ assert.equal(applyReleases(html,versions),html);
+});
+
 test('feature and patch releases keep earlier 0.x snapshots',()=>{
  const versions=parseReleases(log('v0.2.0')+log('v0.1.1')+log('v0.1.0'));
  const html=applyReleases(read('index.html'),versions);
