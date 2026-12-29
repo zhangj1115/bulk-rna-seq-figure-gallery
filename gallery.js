@@ -37,7 +37,7 @@ let mode='wall',family='',journal='',topic='',type='',onlySaved=false,layout='ma
 let filtered=[],current=null,activeStep=-1,sequence=[],lastCols=0,returnFocus=null;
 const pressed=(e,v)=>e.setAttribute('aria-pressed',String(v));
 const themes=['多组比较','通路发现','候选筛选','时间变化','表型关联','跨数据验证','细胞来源'];
-const types=['PCA','火山图','热图','通路富集','GSEA','韦恩图','相关性','时间曲线','去卷积','qPCR'];
+const types=['PCA','火山图','热图','通路富集','GSEA','WGCNA','韦恩图','相关性','时间曲线','去卷积','qPCR'];
 const otherTags=[...new Set(items.flatMap(x=>x.tags))].filter(t=>!types.includes(t)).sort((a,b)=>a.localeCompare(b,'zh-CN'));
 const extraType=$('otherType'),edition=$('journal');
 extraType.add(new Option('更多图型',''));

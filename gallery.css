@@ -74,7 +74,11 @@ body:has(dialog[open]){overflow:hidden}dialog{padding:0;margin:auto;border:1px s
  .facet{gap:7px}
 }
 @media(min-width:478px) and (max-width:525px){.wordmark h1{font-size:18px}.mast .brand p{font-size:10px}.headtools .btn{padding-inline:6px}.brand{gap:6px}}
-@media(max-width:795px){#topics .chip b{display:none}#topics .chip{padding-inline:6px;font-size:11.5px}#topics{gap:4px;flex-wrap:wrap}#pairChoices{flex-wrap:wrap}#pairFilters{align-items:baseline}}
+@media(max-width:795px){#topics .chip b{display:none}#topics .chip,#types .chip{padding-inline:6px;font-size:11.5px}#topics{gap:4px;flex-wrap:wrap}#pairChoices{flex-wrap:wrap}#pairFilters{align-items:baseline}
+ .facet:has(#types){position:relative;align-items:center;flex-wrap:wrap;gap:4px;padding-left:calc(4.2em + 9px);font-size:12px}
+ .facet:has(#types)>span{position:absolute;left:0;top:4px}
+ #types{display:contents}
+}
 @media(max-width:477px){.tools #journal,.tools #sort{width:46%}.facet:has(#topics){align-items:baseline}.headtools{justify-content:flex-start}.topline{gap:8px}.card .question{font-size:15px}.status .guide{font-size:10px}}
 
 .headtools .github{font-weight:650;gap:7px;color:var(--ink);flex:none}
