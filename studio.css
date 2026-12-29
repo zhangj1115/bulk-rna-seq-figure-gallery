@@ -163,9 +163,7 @@
 @media(min-width:1160px) and (max-width:1300px){
  .filters .topline{column-gap:10px}
  .filters .topline .tabs button{padding-inline:8px}
- .filters #journals .chip{font-size:12px;padding-inline:8px}
 }
-@media(max-width:1159px){.filters .topline #journals{order:3;width:100%}}
 @media(max-width:740px){
  .filters .topline{column-gap:7px}
  .filters .topline .tabs button{padding-inline:6px;gap:4px}
@@ -177,18 +175,12 @@
  .filters .topline .tabs button{padding:0;min-width:0;gap:2px;height:46px;flex-direction:column;font-size:clamp(11px,2.8vw,12px)}
  .filters .topline .tabs .ic{display:block}
  .filters .topline .tabs b{display:none}
- .filters .topline #journals{flex:1;width:auto;min-width:0;order:1}
  .filters .topline #random{order:2;height:28px}
- .filters .topline:has(#journals[hidden]):has(#random:not([hidden])) .tabs{width:calc(100% - 39px)}
-}
-@media(max-width:475px){
- #journals .series{display:none}
- .filters #journals .chip{padding-inline:4px;gap:4px}
+ .filters .topline:has(#random:not([hidden])) .tabs{width:calc(100% - 39px)}
 }
 @media(max-width:365px){
- .filters #journals .chip:not([aria-pressed=true]) b{display:none}
- .filters .topline:has(#journals[hidden]):has(#random:not([hidden])) .tabs{width:calc(100% - 33px);gap:1px;grid-template-columns:4fr 4fr 5fr 4fr 5fr}
- .filters .topline:has(#journals[hidden]) #random{width:26px}
+ .filters .topline:has(#random:not([hidden])) .tabs{width:calc(100% - 33px);gap:1px;grid-template-columns:4fr 4fr 5fr 4fr 5fr}
+ .filters .topline #random{width:26px}
  .filters .topline .tabs button{font-size:10.5px}
 }
 

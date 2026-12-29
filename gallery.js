@@ -33,7 +33,7 @@ const find=id=>items.find(x=>x.id===id);
 const safe=s=>String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const storage={read(k,fallback){try{return JSON.parse(localStorage.getItem('rnaseq.gallery.'+k))??fallback}catch{return fallback}},write(k,v){try{localStorage.setItem('rnaseq.gallery.'+k,JSON.stringify(v));return true}catch{return false}}};
 const saved=new Set(storage.read('saved',[]).filter(find));
-let mode='wall',family='',journal='',topic='',type='',onlySaved=false,layout='masonry',pairIndex=0;
+let mode='wall',family='',journal='',year='',topic='',type='',onlySaved=false,layout='masonry',pairIndex=0;
 let filtered=[],current=null,activeStep=-1,sequence=[],lastCols=0,returnFocus=null;
 const pressed=(e,v)=>e.setAttribute('aria-pressed',String(v));
 const themes=['多组比较','通路发现','候选筛选','时间变化','表型关联','跨数据验证','细胞来源'];
@@ -44,6 +44,9 @@ extraType.add(new Option('更多图型',''));
 for(const t of otherTags)extraType.add(new Option(t+' · '+items.filter(x=>x.tags.includes(t)).length,t));
 extraType.onchange=()=>{type=extraType.value;render()};
 const mainIssue=x=>x.family===x.journal;
+const publicationYears=[...new Set(items.map(x=>x.year))].sort((a,b)=>b-a);
+const matchesJournal=x=>(!family||x.family===family)&&(!journal||(journal==='main'?mainIssue(x):x.journal===journal));
+const matchesYear=x=>!year||x.year===year;
 function journalOptions(){
  const choices=items.filter(x=>!family||x.family===family);
  const names=[...new Set(choices.map(x=>x.journal))].sort();
@@ -91,7 +94,7 @@ function controls(){
  const pair=mode==='pair',plan=mode==='plan',wall=mode==='wall';
  pressed($('wallBtn'),wall);pressed($('pairsBtn'),pair);pressed($('plansBtn'),plan);pressed($('saved'),onlySaved&&wall);
  $('nSaved').textContent=saved.size;
- $('wallFilters').hidden=!wall;$('pairFilters').hidden=!pair;$('pairPage').hidden=!pair;$('journals').hidden=!wall;
+ $('wallFilters').hidden=!wall;$('pairFilters').hidden=!pair;$('pairPage').hidden=!pair;
  const designing=studioMode();
  $('planPage').hidden=!plan;$('status').parentElement.hidden=plan||designing;
  $('studioPage').hidden=!designing;$('random').hidden=designing;
@@ -108,7 +111,9 @@ function controls(){
  if(pair){
   chips('pairChoices',PAIRS.map(a=>a[0]),PAIRS[pairIndex][0],s=>pairIndex=PAIRS.findIndex(a=>a[0]===s));return
  }
- chips('journals',['','Cell','Nature','Science'],family,v=>{family=v;journal=''},n=>items.filter(x=>!n||x.family===n).length,true);
+ const byYear=items.filter(matchesYear),byJournal=items.filter(matchesJournal);
+ chips('journals',['','Cell','Nature','Science'],family,v=>{family=v;journal=''},n=>byYear.filter(x=>!n||x.family===n).length,true);
+ chips('years',['',...publicationYears],year,v=>year=v,n=>byJournal.filter(x=>!n||x.year===n).length);
  journalOptions();extraType.value=otherTags.includes(type)?type:'';extraType.classList.toggle('chosen',!!extraType.value);
  chips('topics',['',...themes],topic,v=>topic=v,n=>items.filter(x=>!n||n===x.topic).length);
  chips('types',['',...types],type,v=>type=v);
@@ -176,19 +181,19 @@ function render(){
  }
  $('planPage').replaceChildren();
  const pair=mode==='pair',q=$('search').value.trim();
- $('gallery').hidden=pair;$('empty').hidden=true;$('clear').hidden=pair||!(onlySaved||q||type||family||journal||topic);
+ $('gallery').hidden=pair;$('empty').hidden=true;$('clear').hidden=pair||!(onlySaved||q||type||family||journal||year||topic);
  if(pair){$('status').removeAttribute('title');drawPair();return}
- $('pairPage').replaceChildren();filtered=items.filter(x=>(!onlySaved||saved.has(x.id))&&(!family||family===x.family)&&(!journal||(journal==='main'?mainIssue(x):x.journal===journal))&&(!topic||topic===x.topic)&&(!type||x.tags.includes(type))&&matches(x,q));
+ $('pairPage').replaceChildren();filtered=items.filter(x=>(!onlySaved||saved.has(x.id))&&matchesJournal(x)&&matchesYear(x)&&(!topic||topic===x.topic)&&(!type||x.tags.includes(type))&&matches(x,q));
  const order=$('sort').value;if(order!=='curated')filtered.sort((a,b)=>(order==='new'?-1:1)*a.date.localeCompare(b.date));
  $('status').innerHTML=(onlySaved?'收藏夹':'精选组图')+'　<b>'+filtered.length+'</b> / '+items.length+' 版';
- if(journal||topic||type||family)$('status').title=[family,journal==='main'?'正刊':journal,topic,type].filter(Boolean).join(' · ');else $('status').removeAttribute('title');
+ if(journal||topic||type||family||year)$('status').title=[family,journal==='main'?'正刊':journal,year,topic,type].filter(Boolean).join(' · ');else $('status').removeAttribute('title');
  if(!filtered.length){
   $('empty').hidden=false;$('empty').querySelector('h2').textContent=onlySaved&&!saved.size?'还没有收藏的组图':'暂无匹配组图';
   $('empty').querySelector('p').textContent=onlySaved&&!saved.size?'点击卡片右上角的星标，把组图放进收藏夹。':'可以清空筛选，或换一个研究问题。'
  }
  drawWall()
 }
-function clearFilters(){changePath('');mode='wall';onlySaved=false;topic=type=family=journal='';$('search').value='';$('sort').value='curated';render()}
+function clearFilters(){changePath('');mode='wall';onlySaved=false;topic=type=family=journal=year='';$('search').value='';$('sort').value='curated';render()}
 $('clear').onclick=$('clearAll').onclick=clearFilters;
 $('search').oninput=render;$('sort').onchange=render;
 $('wallBtn').onclick=()=>{changePath('',mode!=='wall');mode='wall';onlySaved=false;render()};

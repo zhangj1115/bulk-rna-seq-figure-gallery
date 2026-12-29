@@ -51,7 +51,7 @@
  <button id="pairsBtn" aria-pressed="false"><i data-icon="pair"></i>同图型对读 <b>8</b></button>
  <button id="designBtn" aria-pressed="false"><i data-icon="compass"></i>我要组图</button>
  <button id="studioBtn" aria-pressed="false"><i data-icon="desk"></i>我的工作台</button>
- </nav><div id="journals" class="chips"></div>
+ </nav>
  <button id="random" title="随机灵感" aria-label="随机灵感" class="btn random"><i data-icon="dice"></i>随机灵感</button>
  <div id="designTools" hidden>
   <label for="preset">套用示例</label><select id="preset"></select>
@@ -67,6 +67,10 @@
  <button class="btn" id="collapse" aria-expanded="true" aria-controls="facets">收起筛选<i data-icon="up"></i></button>
  </div>
  <div id="facets">
+ <div class="publication-filters">
+  <div class="facet" role="group" aria-labelledby="seriesLabel"><span id="seriesLabel">出版系列</span><div id="journals" class="chips"></div></div>
+  <div class="facet" role="group" aria-labelledby="yearLabel"><span id="yearLabel">发表年份</span><div id="years" class="chips"></div></div>
+ </div>
  <div class="facet"><span>研究问题</span><div id="topics" class="chips"></div></div>
  <div class="facet"><span>图形类型</span><div id="types" class="chips"></div><select id="otherType" aria-label="更多图型与分析"></select></div>
  </div>

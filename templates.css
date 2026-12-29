@@ -94,8 +94,8 @@
 .refNote b{color:var(--accent);font:600 12px var(--mono)}
 .refGo{margin-top:5px}
 .planFromPaper{padding:8px 0 0;margin-top:4px;gap:6px;font-size:13px;line-height:1.55;font-weight:600;color:var(--accent);text-align:left}
-@media(max-width:1190px){.topline{flex-wrap:wrap;gap:10px}.topline .tabs button{padding-inline:9px}#journals .chip{font-size:12px;padding-inline:8px}#planCards{gap:12px}.planCard{padding:13px}.guideLayout{gap:13px}.arrangement,.takeaway{padding:16px}}
-@media(max-width:1040px){#journals{width:100%;order:3}#planCards{grid-template-columns:repeat(2,minmax(0,1fr))}.miniBoard .tile svg{height:65px}.planRef{grid-template-columns:90px 1fr;gap:11px}.planFoot{gap:8px}.directoryIntro{flex-wrap:wrap;gap:12px}.directoryIntro .search{flex:1 1 250px}}
+@media(max-width:1190px){.topline{flex-wrap:wrap;gap:10px}.topline .tabs button{padding-inline:9px}#planCards{gap:12px}.planCard{padding:13px}.guideLayout{gap:13px}.arrangement,.takeaway{padding:16px}}
+@media(max-width:1040px){#planCards{grid-template-columns:repeat(2,minmax(0,1fr))}.miniBoard .tile svg{height:65px}.planRef{grid-template-columns:90px 1fr;gap:11px}.planFoot{gap:8px}.directoryIntro{flex-wrap:wrap;gap:12px}.directoryIntro .search{flex:1 1 250px}}
 @media(max-width:890px){.guideLayout{grid-template-columns:1fr}.arrangement,.takeaway{padding:18px}.liveBoard .tile svg,.liveBoard.n4 .tile svg{height:100px}.refList{grid-template-columns:1fr}.planRef{grid-template-columns:110px 1fr;gap:15px}}
 @media(max-width:700px){
  #planPage .chip{padding:4px 10px;font-size:12px}#planGroups{gap:5px}
