@@ -14,14 +14,19 @@ test('published files agree with the changelog',()=>{
  for(const {tag} of releases)assert.ok(html.includes('/archive/refs/tags/'+tag+'.zip'));
 });
 
-test('a new release keeps old snapshots and advances the asset version',()=>{
- const versions=parseReleases(log('v1.10.0')+log('v1.9.0'));
+test('feature and patch releases keep earlier 0.x snapshots',()=>{
+ const versions=parseReleases(log('v0.2.0')+log('v0.1.1')+log('v0.1.0'));
  const html=applyReleases(read('index.html'),versions);
- assert.ok(html.includes('gallery.js?v=1.10.0'));
- assert.ok(html.includes('gallery.css?v=1.10.0'));
- assert.ok(html.includes('tags/v1.9.0.zip'));
+ assert.ok(html.includes('gallery.js?v=0.2.0'));
+ assert.ok(html.includes('gallery.css?v=0.2.0'));
+ assert.ok(html.includes('tags/v0.1.1.zip'));
+ assert.ok(html.includes('tags/v0.1.0.zip'));
  assert.equal(html.match(/<small>当前版本<\/small>/g).length,1);
  assert.equal(applyReleases(html,versions),html);
+});
+
+test('minor version numbers sort numerically',()=>{
+ assert.equal(parseReleases(log('v0.10.0')+log('v0.9.0'))[0].tag,'v0.10.0');
 });
 
 test('reject malformed, undated, duplicate or out-of-order releases',()=>{
