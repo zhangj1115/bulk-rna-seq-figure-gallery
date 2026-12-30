@@ -22,6 +22,8 @@ We welcome **financial sponsorship, access to AI models or API credits, and clou
 
 </div>
 
+I think the most valuable thing this gallery does is help researchers answer one question.
+
 > I’ve finished my RNA-seq analysis and have dozens of plots. Which ones should I choose, and in what order, to build a convincing figure?
 
 The interactive guide and downloadable outlines are in **Simplified Chinese**. This page includes the Chinese names of key controls so you can find them in the gallery.
