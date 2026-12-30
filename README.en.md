@@ -49,7 +49,11 @@ Start with **核心版** (four panels). Switch to **扩展版** (six panels) whe
 
 ## 🧭 Using the gallery
 
-Filter figures by journal family, publication year, research question or chart type. [我要组图](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#design) suggests a panel order based on your design, results and research goal. Select **带入工作台** to edit a recommendation or template in [我的工作台](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#studio). Plans are saved in the current browser. You can export a Markdown outline and an SVG sketch.
+Filter figures by journal family, publication year, research question or chart type. In [我要组图](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#design), select your study design, results and research goal, or describe them in Chinese with **一句话填入** and check the suggested selections.
+
+Try moving the GSEA panel to the supplement in the default example. Watch the draft title change, then open **证据检查** to see which evidence could support the pathway claim. The tool uses your selections and does not analyze an expression matrix or assess statistical significance.
+
+Select **带入工作台** to edit the title and panel order in [我的工作台](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#studio). Plans are saved in the current browser. Export a Markdown outline with the reasoning behind panel choices or an SVG sketch with the figure title.
 
 Press `/` to search. Open a figure and select a reading step to locate its panels. Use the arrow keys to browse, and `Esc` to close. Select a swatch to copy its approximate HEX value, or `R` to copy a palette vector. Favorites are stored in the current browser.
 

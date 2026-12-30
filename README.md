@@ -16,7 +16,7 @@
 
 <div align="center">
 
-[![Release v0.3.0](https://img.shields.io/badge/Release-v0.3.0-314555)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/v0.3.0) [![Figures 150](https://img.shields.io/badge/Figures-150-0c766d)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) [![Templates 12](https://img.shields.io/badge/Templates-12-366caa)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) [![Comparisons 9](https://img.shields.io/badge/Comparisons-9-a15a27)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) [![Journals 27](https://img.shields.io/badge/Journals-27-7652a4)](docs/figures.md) [![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)
+[![Release v0.4.0](https://img.shields.io/badge/Release-v0.4.0-314555)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/v0.4.0) [![Figures 150](https://img.shields.io/badge/Figures-150-0c766d)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) [![Templates 12](https://img.shields.io/badge/Templates-12-366caa)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) [![Comparisons 9](https://img.shields.io/badge/Comparisons-9-a15a27)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) [![Journals 27](https://img.shields.io/badge/Journals-27-7652a4)](docs/figures.md) [![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)
 
 [**🌐 打开在线画廊**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)　·　[**🧩 选组图模板**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates)　·　[**🔍 同图型对读**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs)　·　[**📚 论文索引**](docs/figures.md)　·　[**♡ 支持作者**](#support)
 
@@ -79,8 +79,10 @@
 | 一个研究问题 | [组图模板](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) | 数据需求、每格的任务、删减建议和可改写的图题。可复制提纲或下载 Markdown。 |
 | 一张想读懂的论文图 | [组图画廊](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) | 按出版系列、年份、期刊、问题或图型筛选。点解读步骤定位原图，再点一次回到整版。可复制中文提纲和单图链接。 |
 | 几张待排版的图 | [同图型对读](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) | 对照两篇论文，比较同类图如何承担不同任务。共 9 组，涵盖 WGCNA、火山图、热图、PCA、富集分析等。 |
-| 已有实验设计和分析结果 | [我要组图](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#design) | 选择研究目标和手头的结果，查看建议的面板顺序、证据缺口和可对照的原图。 |
-| 一份想继续修改的方案 | [我的工作台](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#studio) | 从推荐方案、模板或空白画布开始，调整面板、撰写图题，导出 Markdown 提纲和 SVG 草图。 |
+| 已有实验设计和分析结果 | [我要组图](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#design) | 用「一句话填入」或手动选择实验条件，核对主图、补图建议和图题草稿。 |
+| 一份想继续修改的方案 | [我的工作台](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#studio) | 带入推荐方案或模板，调整面板、编辑图题，导出含取舍理由的 Markdown 提纲和 SVG 草图。 |
+
+**试一试**　打开「我要组图」的默认示例，把 GSEA 面板移到补图，看看图题还保留哪些结论。再打开「证据检查」，把富集结果放回主图，比较两次的图题。工具根据你选中的结果给出建议，不读取表达矩阵，也不判断显著性。
 
 **读图快捷键**　按 `/` 搜索，多个关键词用空格隔开。打开原图后，按 `←`、`→` 切换，按 `Esc` 关闭。也可拖动、滚轮或双指缩放。
 

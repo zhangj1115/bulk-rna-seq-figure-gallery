@@ -10,20 +10,20 @@
 <meta property="og:description" content="一个专门教你如何用转录组数据讲好科研故事的组图灵感库。">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f766e'/%3E%3Cpath fill='white' d='M6 6h8v8H6zm11 0h9v8h-9zM6 17h8v9H6zm11 0h9v9h-9z'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="src/css/gallery.css?v=0.3.0">
-<link rel="stylesheet" href="src/css/templates.css?v=0.3.0">
-<link rel="stylesheet" href="src/css/studio.css?v=0.3.0">
-<script defer src="data/papers/papers.js?v=0.3.0"></script>
-<script defer src="data/stories/stories.js?v=0.3.0"></script>
-<script defer src="data/comparisons/comparisons.js?v=0.3.0"></script>
-<script defer src="data/tags/study-tags.js?v=0.3.0"></script>
-<script defer src="src/js/study-filters.js?v=0.3.0"></script>
-<script defer src="data/templates/templates.js?v=0.3.0"></script>
-<script defer src="src/js/sketches.js?v=0.3.0"></script>
-<script defer src="src/js/planner.js?v=0.3.0"></script>
-<script defer src="src/js/figure-design.js?v=0.3.0"></script>
-<script defer src="src/js/studio.js?v=0.3.0"></script>
-<script defer src="src/js/gallery.js?v=0.3.0"></script>
+<link rel="stylesheet" href="src/css/gallery.css?v=0.4.0">
+<link rel="stylesheet" href="src/css/templates.css?v=0.4.0">
+<link rel="stylesheet" href="src/css/studio.css?v=0.4.0">
+<script defer src="data/papers/papers.js?v=0.4.0"></script>
+<script defer src="data/stories/stories.js?v=0.4.0"></script>
+<script defer src="data/comparisons/comparisons.js?v=0.4.0"></script>
+<script defer src="data/tags/study-tags.js?v=0.4.0"></script>
+<script defer src="src/js/study-filters.js?v=0.4.0"></script>
+<script defer src="data/templates/templates.js?v=0.4.0"></script>
+<script defer src="src/js/sketches.js?v=0.4.0"></script>
+<script defer src="src/js/planner.js?v=0.4.0"></script>
+<script defer src="src/js/figure-design.js?v=0.4.0"></script>
+<script defer src="src/js/studio.js?v=0.4.0"></script>
+<script defer src="src/js/gallery.js?v=0.4.0"></script>
 </head>
 <body>
 <header><div class="wrap mast">
@@ -36,9 +36,9 @@
  <g fill="#067b72"><circle cx="12" cy="13" r="2.1"/><circle cx="20" cy="19" r="1.6"/><circle cx="23" cy="10" r="1.8"/><rect x="9" y="34" width="4" height="11" rx="1"/><rect x="15" y="30" width="4" height="15" rx="1" fill="#5397c6"/><rect x="21" y="38" width="4" height="7" rx="1" fill="#edb257"/></g>
  <path fill="#347eb4" d="M30 9h7v7h-7z"/><path fill="#a2ced6" d="M38 9h7v7h-7z"/><path fill="#f5c79d" d="M30 17h7v7h-7z"/><path fill="#d56853" d="M38 17h7v7h-7z"/>
  </svg>
- <div><div class="wordmark"><h1>Bulk RNA-seq Figure Gallery</h1><span class="codebadge">CNS 系列</span></div>
+ <div><div class="wordmark"><h1>Bulk RNA-seq Figure Gallery</h1><span class="codebadge">生信技能树出品</span></div>
  <div class="tagline"><p><strong>一个专门教你如何用转录组数据讲好科研故事的组图灵感库。</strong></p>
- <button id="versions" title="查看版本记录" aria-haspopup="dialog" aria-controls="versionDialog"><i data-icon="history"></i><span id="versionTag">v0.3.0</span><time id="versionDate" datetime="2026-12-30">更新于 2026-12-30</time></button></div></div></div>
+ <button id="versions" title="查看版本记录" aria-haspopup="dialog" aria-controls="versionDialog"><i data-icon="history"></i><span id="versionTag">v0.4.0</span><time id="versionDate" datetime="2026-12-30">更新于 2026-12-30</time></button></div></div></div>
  <div class="headtools"><button id="saved" class="btn gold" title="收藏夹"><i data-icon="star"></i>收藏夹 <b id="nSaved">0</b></button>
  <button class="btn" id="about" title="收录说明" aria-label="收录说明"><i data-icon="info"></i>收录说明</button>
  <button class="btn support-btn" id="support" aria-haspopup="dialog" aria-controls="supportDialog"><i data-icon="heart"></i>支持作者</button>
@@ -104,7 +104,15 @@
  <h2 id="versionTitle">版本记录</h2>
  <!-- releases:start -->
  <section class="release">
-  <h3>v0.3.0<small>当前版本</small><time datetime="2026-12-30">2026-12-30</time></h3>
+  <h3>v0.4.0<small>当前版本</small><time datetime="2026-12-30">2026-12-30</time></h3>
+  <ul><li>「我要组图」新增「一句话填入」。用一句话描述实验设计、研究目标和已有结果，核对识别出的选项后生成建议。</li><li>在主图和补图之间移动面板，查看移出后会缺少哪些证据。图题草稿随主图内容调整，「证据检查」会提示哪些结果可以放回主图。</li><li>将图题草稿和补图建议带入「我的工作台」。编辑面板后可复核证据、保存方案，导出包含取舍理由的 Markdown 提纲和带图题的 SVG 草图。</li><li>首页标题旁的标识更新为「生信技能树出品」。</li></ul>
+  <div class="release-links">
+   <a class="btn primary" href="https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/tags/v0.4.0.zip" aria-label="下载 v0.4.0 ZIP">下载此版 ZIP</a>
+   <a href="https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/v0.4.0" target="_blank" rel="noopener noreferrer">GitHub 发布页 ↗</a>
+  </div>
+ </section>
+ <section class="release">
+  <h3>v0.3.0<time datetime="2026-12-30">2026-12-30</time></h3>
   <ul><li>新增 45 张组图，现收录 27 本期刊的 150 篇论文、494 步面板解读，其中 13 张组图带 WGCNA 标签。另有 1 张扩展对照，单独展示。</li><li>为 150 张主图补齐物种、疾病或生理背景、实验设计标签。首页增加可折叠的「更多筛选」，支持多选、组合查找和逐项移除。</li><li>组图详情标出具体样本、主要设计和核心比较。返回画廊后保留筛选条件和阅读位置。</li></ul>
   <div class="release-links">
    <a class="btn primary" href="https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/tags/v0.3.0.zip" aria-label="下载 v0.3.0 ZIP">下载此版 ZIP</a>
