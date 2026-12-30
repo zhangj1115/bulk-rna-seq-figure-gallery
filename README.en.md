@@ -53,7 +53,7 @@ Filter figures by journal family, publication year, research question or chart t
 
 Press `/` to search. Open a figure and select a reading step to locate its panels. Use the arrow keys to browse, and `Esc` to close. Select a swatch to copy its approximate HEX value, or `R` to copy a palette vector. Favorites are stored in the current browser.
 
-To use a specific version offline, choose a [GitHub release](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases), download its source ZIP, extract it and open `index.html`. To generate a standalone HTML file with Node.js, run `node scripts/package-offline.mjs` from the repository root.
+To use a specific version offline, choose a [GitHub release](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases), download its source ZIP, extract it and open `index.html`. To generate a standalone HTML file with Node.js, run `node scripts/package-offline.mjs` from the repository root. The script saves the file under `output/releases/` in a folder named after the version.
 
 ## 📚 Sources and credits
 

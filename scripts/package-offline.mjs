@@ -93,7 +93,7 @@ assert.ok(!/<link rel="stylesheet"|<script defer/.test(html),'离线资源未完
 if(page!==original)writeFileSync('index.html',page);
 const preview=page.match(/class="release preview-note"><h3>(v[0-9.]+)</);
 const suffix=preview?'-'+preview[1]+'-预览':'';
-const folder='releases/'+(preview?.[1]||releases[0].tag);
+const folder='output/releases/'+(preview?.[1]||releases[0].tag);
 mkdirSync(folder,{recursive:true});
 writeFileSync(folder+'/Bulk-RNA-seq-组图指南'+suffix+'.html',html);
 const site=html.match(/<link rel="canonical" href="(https:[^"]+)">/)[1];

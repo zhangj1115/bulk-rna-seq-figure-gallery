@@ -127,7 +127,7 @@
 node scripts/package-offline.mjs
 ```
 
-脚本检查图片、面板和模板对应关系，更新 README、横幅与来源索引，并在 `releases/` 下按版本生成 `Bulk-RNA-seq-组图指南.html`。
+脚本检查图片、面板和模板对应关系，更新 README、横幅与来源索引，并在 `output/releases/` 下按版本生成 `Bulk-RNA-seq-组图指南.html`。
 
 | 文件 | 用途 |
 | --- | --- |
