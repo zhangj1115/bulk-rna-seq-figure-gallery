@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {runInNewContext} from 'node:vm';
 
-const files=['papers','stories','more','templates'];
+const files=['data/papers/papers','data/stories/stories','data/comparisons/comparisons','data/templates/templates'];
 const source=files.map(x=>readFileSync(new URL('../'+x+'.js',import.meta.url),'utf8')).join('\n');
 const {PAPERS,STORIES,PAIRS,PLAN_CASES,COMPANIONS}=runInNewContext(source+';({PAPERS,STORIES,PAIRS,PLAN_CASES,COMPANIONS})');
 const figures=[

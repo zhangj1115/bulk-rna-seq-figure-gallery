@@ -2,7 +2,7 @@
 
 🌐 [简体中文](README.md) · **English**
 
-<a href="https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/"><img src="docs/banner.svg" width="920" alt="Open the Bulk RNA-seq Figure Gallery. The six panels illustrate a possible layout."></a>
+<a href="https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/"><img src="src/assets/banner.svg" width="920" alt="Open the Bulk RNA-seq Figure Gallery. The six panels illustrate a possible layout."></a>
 
 # 🧬 Bulk RNA-seq Figure Gallery
 
@@ -16,7 +16,7 @@ Explore **150 figures from 150 papers** in Cell, Nature, Science and their journ
 
 ## 🔬 Why put the volcano plot in the middle?
 
-[![Wang et al., Science, Figure 1. Transcript categories, a volcano plot highlighting Snhg9, and qPCR measurements.](figures/snhg9.jpg)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-snhg9)
+[![Wang et al., Science, Figure 1. Transcript categories, a volcano plot highlighting Snhg9, and qPCR measurements.](data/figures/snhg9.jpg)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-snhg9)
 
 <sub>Wang et al. · Science (2023) · Fig. 1 · [Paper](https://doi.org/10.1126/science.ade0522) · [Caption](https://pmc.ncbi.nlm.nih.gov/articles/PMC10688608/#F1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Unmodified</sub>
 
@@ -53,7 +53,7 @@ Filter figures by journal family, publication year, research question or chart t
 
 Press `/` to search. Open a figure and select a reading step to locate its panels. Use the arrow keys to browse, and `Esc` to close. Select a swatch to copy its approximate HEX value, or `R` to copy a palette vector. Favorites are stored in the current browser.
 
-To use a specific version offline, choose a [GitHub release](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases), download its source ZIP, extract it and open `index.html`. To generate a standalone HTML file with Node.js, run `node package-offline.mjs` from the repository root.
+To use a specific version offline, choose a [GitHub release](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases), download its source ZIP, extract it and open `index.html`. To generate a standalone HTML file with Node.js, run `node scripts/package-offline.mjs` from the repository root.
 
 ## 📚 Sources and credits
 

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {runInNewContext} from 'node:vm';
 
-const src=['templates','sketches','figure-design','studio'].map(f=>readFileSync(new URL('../'+f+'.js',import.meta.url),'utf8')).join('\n');
+const src=['data/templates/templates','src/js/sketches','src/js/figure-design','src/js/studio'].map(f=>readFileSync(new URL('../'+f+'.js',import.meta.url),'utf8')).join('\n');
 const {
  PLANS,FIGURE_PRESETS,FIGURE_GOALS,FIGURE_DESIGNS,FIGURE_EVIDENCE,FIGURE_RULES,
  PANEL_LIBRARY,PLAN_CASES,recommendFigure,panelSketch,figurePanel,studioSVG,figureMarkdown
@@ -74,8 +74,8 @@ test('gallery filters stay in reading order and studio assets load before the ro
  const ids=Array.from(filters.matchAll(/id="(journals|years|topics|types)"/g),m=>m[1]);
  assert.deepEqual(ids,['journals','years','topics','types']);
  const scripts=Array.from(html.matchAll(/<script defer src="([^"?]+)\?/g),m=>m[1]);
- assert.deepEqual(scripts.slice(-3),['figure-design.js','studio.js','gallery.js']);
- assert.ok(html.includes('href="studio.css?'));
+ assert.deepEqual(scripts.slice(-3),['src/js/figure-design.js','src/js/studio.js','src/js/gallery.js']);
+ assert.ok(html.includes('href="src/css/studio.css?'));
 });
 test('two-group previews and exported drawings keep the same group labels',()=>{
  const panels=recommendFigure({design:'two',evidence:FIGURE_PRESETS[0][3].split(' ')}).panels;

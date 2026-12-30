@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {parseReleases,applyReleases} from './versions.mjs';
+import {parseReleases,applyReleases} from '../scripts/versions.mjs';
 
 const read=name=>readFileSync(new URL('../'+name,import.meta.url),'utf8');
 const log=(tag,date='2026-01-01')=>'## '+tag+' ('+date+')\n\n- 更新示例\n\n';
@@ -26,8 +26,9 @@ test('header follows the latest release date without duplicating it',()=>{
 test('feature and patch releases keep earlier 0.x snapshots',()=>{
  const versions=parseReleases(log('v0.2.0')+log('v0.1.1')+log('v0.1.0'));
  const html=applyReleases(read('index.html'),versions);
- assert.ok(html.includes('gallery.js?v=0.2.0'));
- assert.ok(html.includes('gallery.css?v=0.2.0'));
+ assert.ok(html.includes('data/papers/papers.js?v=0.2.0'));
+ assert.ok(html.includes('src/js/gallery.js?v=0.2.0'));
+ assert.ok(html.includes('src/css/gallery.css?v=0.2.0'));
  assert.ok(html.includes('tags/v0.1.1.zip'));
  assert.ok(html.includes('tags/v0.1.0.zip'));
  assert.equal(html.match(/<small>当前版本<\/small>/g).length,1);

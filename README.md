@@ -2,7 +2,7 @@
 
 🌐 **简体中文** · [English](README.en.md)
 
-<a href="https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/"><img src="docs/banner.svg" alt="Bulk RNA-seq Figure Gallery，点击进入在线画廊。右侧为六格组图示意。" width="920"></a>
+<a href="https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/"><img src="src/assets/banner.svg" alt="Bulk RNA-seq Figure Gallery，点击进入在线画廊。右侧为六格组图示意。" width="920"></a>
 
 # Bulk RNA-seq Figure Gallery
 
@@ -28,7 +28,7 @@
 
 ## 🔬 读一张真图，火山图为什么放在中间？
 
-[![Wang 等的 Science 图 1。A 为差异基因分类，B 为标出 Snhg9 的火山图，C 为三组小鼠的 qPCR 结果。点击查看逐格解读。](figures/snhg9.jpg)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-snhg9)
+[![Wang 等的 Science 图 1。A 为差异基因分类，B 为标出 Snhg9 的火山图，C 为三组小鼠的 qPCR 结果。点击查看逐格解读。](data/figures/snhg9.jpg)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-snhg9)
 
 <sub>Wang et al. · Science (2023) · Fig. 1 · [论文](https://doi.org/10.1126/science.ade0522) · [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC10688608/#F1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 原图未修改</sub>
 
@@ -124,19 +124,19 @@
 安装 Node.js 后，在项目根目录执行以下命令，无需安装 npm 依赖。
 
 ```bash
-node package-offline.mjs
+node scripts/package-offline.mjs
 ```
 
-脚本检查图片、面板和模板对应关系，更新 README、横幅与来源索引，并在上一级目录生成 `Bulk-RNA-seq-组图指南.html`。
+脚本检查图片、面板和模板对应关系，更新 README、横幅与来源索引，并在 `releases/` 下按版本生成 `Bulk-RNA-seq-组图指南.html`。
 
 | 文件 | 用途 |
 | --- | --- |
-| `papers.js`、`stories.js`、`more.js`、`figures/` | 论文元数据、原图、中文解读、定位区域及对读案例 |
-| `templates.js`、`sketches.js`、`planner.js` | 模板、面板示意与提纲导出 |
-| `figure-design.js`、`studio.js`、`studio.css` | 组图推荐、工作台编辑与浏览器本地保存 |
-| `index.html`、`gallery.js`、`gallery.css`、`templates.css` | 静态网页与交互 |
-| `readme-intro.md`、`docs/build-readme.mjs` | 中文 README 文案和自动生成的表格、横幅、索引 |
-| `CHANGELOG.md`、`docs/versions.mjs` | 版本号、发布日期、更新说明和校验规则 |
+| `data/papers/`、`data/stories/`、`data/comparisons/`、`data/figures/`、`data/tags/` | 论文元数据、原图、中文解读、定位区域、对读案例及研究背景 |
+| `data/templates/templates.js`、`src/js/sketches.js`、`src/js/planner.js` | 模板、面板示意与提纲导出 |
+| `src/js/figure-design.js`、`src/js/studio.js`、`src/css/studio.css` | 组图推荐、工作台编辑与浏览器本地保存 |
+| `index.html`、`src/js/gallery.js`、`src/css/gallery.css`、`src/css/templates.css` | 静态网页与交互 |
+| `scripts/readme-intro.md.in`、`scripts/build-readme.mjs` | 中文 README 文案和自动生成的表格、横幅、索引 |
+| `CHANGELOG.md`、`scripts/versions.mjs` | 版本号、发布日期、更新说明和校验规则 |
 
 </details>
 
@@ -144,7 +144,7 @@ node package-offline.mjs
 <summary>发布下一个版本</summary>
 
 1. 在 `CHANGELOG.md` 最上方的版本条目前增加新记录，标题格式为 `## vX.Y.Z (YYYY-MM-DD)`，下方用 `- ` 逐条列出改动。保留旧版记录。
-2. 运行 `node package-offline.mjs` 和 `node --test docs/*.test.mjs`，检查网页、离线版、工作台与 README 中的版本信息。
+2. 运行 `node scripts/package-offline.mjs` 和 `node --test test/*.test.mjs`，检查网页、离线版、工作台与 README 中的版本信息。
 3. 将改动提交到 `main`，为同一提交创建同名 Git 标签并推送。在 GitHub Releases 选择该标签，将这一版的更新说明作为发布内容。已发布的标签保持不变，修正另发新版本。
 
 </details>

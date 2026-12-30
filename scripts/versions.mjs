@@ -43,7 +43,7 @@ export function applyReleases(html,releases){
  const result=html
   .replace(/<span id="versionTag">[^<]*<\/span>(?:<time id="versionDate"[^>]*>[^<]*<\/time>)?/,()=>badge)
   .replace(/<!-- releases:start -->[\s\S]*?<!-- releases:end -->/,()=>`<!-- releases:start -->\n${sections}\n <!-- releases:end -->`)
-  .replace(/((?:src|href)="[\w-]+\.(?:js|css))(?:\?v=[\d.]+)?"/g,(_,path)=>path+'?v='+current.slice(1)+'"');
+  .replace(/((?:src|href)="(?:[\w-]+\/)*[\w-]+\.(?:js|css))(?:\?v=[\d.]+)?"/g,(_,path)=>path+'?v='+current.slice(1)+'"');
  assert.ok(result.includes(badge)&&result.includes(sections),'缺少网页版本标记');
  return result;
 }

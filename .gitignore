@@ -1,6 +1,43 @@
+# Only project files intended for the public repository belong at the root.
+/*
+!/.gitignore
+!/.nojekyll
+!/CHANGELOG.md
+!/README.md
+!/README.en.md
+!/index.html
+!/data/
+!/src/
+!/test/
+!/scripts/
+!/docs/
+
+# Local documents and private collections. Only the two reader pages are public.
+/docs/*
+!/docs/figures.md
+!/docs/figure-demo.html
+/literature/
+/notes/
+/releases/
+/AGENTS.md
+/SETUP.md
+/scripts/check-workspace.py
+/scripts/preview.py
+
+# Local settings, build output and database files, wherever created.
 .DS_Store
 .env
 .env.*
 *.log
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+*.db-*
+*.bib
+*.pem
+*.key
+__pycache__/
+*.py[cod]
 node_modules/
-Bulk-RNA-seq-组图指南.html
+Bulk-RNA-seq-组图指南*.html

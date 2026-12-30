@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {publishedDescription} from './sync-about.mjs';
+import {publishedDescription} from '../scripts/sync-about.mjs';
 
 const html='<div class="tagline"><p><strong>组图灵感库。</strong></p></div><span id="versionTag">v0.2.1</span>'+
   ['wallBtn','plansBtn','pairsBtn'].map((id,i)=>'<button id="'+id+'"><b>'+[105,12,9][i]+'</b></button>').join('');

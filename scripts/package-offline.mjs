@@ -1,16 +1,19 @@
 // Rebuild the standalone page and the annotated source index. No network required.
-import {readFileSync, writeFileSync} from 'node:fs';
+import {mkdirSync,readFileSync, writeFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {dirname} from 'node:path';
 import {runInNewContext, Script} from 'node:vm';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {parseReleases,applyReleases} from './docs/versions.mjs';
-import {buildReadme} from './docs/build-readme.mjs';
-process.chdir(dirname(fileURLToPath(import.meta.url)));
+import {parseReleases,applyReleases} from './versions.mjs';
+import {buildReadme} from './build-readme.mjs';
+process.chdir(dirname(dirname(fileURLToPath(import.meta.url))));
 const read=f=>readFileSync(f,'utf8');
 const releases=parseReleases(read('CHANGELOG.md'));
-const dataset=['papers.js','stories.js','more.js','study-tags.js','study-filters.js','templates.js','sketches.js','planner.js','figure-design.js','studio.js'].map(read).join('\n');
+const original=read('index.html');
+const files=Array.from(original.matchAll(/<script defer src="((?:data|src)\/[\w/-]+\.js)(?:\?v=[\d.]+)?"><\/script>/g),m=>m[1]);
+assert.equal(files.pop(),'src/js/gallery.js','入口脚本须在数据和功能脚本之后加载');
+const dataset=files.map(read).join('\n');
 const [records,stories,pairs,areas,plans,examples,sketch,trimNotes,companions,studies,facets]=runInNewContext(dataset+';[PAPERS,STORIES,PAIRS,REGIONS,PLANS,PLAN_CASES,panelSketch,PLAN_TRIM,COMPANIONS,STUDIES,STUDY_FACETS]');
 const all=Object.values(records);
 const figures=[...all,...Object.values(companions)];
@@ -81,16 +84,17 @@ function unpackImages(data){
  }
 }
 const embedded='('+unpackImages.toString()+')('+JSON.stringify(plates)+');';
-const scripts=[dataset,embedded,read('gallery.js')].join('\n');
+const scripts=[dataset,embedded,read('src/js/gallery.js')].join('\n');
 new Script(scripts);
 assert.ok(!/<\/script/i.test(scripts));
-const original=read('index.html');
 const page=applyReleases(original,releases);
-const html=page.replace(/<link rel="stylesheet" href="(gallery|templates|studio)\.css(?:\?v=[\d.]+)?">/g,(_,name)=>'<style>'+read(name+'.css')+'</style>').replace(/<script defer[^>]+><\/script>/g,'').replace('</body>',()=>'<script>\n'+scripts+'\n</script></body>');
+const html=page.replace(/<link rel="stylesheet" href="(src\/css\/(?:gallery|templates|studio))\.css(?:\?v=[\d.]+)?">/g,(_,name)=>'<style>'+read(name+'.css')+'</style>').replace(/<script defer[^>]+><\/script>/g,'').replace('</body>',()=>'<script>\n'+scripts+'\n</script></body>');
 assert.ok(!/<link rel="stylesheet"|<script defer/.test(html),'离线资源未完整嵌入');
 if(page!==original)writeFileSync('index.html',page);
 const preview=page.match(/class="release preview-note"><h3>(v[0-9.]+)</);
 const suffix=preview?'-'+preview[1]+'-预览':'';
-writeFileSync('../Bulk-RNA-seq-组图指南'+suffix+'.html',html);
+const folder='releases/'+(preview?.[1]||releases[0].tag);
+mkdirSync(folder,{recursive:true});
+writeFileSync(folder+'/Bulk-RNA-seq-组图指南'+suffix+'.html',html);
 const site=html.match(/<link rel="canonical" href="(https:[^"]+)">/)[1];
 buildReadme({records,stories,pairs,plans,examples,sketch,steps,site,preview:!!preview,tag:releases[0].tag});

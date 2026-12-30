@@ -65,7 +65,7 @@ export function buildReadme({records,stories,pairs,plans,examples,sketch,steps,s
   '[![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)'
  ].join(' ');
  const guideList=plans.map(p=>`| ${p.ask} | [${p.name}](${site}#templates/${p.id}) | ${p.route} | ${examples[p.id].length} |`).join('\n');
- let intro=readFileSync('readme-intro.md','utf8');
+ let intro=readFileSync('scripts/readme-intro.md.in','utf8');
  for(const [slot,text] of Object.entries({plans:guideList,stats,badges})){
   const mark=`<!-- ${slot} -->`;
   assert.equal(intro.split(mark).length,2,'README slot '+slot);
@@ -97,7 +97,7 @@ export function buildReadme({records,stories,pairs,plans,examples,sketch,steps,s
 Each row links to the gallery entry, article DOI, original figure legend and article license. Figures are unmodified. Check the caption for separate third-party credits and terms.
 
 ${entries}\n## 扩展对照\n\n[Wang 等，Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13830796/#Fig1) · [组图解读](${indexSite}#fig-pmc13830796) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · 人肝表达芯片与小鼠单细胞，不计入 bulk RNA-seq。\n`;
- writeFileSync('docs/banner.svg',banner(plans.find(p=>p.id==='pathway'),sketch));
+ writeFileSync('src/assets/banner.svg',banner(plans.find(p=>p.id==='pathway'),sketch));
  writeFileSync('docs/figures.md',sources);
  writeFileSync('README.md',intro);
 }

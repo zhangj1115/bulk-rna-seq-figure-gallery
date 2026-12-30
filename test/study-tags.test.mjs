@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import {runInNewContext} from 'node:vm';
 
 const read=name=>readFileSync(new URL('../'+name,import.meta.url),'utf8');
-const scripts=['papers','stories','more','study-tags','study-filters'].map(name=>read(name+'.js')).join('\n');
+const scripts=['data/papers/papers','data/stories/stories','data/comparisons/comparisons','data/tags/study-tags','src/js/study-filters'].map(name=>read(name+'.js')).join('\n');
 const {STORIES,PAPERS,COMPANIONS,STUDIES,STUDY_FACETS,studySelection,matchesStudy,studyCounts,studySearchText}=
   runInNewContext(scripts+';({STORIES,PAPERS,COMPANIONS,STUDIES,STUDY_FACETS,studySelection,matchesStudy,studyCounts,studySearchText})');
 const figures=Array.from(STORIES,s=>({...s,study:STUDIES[s.id]}));
