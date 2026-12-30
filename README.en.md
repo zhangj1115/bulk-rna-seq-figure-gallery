@@ -28,14 +28,14 @@ The interactive guide and downloadable outlines are in **Simplified Chinese**. T
 
 ## 📊 Inside the collection
 
-The gallery features **150 figures from 150 papers** in **Cell, Nature, Science and their journal families**. Each guide follows one main-text figure that includes bulk RNA-seq results. Follow the panel letters to see how the authors frame a question, select evidence and check their conclusions.
+The gallery features **150 figures from 150 papers** from the **Cell, Nature and Science journal families**. Each guide follows one main-text figure that includes bulk RNA-seq results. Follow the panel letters to see how the authors frame a question, select evidence and check their conclusions.
 
 The papers span 2019–2026. Together they provide **494 guided reading steps**, 12 templates and 9 side-by-side comparisons.
 
 | Journal family | Journals | Figures in the flagship journal | Figures in other journals | Total |
 | :--- | ---: | ---: | ---: | ---: |
-| Cell Press (including iScience) | 11 | 3 | 57 | 60 |
-| Nature Portfolio | 12 | 6 | 53 | 59 |
+| Cell family | 11 | 3 | 57 | 60 |
+| Nature family | 12 | 6 | 53 | 59 |
 | Science family | 4 | 2 | 29 | 31 |
 | **Total** | **27** | **11** | **139** | **150** |
 
