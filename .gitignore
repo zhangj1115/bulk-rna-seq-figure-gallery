@@ -45,5 +45,5 @@ __pycache__/
 node_modules/
 Bulk-RNA-seq-组图指南*.html
 
-# Accepted local spatial plates and editorial records. Only the bibliographic index is shared.
+# Private spatial source files. Publish only the separate reader export and approved images.
 /data/spatial/

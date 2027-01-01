@@ -3,7 +3,7 @@
 const spatialAssets='data/spatial/';
 const spatialPreview=new Promise(resolve=>{
  const local=location.protocol==='file:'||['localhost','127.0.0.1','[::1]'].includes(location.hostname);
- const fallback=()=>resolve({catalog:window.spatialCatalog});
+ const fallback=()=>resolve({catalog:window.spatialCatalog,guides:window.spatialGuides});
  if(!local)return fallback();
  const script=document.createElement('script');
  script.src=spatialAssets+'papers.js';

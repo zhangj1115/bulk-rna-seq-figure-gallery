@@ -11,7 +11,7 @@
 </style>
 <header><nav><a href="../index.html">Omics Figure Gallery</a><a href="../index.html">返回画廊 ↗</a></nav>
 <h1>论文索引</h1><p id="summary"></p>
-<p>点击图号进入对应分馆。{{spatialName}}的原图与逐格解读仅在本机提供，题录可跳转至原文。引用前请核对原文图注及许可。</p></header>
+<p>点击图号进入对应分馆。两馆均可逐格阅读，点击原文链接可对照论文组图。引用前请核对原文图注及许可。</p></header>
 <main><div class="bar"><button data-filter="" aria-pressed="true">全部</button><button data-filter="bulk">{{bulkName}}</button><button data-filter="spatial">{{spatialName}}</button>
 <input type="search" id="query" aria-label="搜索论文" placeholder="搜索标题、作者、期刊、模板或 DOI">
 <select aria-label="发表年份" id="year"><option value="">全部年份</option></select><button id="clear">清空</button></div>

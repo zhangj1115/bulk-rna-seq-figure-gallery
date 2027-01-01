@@ -10,7 +10,7 @@
 
 [**常规转录组（Bulk RNA-seq）**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/bulk.html) · 150 figures　·　[**空间转录组（Spatial Transcriptomics）**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/spatial.html) · 200 figures
 
-[![Release v0.5.0](https://img.shields.io/badge/Release-v0.5.0-314555)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/v0.5.0) [![Figures 350](https://img.shields.io/badge/Figures-350-0c766d)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/docs/figures.html) [![Papers 349](https://img.shields.io/badge/Papers-349-314555)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/docs/figures.html) [![Templates 24](https://img.shields.io/badge/Templates-24-366caa)](#templates) [![Journals 34](https://img.shields.io/badge/Journals-34-7652a4)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/docs/figures.html) [![Comparisons 9](https://img.shields.io/badge/Comparisons-9-a15a27)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/bulk.html#pairs) [![Simulated 3](https://img.shields.io/badge/Simulated-3-6f5395)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/spatial.html#pairs) [![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)
+[![Release v0.5.1](https://img.shields.io/badge/Release-v0.5.1-314555)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/v0.5.1) [![Figures 350](https://img.shields.io/badge/Figures-350-0c766d)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/docs/figures.html) [![Papers 349](https://img.shields.io/badge/Papers-349-314555)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/docs/figures.html) [![Templates 24](https://img.shields.io/badge/Templates-24-366caa)](#templates) [![Journals 34](https://img.shields.io/badge/Journals-34-7652a4)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/docs/figures.html) [![Comparisons 9](https://img.shields.io/badge/Comparisons-9-a15a27)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/bulk.html#pairs) [![Simulated 3](https://img.shields.io/badge/Simulated-3-6f5395)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/spatial.html#pairs) [![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)
 
 [**🏠 Home**](index.html) · [**🌐 Open the gallery**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) · [**🧩 Choose a template**](#templates) · [**🔍 Compare figures**](#comparisons) · [**📚 Paper index**](docs/figures.html) · [**❤️ Support the author**](#support)
 
@@ -35,7 +35,7 @@ Papers are deduplicated by DOI. A paper with one figure in each gallery counts a
 | [常规转录组（Bulk RNA-seq）](bulk.html) | Included | 2019–2026 | 27 | 150 | 494 | [12](bulk.html#templates) | [9](bulk.html#pairs) |
 | [空间转录组（Spatial Transcriptomics）](spatial.html) | Included | 2022–2026 | 24 | 200 | 1620 | [12](spatial.html#templates) | [3](spatial.html#pairs) simulated |
 
-The spatial gallery also includes **4 simulated examples**, excluded from paper and figure counts. Both galleries are indexed. A published spatial figure illustrates the method below. The full spatial collection of images and panel guides is available only in the local edition. Revised drafts await human review.
+The spatial gallery also includes **4 simulated examples**, excluded from paper and figure counts. Both galleries are indexed. Every figure has a panel guide. The spatial gallery displays 120 figures directly. The others include interactive panel maps and links to the published figures.
 
 **Figures by journal family**
 
@@ -104,7 +104,7 @@ In [Wang et al., Fig. 1](https://zhangj1115.github.io/bulk-rna-seq-figure-galler
 
 - Press `/` to search. Separate keywords with spaces. Use `←` and `→` to browse figures and `Esc` to close the viewer.
 - Select a color swatch to copy its HEX value or select `R` to copy the palette as an R vector. Colors are estimates sampled from the image.
-- [Download the project ZIP](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/heads/main.zip), extract it and open `index.html`. The public package includes bulk figures and guides, plus the spatial catalog, templates and simulated examples. Publisher links require internet access.
+- [Download the project ZIP](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/heads/main.zip), extract it and open `index.html`. The public package includes panel guides for both galleries, figures cleared for display, templates and simulated examples. Publisher links require internet access.
 - See the [release history](CHANGELOG.md) or download a version from [GitHub Releases](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases). To build a standalone HTML file, install Node.js and run `node scripts/package-offline.mjs` from the repository root.
 
 </details>

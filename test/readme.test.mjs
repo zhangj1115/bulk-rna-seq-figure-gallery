@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {generateReadmes,summarize,totals} from '../scripts/build-readme.mjs';
 
-import {catalog,validateGuide} from '../scripts/spatial-edition.mjs';
+import {catalog,validateGuide,publicEdition} from '../scripts/spatial-edition.mjs';
 const paper={doi:'10.1234/Test',fig:'Fig. 2',journal:'Cell',year:'2025',steps:['base']};
 test('同文跨馆只计一篇论文，各馆组图独立计数',()=>{
  const rows=[paper,{...paper,doi:'https://doi.org/10.1234/test',fig:'Fig. 4'}];
@@ -75,5 +75,19 @@ test('双语指南分别列出两馆模板、案例数、组图与工作台入�
    return counts.sort();
   });
   assert.deepEqual(tables[0],tables[1]);
+ }
+});
+
+test('公开空间馆逐格解读覆盖所有 DOI，只有许可图像进入离线包',()=>{
+ const rows=catalog();
+ const {guides,images,boxes}=publicEdition(rows);
+ assert.ok(boxes>=rows.reduce((n,p)=>n+p.steps,0));
+ assert.equal(images.length,2*rows.filter(p=>guides[p.doi].license).length);
+ for(const {doi} of rows){
+  const g=guides[doi];
+  assert.ok(g.steps.every(s=>s.read&&s.task&&s.loss));
+  assert.deepEqual(Object.keys(g.reading).sort(),['direction','title']);
+  assert.match(g.source,/\/figures?\/|#(?:fig|F)\d+/);
+  if(!g.license)assert.ok(!g.hashes&&!g.palette);
  }
 });

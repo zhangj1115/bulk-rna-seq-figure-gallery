@@ -115,9 +115,9 @@ const tag=built.preview||releases[0].tag;
 const suffix=built.preview?'-'+tag+'-预览':'';
 const folder='output/releases/'+tag;
 mkdirSync(folder,{recursive:true});
-packSpatial(built.spatial,local,folder+'/Spatial-'+(local?'本机图文版':'题录版')+suffix+'.html');
+packSpatial(built.spatial,local,folder+'/Spatial-'+(local?'本机图文版':'公开图文版')+suffix+'.html');
 writeFileSync(folder+'/Bulk-RNA-seq-组图指南'+suffix+'.html',html);
 for(const name of Object.keys(pages))if(built[name]!==pages[name])writeFileSync(name+'.html',built[name]);
 buildReadme();
 console.log({tag,spatial:spatial.length,templates:spacePlans.length,simulatedPairs:spacePairs.length,
-  mode:local?'本机图文版，禁止上传':'公开题录版',...(local?{boxes:local.boxes}:{})});
+  mode:local?'本机图文版，禁止上传':'公开图文版',...(local?{boxes:local.boxes}:{})});

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {existsSync,readFileSync,writeFileSync,appendFileSync,renameSync} from 'node:fs';
+import {existsSync,readFileSync,writeFileSync,appendFileSync,renameSync,mkdirSync,readdirSync} from 'node:fs';
 
 const root=path=>new URL('../'+path,import.meta.url);
 const base='data/spatial/';
@@ -72,6 +72,87 @@ export function edition(rows,publicOnly=false){
  return {data,boxes,images};
 }
 
+const publicDir='data/figures/spatial/';
+const guidesPath='data/stories/spatial.js';
+const prefix='window.spatialGuides=';
+const keys=(o,list)=>Object.fromEntries(list.filter(k=>o[k]!==undefined).map(k=>[k,o[k]]));
+function readerFields(d){
+ const guide=keys(d,['fig','question','topic','units','answer','route','borrow','trim','limit','crop','source']);
+ guide.reading=keys(d.reading,['title','direction']);
+ guide.templateCase=keys(d.templateCase,['plan','label','note','rank']);
+ guide.steps=d.steps.map(s=>keys(s,['label','task','read','loss','why','alternative','rects']));
+ if(d.overview)guide.overview=d.overview.map(s=>keys(s,['label','task','read','loss']));
+ if(d.license){
+  assert.match(d.license,/^by(?:-nc(?:-nd)?)?\/4\.0$/);
+  assert.ok(d.palette.every(c=>/^#[a-f0-9]{6}$/i.test(c)));
+  Object.assign(guide,{license:d.license,palette:d.palette,hashes:d.hashes,...keys(d,["credit"])});
+ }
+ return guide;
+}
+const namesFor=doi=>['.jpg','-thumb.jpg'].map(ext=>doi.replace('/','_')+ext);
+function validatePublic(p,g){
+ const count=validateGuide(p,g);
+ assert.deepEqual(g,readerFields(g));
+ assert.ok(g.question&&g.answer&&g.borrow&&g.limit&&g.reading.title);
+ assert.match(g.source,/^https:\/\/(?:www\.(?:nature|sciencedirect)\.com|www\.science\.org|pmc\.ncbi\.nlm\.nih\.gov|doi\.org)\//);
+ assert.doesNotMatch(JSON.stringify(g),/待复核|待人工|精修稿|精读稿|本机|\/Users\/|\.pdf\b|literature\/|file:|<script/i);
+ if(g.license)assert.deepEqual(Object.keys(g.hashes).sort(),namesFor(p.doi).sort());
+ return count;
+}
+// Explicit editorial export only. Never infer redistribution from a downloaded file.
+export function publishGuides(){
+ const rows=catalog(),{data}=edition(rows);
+ const decisions=JSON.parse(readFileSync(root('literature/spatial/review/public-plates.json'),'utf8'));
+ const guides={};
+ const names=[];
+ for(const [i,p] of rows.entries()){
+  const choice=decisions[p.doi];
+  assert.equal(choice.fig,p.fig);
+  const g=guides[p.doi]=readerFields({...data.papers[i],...data.readings[p.doi],
+   source:choice.source,license:choice.license,hashes:choice.hashes,credit:choice.credit});
+  validatePublic(p,g);
+  if(g.license)for(const name of namesFor(p.doi)){
+   assert.equal(createHash('sha256').update(readFileSync(root(base+name))).digest('hex'),g.hashes[name]);
+   names.push({name,g});
+  }
+ }
+ mkdirSync(root(publicDir),{recursive:true});
+ for(const {name,g} of names){
+  const jpg=readFileSync(root(base+name));
+  // Remove workstation paths from XMP in-place. Preserve all offsets and image bytes.
+  if(jpg.includes('stRef:filePath')){
+   for(const m of jpg.toString('latin1').matchAll(/stRef:filePath(?:="|>)([^"<]+)/g)){
+    const end=m.index+m[0].length;
+    jpg.fill(32,end-m[1].length,end);
+   }
+  }
+  assert.ok(!/\/(?:Users|Volumes|home|private)\/|GPSLatitude|GPSLongitude/.test(jpg.toString('latin1')),name);
+  g.hashes[name]=createHash('sha256').update(jpg).digest('hex');
+  writeFileSync(root(publicDir+name),jpg);
+ }
+ writeFileSync(root(guidesPath),prefix+JSON.stringify(guides,null,1).replaceAll('<','\\u003c')+';\n');
+ return publicEdition(rows).boxes;
+}
+export function publicEdition(rows=catalog()){
+ const guides=parse(guidesPath,prefix);
+ assert.equal(Object.keys(guides).length,rows.length);
+ const images=[];
+ let boxes=0;
+ for(const p of rows){
+  const g=guides[p.doi];
+  boxes+=validatePublic(p,g);
+  if(g.license)for(const name of namesFor(p.doi)){
+   const path=root(publicDir+name);
+   const jpg=readFileSync(path);
+   assert.equal(jpg.readUInt16BE(0),0xffd8);
+   assert.equal(createHash('sha256').update(jpg).digest('hex'),g.hashes[name],name);
+   images.push({path,name});
+  }
+ }
+ assert.deepEqual(readdirSync(root(publicDir)).filter(n=>n!=='.DS_Store').sort(),images.map(x=>x.name).sort());
+ return {guides,images,boxes};
+}
+
 // Stream the plates as individual scripts, never one concatenated 350 MB JS string.
 export function packSpatial(page,local,filename){
  const inline=code=>{
@@ -93,18 +174,19 @@ export function packSpatial(page,local,filename){
    appendFileSync(tmp,inline(read(url)));
    continue;
   }
-  if(local){
+  const assets=local||publicEdition();
+  if(assets.images.length){
    appendFileSync(tmp,inline(`window.spatialImages={};
     function loadPlate(name,b64){
      const bytes=Uint8Array.fromBase64?Uint8Array.fromBase64(b64):Uint8Array.from(atob(b64),c=>c.charCodeAt(0));
      window.spatialImages[name]=URL.createObjectURL(new Blob([bytes],{type:'image/jpeg'}));
     }`));
-   for(const {name,path} of local.images){
+   for(const {name,path} of assets.images){
     appendFileSync(tmp,inline('loadPlate('+embed(name)+',"'+readFileSync(path,'base64')+'");'));
    }
   }
   appendFileSync(tmp,inline("const spatialAssets='',spatialPreview=Promise.resolve("+
-   (local?embed(local.data):'{catalog:window.spatialCatalog}')+');'));
+   (local?embed(local.data):'{catalog:window.spatialCatalog,guides:window.spatialGuides}')+');'));
  }
  appendFileSync(tmp,'</body>'+shell[1]);
  renameSync(tmp,filename);

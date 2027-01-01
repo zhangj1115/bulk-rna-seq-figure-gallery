@@ -47,15 +47,15 @@ test('the portal only needs counts and only local readers can load matching priv
   assert.doesNotMatch(home,/spatial-preview|data\/papers/);
   for(const url of ['https://example.org/','file:///tmp/spatial.html','http://127.0.0.1:8765/spatial.html']){
    for(const valid of [true,false]){
-    const requests=[];
+    const requests=[],spatialGuides={};
     const document={createElement:()=>({}),head:{append(script){requests.push(script.src);script.onload()}}};
     const spatialEdition={enrolled:true,papers:valid?roster:[]};
     const result=await runInNewContext(read('src/js/spatial-preview.js')+';spatialPreview',
-      {location:new URL(url),document,window:{spatialEdition,spatialCatalog:roster}});
+      {location:new URL(url),document,window:{spatialEdition,spatialCatalog:roster,spatialGuides}});
     const local=!url.startsWith('https:');
     assert.deepEqual(requests,local?['data/spatial/papers.js']:[]);
     if(local&&valid)assert.equal(result,spatialEdition);
-    else assert.equal(result.catalog,roster);
+    else {assert.equal(result.catalog,roster);assert.equal(result.guides,spatialGuides)}
    }
   }
 });
