@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {parseReleases,applyReleases} from '../scripts/versions.mjs';
+import {parseReleases,applyReleases,synchronizePages} from '../scripts/versions.mjs';
 
 const read=name=>readFileSync(new URL('../'+name,import.meta.url),'utf8');
 const log=(tag,date='2026-01-01')=>'## '+tag+' ('+date+')\n\n- 更新示例\n\n';
@@ -9,7 +9,8 @@ const log=(tag,date='2026-01-01')=>'## '+tag+' ('+date+')\n\n- 更新示例\n\n'
 test('published files agree with the changelog',()=>{
  const releases=parseReleases(read('CHANGELOG.md'));
  const html=read('bulk.html');
- assert.equal(applyReleases(html,releases),html);
+ const previewDate=html.match(/class="release preview-note">.*?<time datetime="([\d-]+)"/)?.[1];
+ assert.equal(applyReleases(html,releases,previewDate),html);
  assert.ok(read('README.md').includes('/releases/tag/'+releases[0].tag+')'));
  for(const {tag} of releases)assert.ok(html.includes('/archive/refs/tags/'+tag+'.zip'));
 });
@@ -45,14 +46,32 @@ test('reject malformed, undated, duplicate or out-of-order releases',()=>{
   log('v2.0.0')+log('v1.0.0','2026-02-01')])assert.throws(()=>parseReleases(text));
 });
 
-test('新正式记录同步两馆与入口，保留旧版本并移除预览标记',async()=>{
- const {synchronizePages}=await import('../scripts/versions.mjs');
+test('本地预览按打包当天同步三页与弹窗，历史发布日期不变',()=>{
+ const pages=Object.fromEntries(['index','bulk','spatial'].map(k=>[k,read(k+'.html')]));
+ const fixture='<section class="release preview-note"><h3>v9.0.0<small>本地预览</small><time datetime="2026-12-30">2026-12-30</time></h3></section>';
+ for(const name of ['bulk','spatial']){
+  pages[name]=pages[name].replace(/<section class="release preview-note">[\s\S]*?<\/section>/,'')
+   .replace('<!-- releases:start -->',fixture+'<!-- releases:start -->');
+ }
+ const releases=parseReleases(log('v0.4.0','2026-12-30'));
+ const counts={bulk:{figures:150,plans:12,pairs:9},spatial:{figures:200,plans:12,pairs:3,journals:24}};
+ const result=synchronizePages(pages,releases,counts,new Date(2027,0,2,0,5));
+ assert.match(result.index,/更新于 2027-01-02/);
+ for(const page of [result.bulk,result.spatial]){
+  assert.match(page,/id="versionDate" datetime="2027-01-02">更新于 2027-01-02/);
+  assert.match(page,/本地预览<\/small><time datetime="2027-01-02">2027-01-02/);
+  assert.match(page,/v0.4.0<small>当前版本<\/small><time datetime="2026-12-30">2026-12-30/);
+ }
+});
+
+test('新正式记录同步两馆与入口，保留旧版本并移除预览标记',()=>{
  const pages=Object.fromEntries(['index','bulk','spatial'].map(k=>[k,read(k+'.html')]));
  const tag=pages.bulk.match(/release preview-note"><h3>(v[0-9.]+)</)?.[1]||parseReleases(read('CHANGELOG.md'))[0].tag;
  const released=parseReleases(log(tag,'2030-01-01')+log('v0.1.0'));
  const counts={bulk:{figures:151,plans:12,pairs:9},spatial:{figures:201,plans:12,pairs:3,journals:25}};
  const result=synchronizePages(pages,released,counts);
  assert.equal(result.preview,null);
+ assert.match(result.index,/更新于 2030-01-01/);
  assert.match(result.index,/data-stage="release"/);
  assert.match(result.index,/data-count="spatial">201 张/);
  for(const name of ['bulk','spatial']){

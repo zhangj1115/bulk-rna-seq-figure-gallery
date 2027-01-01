@@ -29,8 +29,8 @@ export function parseReleases(markdown){
  return releases;
 }
 
-export function applyReleases(html,releases){
- const {tag:current,date:updated}=releases[0];
+export function applyReleases(html,releases,updated=releases[0].date){
+ const {tag:current}=releases[0];
  const badge=`<span id="versionTag">${current}</span><time id="versionDate" datetime="${updated}">更新于 ${updated}</time>`;
  const sections=releases.map(({tag,date,notes},i)=>` <section class="release">
   <h3>${tag}${i===0?'<small>当前版本</small>':''}<time datetime="${date}">${date}</time></h3>
@@ -41,6 +41,8 @@ export function applyReleases(html,releases){
   </div>
  </section>`).join('\n');
  const result=html
+  .replace(/(<section class="release preview-note"><h3>[^<]+<small>本地预览<\/small>)<time[^>]*>[^<]*<\/time>/,
+   (_,title)=>title+'<time datetime="'+updated+'">'+updated+'</time>')
   .replace(/<span id="versionTag">[^<]*<\/span>(?:<time id="versionDate"[^>]*>[^<]*<\/time>)?/,()=>badge)
   .replace(/<!-- releases:start -->[\s\S]*?<!-- releases:end -->/,()=>`<!-- releases:start -->\n${sections}\n <!-- releases:end -->`)
   .replace(/((?:src|href)="(?:[\w-]+\/)*[\w-]+\.(?:js|css))(?:\?v=[\d.]+)?"/g,(_,path)=>path+'?v='+current.slice(1)+'"');
@@ -49,19 +51,22 @@ export function applyReleases(html,releases){
 }
 
 // A preview graduates only when its exact tag appears at the top of CHANGELOG.
-export function synchronizePages(pages,releases,counts){
- const {tag,date}=releases[0];
+export function synchronizePages(pages,releases,counts,builtAt=new Date()){
+ const {tag,date:released}=releases[0];
  const previewOf=html=>html.match(/class="release preview-note"><h3>(v[0-9.]+)</)?.[1];
  const planned=previewOf(pages.bulk);
  assert.equal(planned,previewOf(pages.spatial),'分馆预览版本不一致');
  const preview=planned&&planned!==tag?planned:null;
+ // Capture the local calendar day once for all preview pages, including builds after midnight.
+ const date=preview?[builtAt.getFullYear(),builtAt.getMonth()+1,builtAt.getDate()]
+  .map(n=>String(n).padStart(2,'0')).join('-'):released;
  if(preview)assert.ok(preview.localeCompare(tag,'en',{numeric:true})>0,'过期的预览标记');
  const result={};
  for(const name of ['bulk','spatial']){
   let html=pages[name];
   if(!preview)html=html.replace(/<span class="local-version">[^<]+<\/span>/,'')
    .replace(/ <section class="release preview-note">[\s\S]*?<\/section>\s*/,' ');
-  html=applyReleases(html,releases).replace(/双馆正式收录 Bulk \d+ 张、空间转录组 \d+ 张/,
+  html=applyReleases(html,releases,date).replace(/双馆正式收录 Bulk \d+ 张、空间转录组 \d+ 张/,
    '双馆正式收录 Bulk '+counts.bulk.figures+' 张、空间转录组 '+counts.spatial.figures+' 张');
   const {figures,plans,pairs}=counts[name];
   for(const [id,n] of Object.entries({wallBtn:figures,plansBtn:plans,pairsBtn:pairs})){
