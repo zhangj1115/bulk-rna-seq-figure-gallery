@@ -1,0 +1,43 @@
+/* Only content-specific exceptions. Grid, tools and reader use gallery.css. */
+@media(min-width:666px) and (max-width:1190px){[data-gallery=spatial] .wordmark h1{font-size:21px}}
+[data-gallery=spatial] .wordmark {flex-wrap:wrap}
+
+[data-gallery=spatial] :is(.publication-filters .chip,#journal):disabled {cursor:default;opacity:1;-webkit-text-fill-color:currentColor}
+.publication-note {color:var(--soft);font-size:11.5px}
+@media(max-width:1160px) {[data-gallery=spatial] .wordmark .codebadge{display:none}}
+@media(max-width:665px) {
+ [data-gallery=spatial] .wordmark h1{font-size:clamp(14px,4vw,22px);line-height:clamp(21.6px,6.48vw,26.4px);letter-spacing:-.55px}
+ [data-gallery=spatial] .wordmark h1{text-wrap:balance}
+ [data-gallery=spatial] .mast .tagline p{font-size:clamp(10px,2.63vw,12px);letter-spacing:-.12px}
+}
+/* Paper annotations reuse the shared reader and journal colours. */
+[data-gallery=spatial] .jname:not(.Cell,.Nature,.Science){--j:var(--accent)}
+[data-gallery=spatial] .status{height:auto;min-height:47px;flex-wrap:wrap;padding-block:8px}
+[data-gallery=spatial] .extra-case{display:inline-flex;align-items:center;gap:5px}
+[data-gallery=spatial] .extra-case[hidden]{display:none}
+[data-gallery=spatial] .paper-step{margin:5px 0 9px}
+[data-gallery=spatial] .paper-step .guided-read .letter{min-width:45px}
+[data-gallery=spatial] .paper-step [aria-pressed=false]+.cut{display:none}
+[data-gallery=spatial] .paper-step .cut{margin:3px 0 0 64px;font-size:12px;line-height:1.6;color:var(--sub)}
+[data-gallery=spatial] .cut button{padding:4px 10px;border:1px solid var(--border);border-radius:6px;color:var(--accent);font-weight:600;background:var(--bg2)}
+[data-gallery=spatial] .cut button[aria-pressed=true]{background:var(--mint)}
+[data-gallery=spatial] #mark.omitted path:first-child{fill:none}
+[data-gallery=spatial] #mark.omitted path:last-child{fill:#f4f1ed;stroke:#bc7848;stroke-dasharray:6 3}
+[data-gallery=spatial] .paper-source{overflow-wrap:anywhere}
+[data-gallery=spatial] .paper-source a{color:var(--accent)}
+@media(max-width:665px){[data-gallery=spatial] .status{gap:7px;min-height:40px}[data-gallery=spatial] .paper-step .cut{margin-left:58px}}
+
+[data-gallery=spatial] .guided-read{cursor:default;display:flex;align-items:flex-start;text-align:left;gap:10px;padding:10px}
+[data-gallery=spatial] details.cut summary,.pending-spatial summary{cursor:pointer;color:var(--accent);font-weight:600}
+[data-gallery=spatial] .cut p{margin:.45em 0}
+[data-gallery=spatial] .reading-filter{font:inherit;font-size:13px;font-weight:600;color:var(--accent);background:var(--bg2);border:1px solid var(--border);border-radius:9px;padding:6px 9px;width:auto;max-width:100%}
+[data-gallery=spatial] .status:has(+ #gallery[hidden]) .reading-filter{display:none}
+@media(max-width:665px){
+ [data-gallery=spatial] .reading-filter{font-size:12px;padding:5px 4px;field-sizing:content}
+}
+[data-gallery=spatial] .pending-spatial{width:min(680px,94vw);max-height:84vh;overflow:auto;padding:0 22px 22px;color:var(--fg);background:var(--bg2);border:1px solid var(--border);border-radius:16px}
+.pending-spatial form{position:sticky;top:0;background:var(--bg2);display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.pending-spatial input{width:100%;color:inherit;background:var(--bg);padding:10px;border:1px solid var(--border);border-radius:8px}
+.pending-spatial p{font-size:14px;line-height:1.75;margin:8px 0 12px;color:var(--sub)}
+.pending-spatial details{padding:13px 0;border-bottom:1px solid var(--border)}
+.pending-spatial a{color:var(--accent);overflow-wrap:anywhere}

@@ -1,6 +1,6 @@
 const PAPERS = {
-  "foxo1": {
-    "id": "foxo1",
+  "10.1038/s41586-024-07300-8": {
+    "id": "10.1038/s41586-024-07300-8",
     "title": "FOXO1 is a master regulator of memory programming in CAR T cells",
     "author": "Doan",
     "year": 2024,
@@ -13,7 +13,7 @@ const PAPERS = {
     "lic": "by",
     "width": 702,
     "height": 640,
-    "src": "data/figures/foxo1.jpg",
+    "src": "data/figures/10.1038_s41586-024-07300-8.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11062920.1/41586_2024_7300_Fig2_HTML.jpg",
     "palette": [
       "#ea8f70",
@@ -23,8 +23,8 @@ const PAPERS = {
       "#c11e22"
     ]
   },
-  "syk": {
-    "id": "syk",
+  "10.1016/j.cell.2022.09.030": {
+    "id": "10.1016/j.cell.2022.09.030",
     "title": "SYK coordinates neuroprotective microglial responses in neurodegenerative disease",
     "author": "Ennerfelt",
     "year": 2022,
@@ -37,7 +37,7 @@ const PAPERS = {
     "lic": "by-nc",
     "width": 1507,
     "height": 2100,
-    "src": "data/figures/syk.jpg",
+    "src": "data/figures/10.1016_j.cell.2022.09.030.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9617784.1/nihms-1838973-f0004.jpg",
     "palette": [
       "#dbb4a8",
@@ -47,8 +47,8 @@ const PAPERS = {
       "#6d0e24"
     ]
   },
-  "osm": {
-    "id": "osm",
+  "10.1126/science.adi8828": {
+    "id": "10.1126/science.adi8828",
     "title": "Macrophage-derived oncostatin M repairs the lung epithelial barrier during inflammatory damage",
     "author": "Hoagland",
     "year": 2025,
@@ -61,7 +61,7 @@ const PAPERS = {
     "lic": "by",
     "width": 1537,
     "height": 1716,
-    "src": "data/figures/osm.jpg",
+    "src": "data/figures/10.1126_science.adi8828.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12541708.1/nihms-2110192-f0004.jpg",
     "palette": [
       "#948a34",
@@ -71,8 +71,8 @@ const PAPERS = {
       "#e0b9bc"
     ]
   },
-  "kupffer": {
-    "id": "kupffer",
+  "10.1038/s41586-025-09190-w": {
+    "id": "10.1038/s41586-025-09190-w",
     "title": "Kupffer cell programming by maternal obesity triggers fatty liver disease",
     "author": "Huang",
     "year": 2025,
@@ -85,7 +85,7 @@ const PAPERS = {
     "lic": "by-nc-nd",
     "width": 2166,
     "height": 1348,
-    "src": "data/figures/kupffer.png",
+    "src": "data/figures/10.1038_s41586-025-09190-w.png",
     "source": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-09190-w/MediaObjects/41586_2025_9190_Fig1_HTML.png",
     "palette": [
       "#ea8888",
@@ -95,8 +95,8 @@ const PAPERS = {
       "#d1292c"
     ]
   },
-  "snhg9": {
-    "id": "snhg9",
+  "10.1126/science.ade0522": {
+    "id": "10.1126/science.ade0522",
     "title": "The gut microbiota reprograms intestinal lipid metabolism through long non-coding RNA Snhg9",
     "author": "Wang",
     "year": 2023,
@@ -109,7 +109,7 @@ const PAPERS = {
     "lic": "by",
     "width": 1835,
     "height": 550,
-    "src": "data/figures/snhg9.jpg",
+    "src": "data/figures/10.1126_science.ade0522.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10688608.1/nihms-1941736-f0001.jpg",
     "palette": [
       "#e8c8bd",
@@ -119,8 +119,8 @@ const PAPERS = {
       "#b41d2e"
     ]
   },
-  "diapause": {
-    "id": "diapause",
+  "10.1016/j.cell.2024.04.048": {
+    "id": "10.1016/j.cell.2024.04.048",
     "title": "Evolution of diapause in the African turquoise killifish by remodeling the ancient gene regulatory landscape",
     "author": "Singh",
     "year": 2024,
@@ -133,7 +133,7 @@ const PAPERS = {
     "lic": "by",
     "width": 828,
     "height": 1050,
-    "src": "data/figures/diapause.jpg",
+    "src": "data/figures/10.1016_j.cell.2024.04.048.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11970524.1/nihms-2059281-f0006.jpg",
     "palette": [
       "#fba717",
@@ -143,8 +143,8 @@ const PAPERS = {
       "#bc151b"
     ]
   },
-  "neurons": {
-    "id": "neurons",
+  "10.1038/s41586-023-06984-8": {
+    "id": "10.1038/s41586-023-06984-8",
     "title": "An epigenetic barrier sets the timing of human neuronal maturation",
     "author": "Ciceri",
     "year": 2024,
@@ -157,7 +157,7 @@ const PAPERS = {
     "lic": "by",
     "width": 704,
     "height": 984,
-    "src": "data/figures/neurons.jpg",
+    "src": "data/figures/10.1038_s41586-023-06984-8.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10881400.1/41586_2023_6984_Fig2_HTML.jpg",
     "palette": [
       "#550f07",
@@ -167,8 +167,8 @@ const PAPERS = {
       "#2e74ac"
     ]
   },
-  "skin": {
-    "id": "skin",
+  "10.1038/s41586-026-11159-2": {
+    "id": "10.1038/s41586-026-11159-2",
     "title": "Sexual dimorphism in epidermal stem cell dynamics",
     "author": "Engelman",
     "year": 2026,
@@ -181,7 +181,7 @@ const PAPERS = {
     "lic": "by",
     "width": 1600,
     "height": 815,
-    "src": "data/figures/skin.webp",
+    "src": "data/figures/10.1038_s41586-026-11159-2.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13808880.1/41586_2026_11159_Fig5_HTML.webp",
     "palette": [
       "#e59e02",
@@ -191,8 +191,8 @@ const PAPERS = {
       "#050455"
     ]
   },
-  "arginine": {
-    "id": "arginine",
+  "10.1016/j.cell.2023.09.011": {
+    "id": "10.1016/j.cell.2023.09.011",
     "title": "Arginine reprograms metabolism in liver cancer via RBM39",
     "author": "Mossmann",
     "year": 2023,
@@ -205,7 +205,7 @@ const PAPERS = {
     "lic": "by",
     "width": 745,
     "height": 869,
-    "src": "data/figures/arginine.jpg",
+    "src": "data/figures/10.1016_j.cell.2023.09.011.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10642370.1/gr3.jpg",
     "palette": [
       "#ee3628",
@@ -215,8 +215,8 @@ const PAPERS = {
       "#f58889"
     ]
   },
-  "cilia": {
-    "id": "cilia",
+  "10.1038/s41586-026-10874-0": {
+    "id": "10.1038/s41586-026-10874-0",
     "title": "Amygdala astrocyte primary cilium mechanisms contribute to stress behaviours",
     "author": "Pelaz",
     "year": 2026,
@@ -229,7 +229,7 @@ const PAPERS = {
     "lic": "by",
     "width": 1600,
     "height": 1845,
-    "src": "data/figures/cilia.webp",
+    "src": "data/figures/10.1038_s41586-026-10874-0.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13558064.1/41586_2026_10874_Fig5_HTML.webp",
     "palette": [
       "#fcd930",
@@ -243,8 +243,8 @@ const PAPERS = {
 
 // Metadata for additional figures, keyed by PMCID.
 Object.assign(PAPERS,{
-  "pmc12270473": {
-    "id": "pmc12270473",
+  "10.1016/j.ccell.2025.04.007": {
+    "id": "10.1016/j.ccell.2025.04.007",
     "title": "Understanding and reversing mammary tumor-driven reprogramming of myelopoiesis to reduce metastatic spread",
     "author": "Garner",
     "year": 2025,
@@ -259,7 +259,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 727,
     "height": 647,
-    "src": "data/figures/pmc12270473.jpg",
+    "src": "data/figures/10.1016_j.ccell.2025.04.007.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12270473.1/gr4.jpg",
     "palette": [
       "#f9d01f",
@@ -269,8 +269,8 @@ Object.assign(PAPERS,{
       "#e594ac"
     ]
   },
-  "pmc12210276": {
-    "id": "pmc12210276",
+  "10.1016/j.neuron.2025.05.023": {
+    "id": "10.1016/j.neuron.2025.05.023",
     "title": "Major Depressive Disorder associated dysregulation of ZBTB7A in orbitofrontal cortex promotes astrocyte-mediated stress susceptibility",
     "author": "Fulton",
     "year": 2025,
@@ -285,7 +285,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1800,
     "height": 1762,
-    "src": "data/figures/pmc12210276.jpg",
+    "src": "data/figures/10.1016_j.neuron.2025.05.023.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12210276.1/nihms-2084664-f0003.jpg",
     "palette": [
       "#fa0702",
@@ -295,8 +295,8 @@ Object.assign(PAPERS,{
       "#00007e"
     ]
   },
-  "pmc10257143": {
-    "id": "pmc10257143",
+  "10.1126/scitranslmed.abn7336": {
+    "id": "10.1126/scitranslmed.abn7336",
     "title": "BLIMP1 and NR4A3 Transcription Factors Reciprocally Regulate Antitumor CAR T-cell Stemness and Exhaustion",
     "author": "Jung",
     "year": 2022,
@@ -311,7 +311,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1050,
     "height": 969,
-    "src": "data/figures/pmc10257143.jpg",
+    "src": "data/figures/10.1126_scitranslmed.abn7336.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10257143.1/nihms-1902477-f0005.jpg",
     "palette": [
       "#fe0808",
@@ -321,8 +321,8 @@ Object.assign(PAPERS,{
       "#0404fe"
     ]
   },
-  "pmc12834227": {
-    "id": "pmc12834227",
+  "10.1016/j.neuron.2025.09.022": {
+    "id": "10.1016/j.neuron.2025.09.022",
     "title": "Integrated omics reveals disease-associated radial glia-like cells with epigenetically dysregulated interferon response in multiple sclerosis",
     "author": "Park",
     "year": 2025,
@@ -337,7 +337,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1500,
     "height": 988,
-    "src": "data/figures/pmc12834227.jpg",
+    "src": "data/figures/10.1016_j.neuron.2025.09.022.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12834227.1/nihms-2136570-f0002.jpg",
     "palette": [
       "#f8b11e",
@@ -347,8 +347,8 @@ Object.assign(PAPERS,{
       "#a31d22"
     ]
   },
-  "pmc9616726": {
-    "id": "pmc9616726",
+  "10.1016/j.devcel.2022.05.014": {
+    "id": "10.1016/j.devcel.2022.05.014",
     "title": "Macrophages trigger cardiomyocyte proliferation by increasing epicardial vegfaa expression during larval zebrafish heart regeneration",
     "author": "Bruton",
     "year": 2022,
@@ -363,7 +363,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 744,
     "height": 1318,
-    "src": "data/figures/pmc9616726.jpg",
+    "src": "data/figures/10.1016_j.devcel.2022.05.014.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9616726.1/gr5.jpg",
     "palette": [
       "#d2a023",
@@ -373,8 +373,8 @@ Object.assign(PAPERS,{
       "#cc01f4"
     ]
   },
-  "pmc12534702": {
-    "id": "pmc12534702",
+  "10.1016/j.xgen.2025.100925": {
+    "id": "10.1016/j.xgen.2025.100925",
     "title": "The extracellular vesicle transcriptome provides tissue-specific functional genomic annotation relevant to disease susceptibility in obesity",
     "author": "Chatterjee",
     "year": 2025,
@@ -389,7 +389,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 721,
     "height": 921,
-    "src": "data/figures/pmc12534702.jpg",
+    "src": "data/figures/10.1016_j.xgen.2025.100925.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12534702.1/gr1.jpg",
     "palette": [
       "#fe8e73",
@@ -399,8 +399,8 @@ Object.assign(PAPERS,{
       "#ea0e10"
     ]
   },
-  "pmc6900749": {
-    "id": "pmc6900749",
+  "10.1016/j.stem.2019.10.002": {
+    "id": "10.1016/j.stem.2019.10.002",
     "title": "Excluding Oct4 from Yamanaka Cocktail Unleashes the Developmental Potential of iPSCs",
     "author": "Velychko",
     "year": 2019,
@@ -415,7 +415,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 746,
     "height": 863,
-    "src": "data/figures/pmc6900749.jpg",
+    "src": "data/figures/10.1016_j.stem.2019.10.002.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6900749.1/gr7.jpg",
     "palette": [
       "#d9ceb0",
@@ -425,8 +425,8 @@ Object.assign(PAPERS,{
       "#d25758"
     ]
   },
-  "pmc7445430": {
-    "id": "pmc7445430",
+  "10.1016/j.immuni.2020.06.002": {
+    "id": "10.1016/j.immuni.2020.06.002",
     "title": "Transcriptional and Functional Analysis of CD1c+ Human Dendritic Cells Identifies a CD163+ Subset Priming CD8+CD103+ T Cells",
     "author": "Bourdely",
     "year": 2020,
@@ -441,7 +441,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 738,
     "height": 837,
-    "src": "data/figures/pmc7445430.jpg",
+    "src": "data/figures/10.1016_j.immuni.2020.06.002.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7445430.1/gr6.jpg",
     "palette": [
       "#d3872b",
@@ -451,8 +451,8 @@ Object.assign(PAPERS,{
       "#ba0879"
     ]
   },
-  "pmc7618356": {
-    "id": "pmc7618356",
+  "10.1016/j.stem.2025.09.007": {
+    "id": "10.1016/j.stem.2025.09.007",
     "title": "Hypoxia promotes airway differentiation in the human lung epithelium",
     "author": "Dong",
     "year": 2025,
@@ -467,7 +467,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 800,
     "height": 1112,
-    "src": "data/figures/pmc7618356.jpg",
+    "src": "data/figures/10.1016_j.stem.2025.09.007.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7618356.1/EMS210609-f004.jpg",
     "palette": [
       "#fcecb3",
@@ -477,8 +477,8 @@ Object.assign(PAPERS,{
       "#0505f1"
     ]
   },
-  "pmc7616733": {
-    "id": "pmc7616733",
+  "10.1126/sciimmunol.adp0344": {
+    "id": "10.1126/sciimmunol.adp0344",
     "title": "Convergent evolution of monocyte differentiation in adult skin instructs Langerhans cell identity",
     "author": "Appios",
     "year": 2024,
@@ -493,7 +493,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 800,
     "height": 1124,
-    "src": "data/figures/pmc7616733.jpg",
+    "src": "data/figures/10.1126_sciimmunol.adp0344.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7616733.1/EMS199473-f005.jpg",
     "palette": [
       "#f7d3d0",
@@ -503,8 +503,8 @@ Object.assign(PAPERS,{
       "#0058af"
     ]
   },
-  "pmc10321541": {
-    "id": "pmc10321541",
+  "10.1016/j.stem.2023.05.014": {
+    "id": "10.1016/j.stem.2023.05.014",
     "title": "A stem cell zoo uncovers intracellular scaling of developmental tempo across mammals",
     "author": "Lázaro",
     "year": 2023,
@@ -519,7 +519,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 729,
     "height": 770,
-    "src": "data/figures/pmc10321541.jpg",
+    "src": "data/figures/10.1016_j.stem.2023.05.014.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10321541.1/gr5.jpg",
     "palette": [
       "#329a36",
@@ -529,8 +529,8 @@ Object.assign(PAPERS,{
       "#b1141d"
     ]
   },
-  "pmc9097776": {
-    "id": "pmc9097776",
+  "10.1016/j.stem.2022.04.001": {
+    "id": "10.1016/j.stem.2022.04.001",
     "title": "p57Kip2 imposes the reserve stem cell state of gastric chief cells",
     "author": "Lee",
     "year": 2022,
@@ -545,7 +545,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 774,
     "height": 1393,
-    "src": "data/figures/pmc9097776.jpg",
+    "src": "data/figures/10.1016_j.stem.2022.04.001.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9097776.1/gr1.jpg",
     "palette": [
       "#b08b52",
@@ -555,8 +555,8 @@ Object.assign(PAPERS,{
       "#ac54aa"
     ]
   },
-  "pmc10025424": {
-    "id": "pmc10025424",
+  "10.1016/j.xgen.2023.100261": {
+    "id": "10.1016/j.xgen.2023.100261",
     "title": "The Foundational Data Initiative for Parkinson Disease: Enabling efficient translation from genetic maps to mechanism",
     "author": "Bressan",
     "year": 2023,
@@ -571,7 +571,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 729,
     "height": 1030,
-    "src": "data/figures/pmc10025424.jpg",
+    "src": "data/figures/10.1016_j.xgen.2023.100261.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10025424.1/gr3.jpg",
     "palette": [
       "#cc441e",
@@ -581,8 +581,8 @@ Object.assign(PAPERS,{
       "#589cab"
     ]
   },
-  "pmc13099426": {
-    "id": "pmc13099426",
+  "10.1038/s43587-026-01101-6": {
+    "id": "10.1038/s43587-026-01101-6",
     "title": "p21+TREM2+ senescent macrophages fuel inflammaging and metabolic dysfunction-associated steatotic liver disease",
     "author": "Salladay-Perez",
     "year": 2026,
@@ -597,7 +597,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 699,
     "height": 901,
-    "src": "data/figures/pmc13099426.jpg",
+    "src": "data/figures/10.1038_s43587-026-01101-6.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13099426.1/43587_2026_1101_Fig2_HTML.jpg",
     "palette": [
       "#166b32",
@@ -607,8 +607,8 @@ Object.assign(PAPERS,{
       "#ef2b2c"
     ]
   },
-  "pmc13337491": {
-    "id": "pmc13337491",
+  "10.1038/s41593-026-02300-5": {
+    "id": "10.1038/s41593-026-02300-5",
     "title": "Integrated single-cell and spatial transcriptomic profiling in ALS uncovers peripheral-to-central immune infiltration and reprogramming",
     "author": "Zhang",
     "year": 2026,
@@ -623,7 +623,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 721,
     "height": 599,
-    "src": "data/figures/pmc13337491.jpg",
+    "src": "data/figures/10.1038_s41593-026-02300-5.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13337491.1/41593_2026_2300_Fig3_HTML.jpg",
     "palette": [
       "#c97c29",
@@ -633,8 +633,8 @@ Object.assign(PAPERS,{
       "#5e80c0"
     ]
   },
-  "pmc13522794": {
-    "id": "pmc13522794",
+  "10.1016/j.xcrm.2026.102981": {
+    "id": "10.1016/j.xcrm.2026.102981",
     "title": "Chronic interferon signaling at baseline is associated with acquired resistance to immunotherapy in metastatic melanoma",
     "author": "Egan",
     "year": 2026,
@@ -649,7 +649,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 2257,
-    "src": "data/figures/pmc13522794.webp",
+    "src": "data/figures/10.1016_j.xcrm.2026.102981.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13522794.1/gr2.webp",
     "palette": [
       "#e8a128",
@@ -659,8 +659,8 @@ Object.assign(PAPERS,{
       "#dd1e26"
     ]
   },
-  "pmc12851034": {
-    "id": "pmc12851034",
+  "10.1126/sciadv.ady6978": {
+    "id": "10.1126/sciadv.ady6978",
     "title": "α-Synuclein expression is required for somatodendritic dopamine release and immediate early gene induction",
     "author": "Choi",
     "year": 2026,
@@ -675,7 +675,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 785,
     "height": 644,
-    "src": "data/figures/pmc12851034.jpg",
+    "src": "data/figures/10.1126_sciadv.ady6978.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12851034.1/sciadv.ady6978-f6.jpg",
     "palette": [
       "#f68a06",
@@ -685,8 +685,8 @@ Object.assign(PAPERS,{
       "#e599e8"
     ]
   },
-  "pmc13048245": {
-    "id": "pmc13048245",
+  "10.1126/sciadv.aeb1134": {
+    "id": "10.1126/sciadv.aeb1134",
     "title": "Selective vulnerability of cerebral vasculature to NOTCH3 variants in small vessel disease and rescue by phosphodiesterase-5 inhibitor",
     "author": "Zhao",
     "year": 2026,
@@ -701,7 +701,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 733,
     "height": 671,
-    "src": "data/figures/pmc13048245.jpg",
+    "src": "data/figures/10.1126_sciadv.aeb1134.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13048245.1/sciadv.aeb1134-f2.jpg",
     "palette": [
       "#e77154",
@@ -711,8 +711,8 @@ Object.assign(PAPERS,{
       "#8db3b6"
     ]
   },
-  "pmc13720079": {
-    "id": "pmc13720079",
+  "10.1038/s42003-026-10630-0": {
+    "id": "10.1038/s42003-026-10630-0",
     "title": "Loss of endothelial ZEB1 enhances neovascularisation during choroidal neovascularisation",
     "author": "Beazley-Long",
     "year": 2026,
@@ -727,7 +727,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 2329,
-    "src": "data/figures/pmc13720079.webp",
+    "src": "data/figures/10.1038_s42003-026-10630-0.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13720079.1/42003_2026_10630_Fig5_HTML.webp",
     "palette": [
       "#fc7171",
@@ -737,8 +737,8 @@ Object.assign(PAPERS,{
       "#f90708"
     ]
   },
-  "pmc13042203": {
-    "id": "pmc13042203",
+  "10.1016/j.celrep.2026.117027": {
+    "id": "10.1016/j.celrep.2026.117027",
     "title": "Nonsense-mediated mRNA decay orchestrates neuronal migration and cortical lamination while modulating Reelin and ciliary gene regulatory networks",
     "author": "Lin",
     "year": 2026,
@@ -753,7 +753,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1993,
     "height": 2046,
-    "src": "data/figures/pmc13042203.jpg",
+    "src": "data/figures/10.1016_j.celrep.2026.117027.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13042203.1/nihms-2160116-f0005.jpg",
     "palette": [
       "#5d9846",
@@ -763,8 +763,8 @@ Object.assign(PAPERS,{
       "#ea2829"
     ]
   },
-  "pmc13763935": {
-    "id": "pmc13763935",
+  "10.1126/sciadv.aej0496": {
+    "id": "10.1126/sciadv.aej0496",
     "title": "MAIT cells exacerbate early liver fibrosis by downsizing the intrahepatic regulatory T cell compartment",
     "author": "Wang",
     "year": 2026,
@@ -779,7 +779,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 1600,
     "height": 1868,
-    "src": "data/figures/pmc13763935.webp",
+    "src": "data/figures/10.1126_sciadv.aej0496.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13763935.1/sciadv.aej0496-f1.webp",
     "palette": [
       "#701005",
@@ -789,8 +789,8 @@ Object.assign(PAPERS,{
       "#0633fc"
     ]
   },
-  "pmc13440387": {
-    "id": "pmc13440387",
+  "10.1126/sciadv.aee2483": {
+    "id": "10.1126/sciadv.aee2483",
     "title": "Biophysical reprogramming of immunosuppressive neutrophils by cold atmospheric plasma reinvigorates antitumor immunity",
     "author": "Wang",
     "year": 2026,
@@ -805,7 +805,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 711,
     "height": 1018,
-    "src": "data/figures/pmc13440387.jpg",
+    "src": "data/figures/10.1126_sciadv.aee2483.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13440387.1/sciadv.aee2483-f3.jpg",
     "palette": [
       "#fb2f2f",
@@ -815,8 +815,8 @@ Object.assign(PAPERS,{
       "#3230f8"
     ]
   },
-  "pmc13733896": {
-    "id": "pmc13733896",
+  "10.1126/sciadv.aei0410": {
+    "id": "10.1126/sciadv.aei0410",
     "title": "Pancreatic α cells function as MHC class II–dependent antigen-presenting cells in type 1 diabetes",
     "author": "Li",
     "year": 2026,
@@ -831,7 +831,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 1600,
     "height": 1661,
-    "src": "data/figures/pmc13733896.webp",
+    "src": "data/figures/10.1126_sciadv.aei0410.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13733896.1/sciadv.aei0410-f2.webp",
     "palette": [
       "#550706",
@@ -841,8 +841,8 @@ Object.assign(PAPERS,{
       "#4675b4"
     ]
   },
-  "pmc13632734": {
-    "id": "pmc13632734",
+  "10.1126/sciadv.aeg1622": {
+    "id": "10.1126/sciadv.aeg1622",
     "title": "Aging-associated SATB1 deficiency remodels 3D genome architecture and transcriptional programs in naive CD4+ T cells",
     "author": "Wang",
     "year": 2026,
@@ -857,7 +857,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 1600,
     "height": 1967,
-    "src": "data/figures/pmc13632734.webp",
+    "src": "data/figures/10.1126_sciadv.aeg1622.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13632734.1/sciadv.aeg1622-f1.webp",
     "palette": [
       "#f6b7b5",
@@ -867,8 +867,8 @@ Object.assign(PAPERS,{
       "#ed3844"
     ]
   },
-  "pmc13793613": {
-    "id": "pmc13793613",
+  "10.1038/s42003-026-10741-8": {
+    "id": "10.1038/s42003-026-10741-8",
     "title": "Ontogenically distinct mouse alveolar macrophages modulate cigarette smoke-induced lung inflammation via Spp1",
     "author": "Hering",
     "year": 2026,
@@ -883,7 +883,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 2183,
-    "src": "data/figures/pmc13793613.webp",
+    "src": "data/figures/10.1038_s42003-026-10741-8.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13793613.1/42003_2026_10741_Fig3_HTML.webp",
     "palette": [
       "#fd0202",
@@ -893,8 +893,8 @@ Object.assign(PAPERS,{
       "#faacad"
     ]
   },
-  "pmc12229354": {
-    "id": "pmc12229354",
+  "10.1038/s41467-025-59021-9": {
+    "id": "10.1038/s41467-025-59021-9",
     "title": "Tumor site-directed A1R expression enhances CAR T cell function and improves efficacy against solid tumors",
     "author": "Sek",
     "year": 2025,
@@ -909,7 +909,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 778,
     "height": 990,
-    "src": "data/figures/pmc12229354.jpg",
+    "src": "data/figures/10.1038_s41467-025-59021-9.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12229354.1/41467_2025_59021_Fig5_HTML.jpg",
     "palette": [
       "#ee2e29",
@@ -919,8 +919,8 @@ Object.assign(PAPERS,{
       "#136daf"
     ]
   },
-  "pmc13443197": {
-    "id": "pmc13443197",
+  "10.1038/s41467-026-74389-y": {
+    "id": "10.1038/s41467-026-74389-y",
     "title": "Stromal and endothelial transcriptional changes during progression from MGUS to myeloma and after treatment response",
     "author": "Cenzano",
     "year": 2026,
@@ -935,7 +935,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 708,
     "height": 997,
-    "src": "data/figures/pmc13443197.jpg",
+    "src": "data/figures/10.1038_s41467-026-74389-y.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13443197.1/41467_2026_74389_Fig7_HTML.jpg",
     "palette": [
       "#f7d4ca",
@@ -945,8 +945,8 @@ Object.assign(PAPERS,{
       "#f16c71"
     ]
   },
-  "pmc13578765": {
-    "id": "pmc13578765",
+  "10.1038/s41467-026-76619-9": {
+    "id": "10.1038/s41467-026-76619-9",
     "title": "Tunneling nanotubes regulate mitochondrial homeostasis between glioblastoma and astrocytes, and between tumor cells in vivo",
     "author": "Saenz-de-Santa-Maria",
     "year": 2026,
@@ -961,7 +961,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1500,
     "height": 2441,
-    "src": "data/figures/pmc13578765.webp",
+    "src": "data/figures/10.1038_s41467-026-76619-9.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13578765.1/41467_2026_76619_Fig5_HTML.webp",
     "palette": [
       "#f12914",
@@ -971,8 +971,8 @@ Object.assign(PAPERS,{
       "#2a0951"
     ]
   },
-  "pmc12533583": {
-    "id": "pmc12533583",
+  "10.1126/sciadv.adx0632": {
+    "id": "10.1126/sciadv.adx0632",
     "title": "Integrated spatial morpho-transcriptomics predicts functional traits in pancreatic cancer",
     "author": "Gong",
     "year": 2025,
@@ -987,7 +987,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 787,
     "height": 612,
-    "src": "data/figures/pmc12533583.jpg",
+    "src": "data/figures/10.1126_sciadv.adx0632.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12533583.1/sciadv.adx0632-f4.jpg",
     "palette": [
       "#552f13",
@@ -997,8 +997,8 @@ Object.assign(PAPERS,{
       "#8b4e90"
     ]
   },
-  "pmc12904207": {
-    "id": "pmc12904207",
+  "10.1126/sciadv.adj4926": {
+    "id": "10.1126/sciadv.adj4926",
     "title": "CBX7 functions as a methylation-dependent inducer of gene transcription and regulator of cytosolic signaling in lymphoid cells",
     "author": "Sirohi",
     "year": 2026,
@@ -1013,7 +1013,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 734,
     "height": 832,
-    "src": "data/figures/pmc12904207.jpg",
+    "src": "data/figures/10.1126_sciadv.adj4926.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12904207.1/sciadv.adj4926-f8.jpg",
     "palette": [
       "#fc0404",
@@ -1023,8 +1023,8 @@ Object.assign(PAPERS,{
       "#0505fa"
     ]
   },
-  "pmc12219548": {
-    "id": "pmc12219548",
+  "10.1126/sciadv.adp0467": {
+    "id": "10.1126/sciadv.adp0467",
     "title": "Single-cell analysis of the decidua unveils the mechanism of anti-inflammatory exosomes for chorioamnionitis in nonhuman primates",
     "author": "Jang",
     "year": 2025,
@@ -1039,7 +1039,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 796,
     "height": 916,
-    "src": "data/figures/pmc12219548.jpg",
+    "src": "data/figures/10.1126_sciadv.adp0467.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12219548.1/sciadv.adp0467-f6.jpg",
     "palette": [
       "#ef827d",
@@ -1049,8 +1049,8 @@ Object.assign(PAPERS,{
       "#b2182c"
     ]
   },
-  "pmc12710716": {
-    "id": "pmc12710716",
+  "10.1126/sciadv.aea2419": {
+    "id": "10.1126/sciadv.aea2419",
     "title": "Astrocytic CREB regulates transcriptomic, neuronal, and behavioral responses to cocaine",
     "author": "Holt",
     "year": 2025,
@@ -1065,7 +1065,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 728,
     "height": 916,
-    "src": "data/figures/pmc12710716.jpg",
+    "src": "data/figures/10.1126_sciadv.aea2419.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12710716.1/sciadv.aea2419-f1.jpg",
     "palette": [
       "#780a01",
@@ -1075,8 +1075,8 @@ Object.assign(PAPERS,{
       "#010d78"
     ]
   },
-  "pmc11708880": {
-    "id": "pmc11708880",
+  "10.1126/sciadv.ado6705": {
+    "id": "10.1126/sciadv.ado6705",
     "title": "Subthreshold repetitive transcranial magnetic stimulation induces cortical layer–, brain region–, and protocol-dependent neural plasticity",
     "author": "Ong",
     "year": 2025,
@@ -1091,7 +1091,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 797,
     "height": 866,
-    "src": "data/figures/pmc11708880.jpg",
+    "src": "data/figures/10.1126_sciadv.ado6705.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11708880.1/sciadv.ado6705-f1.jpg",
     "palette": [
       "#b6918b",
@@ -1101,8 +1101,8 @@ Object.assign(PAPERS,{
       "#05c6c9"
     ]
   },
-  "pmc13751625": {
-    "id": "pmc13751625",
+  "10.1038/s41467-026-78397-w": {
+    "id": "10.1038/s41467-026-78397-w",
     "title": "The mechanosensitive PIEZO1 channel promotes CD54+/iNOS+ neutrophil expansion in pulmonary fibrosis",
     "author": "Zhuang",
     "year": 2026,
@@ -1117,7 +1117,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 2311,
-    "src": "data/figures/pmc13751625.webp",
+    "src": "data/figures/10.1038_s41467-026-78397-w.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13751625.1/41467_2026_78397_Fig4_HTML.webp",
     "palette": [
       "#fb0202",
@@ -1127,8 +1127,8 @@ Object.assign(PAPERS,{
       "#d48e97"
     ]
   },
-  "pmc12284272": {
-    "id": "pmc12284272",
+  "10.1038/s41467-025-61558-8": {
+    "id": "10.1038/s41467-025-61558-8",
     "title": "Aberrant EZHIP expression drives tumorigenesis in osteosarcoma",
     "author": "Jawhar",
     "year": 2025,
@@ -1143,7 +1143,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 798,
     "height": 894,
-    "src": "data/figures/pmc12284272.jpg",
+    "src": "data/figures/10.1038_s41467-025-61558-8.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12284272.1/41467_2025_61558_Fig4_HTML.jpg",
     "palette": [
       "#fcb6b4",
@@ -1153,8 +1153,8 @@ Object.assign(PAPERS,{
       "#fe3334"
     ]
   },
-  "pmc12749967": {
-    "id": "pmc12749967",
+  "10.1038/s41467-025-66590-2": {
+    "id": "10.1038/s41467-025-66590-2",
     "title": "Palbociclib and endocrine therapy diminish adaptive anti-tumor immunity in early breast cancer: The NeoRHEA phase 2 study",
     "author": "Papagiannis",
     "year": 2025,
@@ -1169,7 +1169,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 800,
     "height": 525,
-    "src": "data/figures/pmc12749967.jpg",
+    "src": "data/figures/10.1038_s41467-025-66590-2.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12749967.1/41467_2025_66590_Fig2_HTML.jpg",
     "palette": [
       "#b1caf3",
@@ -1179,8 +1179,8 @@ Object.assign(PAPERS,{
       "#f3cccd"
     ]
   },
-  "pmc13251834": {
-    "id": "pmc13251834",
+  "10.1126/sciadv.aeb4265": {
+    "id": "10.1126/sciadv.aeb4265",
     "title": "Single-nucleus profiling reveals a core disease signature and cell type–specific vulnerabilities in early Rett syndrome",
     "author": "Li",
     "year": 2026,
@@ -1195,7 +1195,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 726,
     "height": 1145,
-    "src": "data/figures/pmc13251834.jpg",
+    "src": "data/figures/10.1126_sciadv.aeb4265.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13251834.1/sciadv.aeb4265-f1.jpg",
     "palette": [
       "#fc0404",
@@ -1205,8 +1205,8 @@ Object.assign(PAPERS,{
       "#0c06fc"
     ]
   },
-  "pmc13274612": {
-    "id": "pmc13274612",
+  "10.1126/sciadv.aec8681": {
+    "id": "10.1126/sciadv.aec8681",
     "title": "Spatial transcriptome mapping identifies Ppara-Anxa2 cross-talk in microplastic-induced hepatotoxicity",
     "author": "Jung",
     "year": 2026,
@@ -1221,7 +1221,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 786,
     "height": 916,
-    "src": "data/figures/pmc13274612.jpg",
+    "src": "data/figures/10.1126_sciadv.aec8681.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13274612.1/sciadv.aec8681-f2.jpg",
     "palette": [
       "#e47070",
@@ -1231,8 +1231,8 @@ Object.assign(PAPERS,{
       "#4a71b5"
     ]
   },
-  "pmc13639047": {
-    "id": "pmc13639047",
+  "10.1038/s42003-026-10503-6": {
+    "id": "10.1038/s42003-026-10503-6",
     "title": "SORBS2 regulates diastolic function through cytoskeletal networks and calcium handling",
     "author": "Wu",
     "year": 2026,
@@ -1247,7 +1247,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 2102,
-    "src": "data/figures/pmc13639047.webp",
+    "src": "data/figures/10.1038_s42003-026-10503-6.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13639047.1/42003_2026_10503_Fig7_HTML.webp",
     "palette": [
       "#ce544a",
@@ -1257,8 +1257,8 @@ Object.assign(PAPERS,{
       "#fe02fd"
     ]
   },
-  "pmc13645745": {
-    "id": "pmc13645745",
+  "10.1038/s41467-026-77195-8": {
+    "id": "10.1038/s41467-026-77195-8",
     "title": "Phosphorylation-dependent control of transcription factor activity regulates temporal patterning of cortical cell fate specification",
     "author": "Mahesh",
     "year": 2026,
@@ -1273,7 +1273,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 2016,
-    "src": "data/figures/pmc13645745.webp",
+    "src": "data/figures/10.1038_s41467-026-77195-8.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13645745.1/41467_2026_77195_Fig3_HTML.webp",
     "palette": [
       "#edce6d",
@@ -1283,8 +1283,8 @@ Object.assign(PAPERS,{
       "#6f4e76"
     ]
   },
-  "pmc13742495": {
-    "id": "pmc13742495",
+  "10.1016/j.isci.2026.118054": {
+    "id": "10.1016/j.isci.2026.118054",
     "title": "Controlled activin A signaling enables liver organoid generation from human pluripotent stem cells",
     "author": "Cotovio",
     "year": 2026,
@@ -1299,7 +1299,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 2389,
-    "src": "data/figures/pmc13742495.webp",
+    "src": "data/figures/10.1016_j.isci.2026.118054.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13742495.1/gr4.webp",
     "palette": [
       "#d74645",
@@ -1309,8 +1309,8 @@ Object.assign(PAPERS,{
       "#8d4c8b"
     ]
   },
-  "pmc13378589": {
-    "id": "pmc13378589",
+  "10.1126/sciadv.aec6749": {
+    "id": "10.1126/sciadv.aec6749",
     "title": "Single-cell and spatial omics reveals region-specific plasticity and therapeutic vulnerabilities in metastatic high-risk neuroblastoma",
     "author": "Wu",
     "year": 2026,
@@ -1325,7 +1325,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 785,
     "height": 522,
-    "src": "data/figures/pmc13378589.jpg",
+    "src": "data/figures/10.1126_sciadv.aec6749.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13378589.1/sciadv.aec6749-f4.jpg",
     "palette": [
       "#fb0909",
@@ -1335,8 +1335,8 @@ Object.assign(PAPERS,{
       "#0909fa"
     ]
   },
-  "pmc13397322": {
-    "id": "pmc13397322",
+  "10.1016/j.celrep.2026.117407": {
+    "id": "10.1016/j.celrep.2026.117407",
     "title": "Consensus Pituitary Atlas, a scalable resource for annotation, novel marker discovery, and analyses in mouse pituitary gland research",
     "author": "Kövér",
     "year": 2026,
@@ -1351,7 +1351,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1493,
     "height": 2100,
-    "src": "data/figures/pmc13397322.jpg",
+    "src": "data/figures/10.1016_j.celrep.2026.117407.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13397322.1/nihms-2190707-f0003.jpg",
     "palette": [
       "#faa41c",
@@ -1361,8 +1361,8 @@ Object.assign(PAPERS,{
       "#ed0e12"
     ]
   },
-  "pmc11922016": {
-    "id": "pmc11922016",
+  "10.1126/sciadv.adr8648": {
+    "id": "10.1126/sciadv.adr8648",
     "title": "PPDPF preserves integrity of proximal tubule by modulating NMNAT activity in chronic kidney diseases",
     "author": "Fang",
     "year": 2025,
@@ -1377,7 +1377,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 748,
     "height": 1085,
-    "src": "data/figures/pmc11922016.jpg",
+    "src": "data/figures/10.1126_sciadv.adr8648.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11922016.1/sciadv.adr8648-f4.jpg",
     "palette": [
       "#f9756f",
@@ -1387,8 +1387,8 @@ Object.assign(PAPERS,{
       "#fe0b0c"
     ]
   },
-  "pmc12372888": {
-    "id": "pmc12372888",
+  "10.1126/sciadv.adv7790": {
+    "id": "10.1126/sciadv.adv7790",
     "title": "Size-dependent temporal decoupling of morphogenesis and transcriptional programs in pseudoembryos",
     "author": "Bennabi",
     "year": 2025,
@@ -1403,7 +1403,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 716,
     "height": 1145,
-    "src": "data/figures/pmc12372888.jpg",
+    "src": "data/figures/10.1126_sciadv.adv7790.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12372888.1/sciadv.adv7790-f3.jpg",
     "palette": [
       "#d37667",
@@ -1413,8 +1413,8 @@ Object.assign(PAPERS,{
       "#720f27"
     ]
   },
-  "pmc13658770": {
-    "id": "pmc13658770",
+  "10.1038/s41467-026-77609-7": {
+    "id": "10.1038/s41467-026-77609-7",
     "title": "Cardiac fibroblast deletion of PTBP1 modulates the profibrotic response by alternative splicing",
     "author": "Ricketts",
     "year": 2026,
@@ -1429,7 +1429,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1599,
     "height": 1196,
-    "src": "data/figures/pmc13658770.webp",
+    "src": "data/figures/10.1038_s41467-026-77609-7.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13658770.1/41467_2026_77609_Fig4_HTML.webp",
     "palette": [
       "#f6ac91",
@@ -1439,8 +1439,8 @@ Object.assign(PAPERS,{
       "#cb424d"
     ]
   },
-  "pmc13469810": {
-    "id": "pmc13469810",
+  "10.1016/j.isci.2026.117020": {
+    "id": "10.1016/j.isci.2026.117020",
     "title": "Kidney-specific deletion of the BicC family RNA-binding protein 1 triggers an ADPKD-like cystogenic program",
     "author": "Gagnieux",
     "year": 2026,
@@ -1455,7 +1455,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 754,
     "height": 699,
-    "src": "data/figures/pmc13469810.jpg",
+    "src": "data/figures/10.1016_j.isci.2026.117020.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13469810.1/gr5.jpg",
     "palette": [
       "#ee2f25",
@@ -1465,8 +1465,8 @@ Object.assign(PAPERS,{
       "#488ecc"
     ]
   },
-  "pmc12866174": {
-    "id": "pmc12866174",
+  "10.1016/j.xcrm.2025.102546": {
+    "id": "10.1016/j.xcrm.2025.102546",
     "title": "Multimodal profiling of pancreatic cancer reveals a TIMP-1-dominated secretory profile determining pro-tumor immunoinstruction in human cancers",
     "author": "Frädrich",
     "year": 2026,
@@ -1481,7 +1481,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 721,
     "height": 1012,
-    "src": "data/figures/pmc12866174.jpg",
+    "src": "data/figures/10.1016_j.xcrm.2025.102546.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12866174.1/gr1.jpg",
     "palette": [
       "#ca8f8f",
@@ -1491,8 +1491,8 @@ Object.assign(PAPERS,{
       "#316a8d"
     ]
   },
-  "pmc11876105": {
-    "id": "pmc11876105",
+  "10.1016/j.celrep.2024.114948": {
+    "id": "10.1016/j.celrep.2024.114948",
     "title": "IFN-γ-dependent regulation of intestinal epithelial homeostasis by NKT cells",
     "author": "Lebrusant-Fernandez",
     "year": 2024,
@@ -1507,7 +1507,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 740,
     "height": 742,
-    "src": "data/figures/pmc11876105.jpg",
+    "src": "data/figures/10.1016_j.celrep.2024.114948.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11876105.1/gr1.jpg",
     "palette": [
       "#f8d1cd",
@@ -1517,8 +1517,8 @@ Object.assign(PAPERS,{
       "#f39091"
     ]
   },
-  "pmc13676745": {
-    "id": "pmc13676745",
+  "10.1016/j.isci.2026.117750": {
+    "id": "10.1016/j.isci.2026.117750",
     "title": "Extensive monolayer formation after transplantation depends on an RPE subpopulation derived from human iPSCs",
     "author": "Tessmer",
     "year": 2026,
@@ -1533,7 +1533,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 2011,
-    "src": "data/figures/pmc13676745.webp",
+    "src": "data/figures/10.1016_j.isci.2026.117750.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13676745.1/gr1.webp",
     "palette": [
       "#dc6d6d",
@@ -1543,8 +1543,8 @@ Object.assign(PAPERS,{
       "#515091"
     ]
   },
-  "pmc13781100": {
-    "id": "pmc13781100",
+  "10.1126/sciadv.aef4991": {
+    "id": "10.1126/sciadv.aef4991",
     "title": "Intestinal BMP SMADs impart the mid-villus pattern through a transcription factor cascade mechanism",
     "author": "Logerfo",
     "year": 2026,
@@ -1559,7 +1559,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 1681,
-    "src": "data/figures/pmc13781100.webp",
+    "src": "data/figures/10.1126_sciadv.aef4991.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13781100.1/sciadv.aef4991-f5.webp",
     "palette": [
       "#057505",
@@ -1569,8 +1569,8 @@ Object.assign(PAPERS,{
       "#c41d55"
     ]
   },
-  "pmc13510649": {
-    "id": "pmc13510649",
+  "10.1126/sciadv.aef6065": {
+    "id": "10.1126/sciadv.aef6065",
     "title": "Metabolic control of smooth muscle cell phenotype switching in atherosclerosis",
     "author": "Zhang",
     "year": 2026,
@@ -1585,7 +1585,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 2035,
-    "src": "data/figures/pmc13510649.webp",
+    "src": "data/figures/10.1126_sciadv.aef6065.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13510649.1/sciadv.aef6065-f4.webp",
     "palette": [
       "#fcc898",
@@ -1595,8 +1595,8 @@ Object.assign(PAPERS,{
       "#ed1d26"
     ]
   },
-  "pmc11830783": {
-    "id": "pmc11830783",
+  "10.1038/s42003-025-07699-4": {
+    "id": "10.1038/s42003-025-07699-4",
     "title": "The transcriptomic landscape of monosomy X (45,X) during early human fetal and placental development",
     "author": "Suntharalingham",
     "year": 2025,
@@ -1611,7 +1611,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 797,
     "height": 947,
-    "src": "data/figures/pmc11830783.jpg",
+    "src": "data/figures/10.1038_s42003-025-07699-4.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11830783.1/42003_2025_7699_Fig9_HTML.jpg",
     "palette": [
       "#d5322c",
@@ -1621,8 +1621,8 @@ Object.assign(PAPERS,{
       "#fea9cc"
     ]
   },
-  "pmc12886552": {
-    "id": "pmc12886552",
+  "10.1016/j.isci.2026.114700": {
+    "id": "10.1016/j.isci.2026.114700",
     "title": "Aberrant mRNA splicing and impaired hippocampal neurogenesis in Grin2b mutant mice",
     "author": "Farsi",
     "year": 2026,
@@ -1637,7 +1637,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 722,
     "height": 776,
-    "src": "data/figures/pmc12886552.jpg",
+    "src": "data/figures/10.1016_j.isci.2026.114700.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12886552.1/gr3.jpg",
     "palette": [
       "#fe0404",
@@ -1647,8 +1647,8 @@ Object.assign(PAPERS,{
       "#fd6f70"
     ]
   },
-  "pmc13475672": {
-    "id": "pmc13475672",
+  "10.1016/j.isci.2026.117028": {
+    "id": "10.1016/j.isci.2026.117028",
     "title": "Intermittent fasting promotes remodeling of neural and vascular networks in visceral white adipose tissue",
     "author": "Vo",
     "year": 2026,
@@ -1663,7 +1663,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 785,
     "height": 1020,
-    "src": "data/figures/pmc13475672.jpg",
+    "src": "data/figures/10.1016_j.isci.2026.117028.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13475672.1/gr2.jpg",
     "palette": [
       "#ff6604",
@@ -1673,8 +1673,8 @@ Object.assign(PAPERS,{
       "#5951ad"
     ]
   },
-  "pmc12449769": {
-    "id": "pmc12449769",
+  "10.1016/j.celrep.2025.116114": {
+    "id": "10.1016/j.celrep.2025.116114",
     "title": "A basophil-fibroblast pro-inflammatory axis fuels type 2 skin inflammation",
     "author": "Imanishi",
     "year": 2025,
@@ -1689,7 +1689,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1747,
     "height": 2048,
-    "src": "data/figures/pmc12449769.jpg",
+    "src": "data/figures/10.1016_j.celrep.2025.116114.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12449769.1/nihms-2107282-f0006.jpg",
     "palette": [
       "#ac756d",
@@ -1699,8 +1699,8 @@ Object.assign(PAPERS,{
       "#e91d27"
     ]
   },
-  "pmc13734797": {
-    "id": "pmc13734797",
+  "10.1016/j.isci.2026.118031": {
+    "id": "10.1016/j.isci.2026.118031",
     "title": "Temporal patterns of melanopsin-evoked calcium signaling engage NF-κB-associated transcriptional and phosphoproteomic responses",
     "author": "Nikpour",
     "year": 2026,
@@ -1715,7 +1715,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 1452,
-    "src": "data/figures/pmc13734797.webp",
+    "src": "data/figures/10.1016_j.isci.2026.118031.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13734797.1/gr4.webp",
     "palette": [
       "#e8fdcd",
@@ -1725,8 +1725,8 @@ Object.assign(PAPERS,{
       "#b01619"
     ]
   },
-  "pmc13107045": {
-    "id": "pmc13107045",
+  "10.1016/j.crmeth.2026.101372": {
+    "id": "10.1016/j.crmeth.2026.101372",
     "title": "Wnt activation and dual SMAD inhibition for induction and maintenance of hindbrain-like neural stem cell from hiPSCs",
     "author": "Al-Akashi",
     "year": 2026,
@@ -1741,7 +1741,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 723,
     "height": 945,
-    "src": "data/figures/pmc13107045.jpg",
+    "src": "data/figures/10.1016_j.crmeth.2026.101372.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13107045.1/gr2.jpg",
     "palette": [
       "#8f0c06",
@@ -1751,8 +1751,8 @@ Object.assign(PAPERS,{
       "#6d1f57"
     ]
   },
-  "pmc13312023": {
-    "id": "pmc13312023",
+  "10.1016/j.isci.2026.116469": {
+    "id": "10.1016/j.isci.2026.116469",
     "title": "Neuronal differentiation of neuroblastoma cell lines for neurological disease modeling",
     "author": "Pommerenke",
     "year": 2026,
@@ -1767,7 +1767,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 748,
     "height": 848,
-    "src": "data/figures/pmc13312023.jpg",
+    "src": "data/figures/10.1016_j.isci.2026.116469.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13312023.1/gr2.jpg",
     "palette": [
       "#d15649",
@@ -1777,8 +1777,8 @@ Object.assign(PAPERS,{
       "#68021e"
     ]
   },
-  "pmc13583979": {
-    "id": "pmc13583979",
+  "10.1016/j.isci.2026.117487": {
+    "id": "10.1016/j.isci.2026.117487",
     "title": "Endothelial SLC38A2 controls brain D-serine homeostasis and synapse development",
     "author": "Tiwari",
     "year": 2026,
@@ -1793,7 +1793,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 2043,
-    "src": "data/figures/pmc13583979.webp",
+    "src": "data/figures/10.1016_j.isci.2026.117487.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13583979.1/gr1.webp",
     "palette": [
       "#691313",
@@ -1803,8 +1803,8 @@ Object.assign(PAPERS,{
       "#fa3f41"
     ]
   },
-  "pmc13733324": {
-    "id": "pmc13733324",
+  "10.1016/j.isci.2026.118042": {
+    "id": "10.1016/j.isci.2026.118042",
     "title": "β7-Integrin worsens diet-induced metabolic syndrome in mice by altering intestinal lipid handling and colonic inflammatory monocyte infiltration",
     "author": "Eswaran",
     "year": 2026,
@@ -1819,7 +1819,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 975,
-    "src": "data/figures/pmc13733324.webp",
+    "src": "data/figures/10.1016_j.isci.2026.118042.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13733324.1/gr8.webp",
     "palette": [
       "#f9cecd",
@@ -1829,8 +1829,8 @@ Object.assign(PAPERS,{
       "#f07e80"
     ]
   },
-  "pmc13789866": {
-    "id": "pmc13789866",
+  "10.1038/s41467-026-78656-w": {
+    "id": "10.1038/s41467-026-78656-w",
     "title": "Multi-omics profiling of primary human B cells activated via distinct stimuli",
     "author": "Aguiar",
     "year": 2026,
@@ -1845,7 +1845,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 1848,
-    "src": "data/figures/pmc13789866.webp",
+    "src": "data/figures/10.1038_s41467-026-78656-w.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13789866.1/41467_2026_78656_Fig6_HTML.webp",
     "palette": [
       "#b9870f",
@@ -1855,8 +1855,8 @@ Object.assign(PAPERS,{
       "#fb0203"
     ]
   },
-  "pmc13324789": {
-    "id": "pmc13324789",
+  "10.1038/s42003-026-10013-5": {
+    "id": "10.1038/s42003-026-10013-5",
     "title": "Stable bioreactor control reveals acidic pH–driven metabolic reprogramming and mitochondrial dysfunction in human lymphoblastoid cells",
     "author": "Alsolami",
     "year": 2026,
@@ -1871,7 +1871,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 786,
     "height": 969,
-    "src": "data/figures/pmc13324789.jpg",
+    "src": "data/figures/10.1038_s42003-026-10013-5.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13324789.1/42003_2026_10013_Fig5_HTML.jpg",
     "palette": [
       "#d6736d",
@@ -1881,8 +1881,8 @@ Object.assign(PAPERS,{
       "#fb0105"
     ]
   },
-  "pmc12152180": {
-    "id": "pmc12152180",
+  "10.1038/s41467-025-59596-3": {
+    "id": "10.1038/s41467-025-59596-3",
     "title": "Iterative transcription factor screening enables rapid generation of microglia-like cells from human iPSC",
     "author": "Liu",
     "year": 2025,
@@ -1897,7 +1897,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 799,
     "height": 952,
-    "src": "data/figures/pmc12152180.jpg",
+    "src": "data/figures/10.1038_s41467-025-59596-3.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12152180.1/41467_2025_59596_Fig3_HTML.jpg",
     "palette": [
       "#fad2d2",
@@ -1907,8 +1907,8 @@ Object.assign(PAPERS,{
       "#913645"
     ]
   },
-  "pmc13482804": {
-    "id": "pmc13482804",
+  "10.1038/s41467-026-75521-8": {
+    "id": "10.1038/s41467-026-75521-8",
     "title": "Single cell multiomics unravel the transcription networks controlling the different EMT tumor states",
     "author": "Pérez-González",
     "year": 2026,
@@ -1923,7 +1923,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 739,
     "height": 999,
-    "src": "data/figures/pmc13482804.jpg",
+    "src": "data/figures/10.1038_s41467-026-75521-8.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13482804.1/41467_2026_75521_Fig5_HTML.jpg",
     "palette": [
       "#951c0f",
@@ -1933,8 +1933,8 @@ Object.assign(PAPERS,{
       "#f17576"
     ]
   },
-  "pmc13526774": {
-    "id": "pmc13526774",
+  "10.1038/s42003-026-10323-8": {
+    "id": "10.1038/s42003-026-10323-8",
     "title": "Targeting MAPK-dependent pathways to modulate reactive astrocyte pathology in neurodegeneration",
     "author": "Pervaiz",
     "year": 2026,
@@ -1949,7 +1949,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1599,
     "height": 842,
-    "src": "data/figures/pmc13526774.webp",
+    "src": "data/figures/10.1038_s42003-026-10323-8.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13526774.1/42003_2026_10323_Fig1_HTML.webp",
     "palette": [
       "#fecbcb",
@@ -1959,8 +1959,8 @@ Object.assign(PAPERS,{
       "#fb7172"
     ]
   },
-  "pmc13550483": {
-    "id": "pmc13550483",
+  "10.1038/s41467-026-76302-z": {
+    "id": "10.1038/s41467-026-76302-z",
     "title": "A Lactate–H4K12la–HDAC1 epigenetic axis governs microglial state transitions during experimental autoimmune encephalomyelitis in female mice",
     "author": "Li",
     "year": 2026,
@@ -1975,7 +1975,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 2338,
-    "src": "data/figures/pmc13550483.webp",
+    "src": "data/figures/10.1038_s41467-026-76302-z.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13550483.1/41467_2026_76302_Fig7_HTML.webp",
     "palette": [
       "#0d8a0e",
@@ -1985,8 +1985,8 @@ Object.assign(PAPERS,{
       "#fab2b4"
     ]
   },
-  "pmc13573688": {
-    "id": "pmc13573688",
+  "10.1016/j.isci.2026.117482": {
+    "id": "10.1016/j.isci.2026.117482",
     "title": "Preterm birth disrupts nephron progenitor cell dynamics predisposing to renal disease",
     "author": "Amleh",
     "year": 2026,
@@ -2001,7 +2001,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 2156,
-    "src": "data/figures/pmc13573688.webp",
+    "src": "data/figures/10.1016_j.isci.2026.117482.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13573688.1/gr3.webp",
     "palette": [
       "#fa5151",
@@ -2011,8 +2011,8 @@ Object.assign(PAPERS,{
       "#f9afb0"
     ]
   },
-  "pmc12490218": {
-    "id": "pmc12490218",
+  "10.1016/j.xcrm.2025.102316": {
+    "id": "10.1016/j.xcrm.2025.102316",
     "title": "Multi-omics analysis reveals the attenuation of the interferon pathway as a driver of chemo-refractory ovarian cancer",
     "author": "Afenteva",
     "year": 2025,
@@ -2027,7 +2027,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 728,
     "height": 866,
-    "src": "data/figures/pmc12490218.jpg",
+    "src": "data/figures/10.1016_j.xcrm.2025.102316.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12490218.1/gr3.jpg",
     "palette": [
       "#f38683",
@@ -2037,8 +2037,8 @@ Object.assign(PAPERS,{
       "#6e6dff"
     ]
   },
-  "pmc12546991": {
-    "id": "pmc12546991",
+  "10.1016/j.isci.2025.113611": {
+    "id": "10.1016/j.isci.2025.113611",
     "title": "Tissue microenvironment dictates the state of human iPSC-derived endothelial cells of distinct developmental origin in 3D cardiac microtissues",
     "author": "Cao",
     "year": 2025,
@@ -2053,7 +2053,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 729,
     "height": 840,
-    "src": "data/figures/pmc12546991.jpg",
+    "src": "data/figures/10.1016_j.isci.2025.113611.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12546991.1/gr1.jpg",
     "palette": [
       "#2fb4e8",
@@ -2063,8 +2063,8 @@ Object.assign(PAPERS,{
       "#ef2e2f"
     ]
   },
-  "pmc13537272": {
-    "id": "pmc13537272",
+  "10.1126/sciadv.aed2952": {
+    "id": "10.1126/sciadv.aed2952",
     "title": "Activation of transposable elements is linked to a region- and cell type–specific interferon response in Parkinson’s disease",
     "author": "Garza",
     "year": 2026,
@@ -2079,7 +2079,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 2353,
-    "src": "data/figures/pmc13537272.webp",
+    "src": "data/figures/10.1126_sciadv.aed2952.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13537272.1/sciadv.aed2952-f7.webp",
     "palette": [
       "#c65e4c",
@@ -2089,8 +2089,8 @@ Object.assign(PAPERS,{
       "#333671"
     ]
   },
-  "pmc13293951": {
-    "id": "pmc13293951",
+  "10.1016/j.xcrm.2026.102820": {
+    "id": "10.1016/j.xcrm.2026.102820",
     "title": "Understanding and overcoming innate and acquired MAPK inhibition resistance in anaplastic thyroid cancer",
     "author": "Zeng",
     "year": 2026,
@@ -2105,7 +2105,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 738,
     "height": 529,
-    "src": "data/figures/pmc13293951.jpg",
+    "src": "data/figures/10.1016_j.xcrm.2026.102820.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13293951.1/gr3.jpg",
     "palette": [
       "#fbc9b5",
@@ -2115,8 +2115,8 @@ Object.assign(PAPERS,{
       "#ec1e25"
     ]
   },
-  "pmc13493765": {
-    "id": "pmc13493765",
+  "10.1038/s42003-026-10312-x": {
+    "id": "10.1038/s42003-026-10312-x",
     "title": "Mapping the GDF15 arm of the integrated stress response in human cells and tissues",
     "author": "Smith",
     "year": 2026,
@@ -2131,7 +2131,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 1666,
-    "src": "data/figures/pmc13493765.webp",
+    "src": "data/figures/10.1038_s42003-026-10312-x.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13493765.1/42003_2026_10312_Fig1_HTML.webp",
     "palette": [
       "#d54e38",
@@ -2141,8 +2141,8 @@ Object.assign(PAPERS,{
       "#bc64f3"
     ]
   },
-  "pmc13557094": {
-    "id": "pmc13557094",
+  "10.1126/sciadv.aec5436": {
+    "id": "10.1126/sciadv.aec5436",
     "title": "BCL11B predetermines a persister state in breast cancer that is reversed by TNFα",
     "author": "Qi",
     "year": 2026,
@@ -2157,7 +2157,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 1600,
     "height": 1881,
-    "src": "data/figures/pmc13557094.webp",
+    "src": "data/figures/10.1126_sciadv.aec5436.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13557094.1/sciadv.aec5436-f3.webp",
     "palette": [
       "#f15a57",
@@ -2167,8 +2167,8 @@ Object.assign(PAPERS,{
       "#07058e"
     ]
   },
-  "pmc12180511": {
-    "id": "pmc12180511",
+  "10.1126/sciadv.adu0772": {
+    "id": "10.1126/sciadv.adu0772",
     "title": "TGFβ-dependent signaling drives tumor growth and aberrant extracellular matrix dynamics in NF1-associated plexiform neurofibroma",
     "author": "Abu-Sultanah",
     "year": 2025,
@@ -2183,7 +2183,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 800,
     "height": 450,
-    "src": "data/figures/pmc12180511.jpg",
+    "src": "data/figures/10.1126_sciadv.adu0772.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12180511.1/sciadv.adu0772-f1.jpg",
     "palette": [
       "#f6b1ae",
@@ -2193,8 +2193,8 @@ Object.assign(PAPERS,{
       "#ee292b"
     ]
   },
-  "pmc13863461": {
-    "id": "pmc13863461",
+  "10.1038/s41591-026-04721-y": {
+    "id": "10.1038/s41591-026-04721-y",
     "title": "Insights into early-onset colorectal cancer from a single-nucleus RNA-seq atlas of colorectal cancer across the age continuum",
     "author": "Porter",
     "year": 2026,
@@ -2209,7 +2209,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 1448,
-    "src": "data/figures/pmc13863461.webp",
+    "src": "data/figures/10.1038_s41591-026-04721-y.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13863461.1/41591_2026_4721_Fig5_HTML.webp",
     "palette": [
       "#eb0b08",
@@ -2219,8 +2219,8 @@ Object.assign(PAPERS,{
       "#93b5d5"
     ]
   },
-  "pmc13851623": {
-    "id": "pmc13851623",
+  "10.1038/s41586-026-11270-4": {
+    "id": "10.1038/s41586-026-11270-4",
     "title": "Conservation of the tumour microenvironment across organs and species",
     "author": "Januszyk",
     "year": 2026,
@@ -2235,7 +2235,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 1779,
-    "src": "data/figures/pmc13851623.webp",
+    "src": "data/figures/10.1038_s41586-026-11270-4.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851623.1/41586_2026_11270_Fig4_HTML.webp",
     "palette": [
       "#6d0504",
@@ -2245,8 +2245,8 @@ Object.assign(PAPERS,{
       "#e9caf6"
     ]
   },
-  "pmc13785046": {
-    "id": "pmc13785046",
+  "10.1038/s42255-026-01639-0": {
+    "id": "10.1038/s42255-026-01639-0",
     "title": "The histone demethylase KDM6B preserves adipogenic balance by restraining hypermetabolic LYVE1+ perivascular macrophages",
     "author": "Aznar",
     "year": 2026,
@@ -2261,7 +2261,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 2041,
-    "src": "data/figures/pmc13785046.webp",
+    "src": "data/figures/10.1038_s42255-026-01639-0.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13785046.1/42255_2026_1639_Fig2_HTML.webp",
     "palette": [
       "#6b0a04",
@@ -2271,8 +2271,8 @@ Object.assign(PAPERS,{
       "#77d5fc"
     ]
   },
-  "pmc8115394": {
-    "id": "pmc8115394",
+  "10.1016/j.ccell.2021.02.015": {
+    "id": "10.1016/j.ccell.2021.02.015",
     "title": "Tumor and immune reprogramming during immunotherapy in advanced renal cell carcinoma",
     "author": "Bi",
     "year": 2021,
@@ -2287,7 +2287,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 724,
     "height": 857,
-    "src": "data/figures/pmc8115394.jpg",
+    "src": "data/figures/10.1016_j.ccell.2021.02.015.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8115394.1/gr6.jpg",
     "palette": [
       "#b52f2b",
@@ -2297,8 +2297,8 @@ Object.assign(PAPERS,{
       "#7570a6"
     ]
   },
-  "pmc12648110": {
-    "id": "pmc12648110",
+  "10.1016/j.xgen.2025.100986": {
+    "id": "10.1016/j.xgen.2025.100986",
     "title": "Cell-type-specific dysregulation of gene expression due to Chd8 haploinsufficiency during mouse cortical development",
     "author": "Yim",
     "year": 2025,
@@ -2313,7 +2313,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 720,
     "height": 961,
-    "src": "data/figures/pmc12648110.jpg",
+    "src": "data/figures/10.1016_j.xgen.2025.100986.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12648110.1/gr6.jpg",
     "palette": [
       "#8db5d5",
@@ -2323,8 +2323,8 @@ Object.assign(PAPERS,{
       "#e51a1d"
     ]
   },
-  "pmc7284308": {
-    "id": "pmc7284308",
+  "10.1016/j.stem.2020.05.004": {
+    "id": "10.1016/j.stem.2020.05.004",
     "title": "Human-iPSC-Derived Cardiac Stromal Cells Enhance Maturation in 3D Cardiac Microtissues and Reveal Non-cardiomyocyte Contributions to Heart Disease",
     "author": "Giacomelli",
     "year": 2020,
@@ -2339,7 +2339,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 756,
     "height": 908,
-    "src": "data/figures/pmc7284308.jpg",
+    "src": "data/figures/10.1016_j.stem.2020.05.004.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7284308.1/gr3.jpg",
     "palette": [
       "#b02e26",
@@ -2349,8 +2349,8 @@ Object.assign(PAPERS,{
       "#395196"
     ]
   },
-  "pmc8443274": {
-    "id": "pmc8443274",
+  "10.1016/j.ccell.2021.06.017": {
+    "id": "10.1016/j.ccell.2021.06.017",
     "title": "Single-cell analysis defines a pancreatic fibroblast lineage that supports anti-tumor immunity",
     "author": "Hutton",
     "year": 2021,
@@ -2365,7 +2365,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 725,
     "height": 802,
-    "src": "data/figures/pmc8443274.jpg",
+    "src": "data/figures/10.1016_j.ccell.2021.06.017.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8443274.1/gr6.jpg",
     "palette": [
       "#d08a76",
@@ -2375,8 +2375,8 @@ Object.assign(PAPERS,{
       "#351a67"
     ]
   },
-  "pmc9810341": {
-    "id": "pmc9810341",
+  "10.1016/j.neuron.2021.12.034": {
+    "id": "10.1016/j.neuron.2021.12.034",
     "title": "Epigenomic priming of immune genes implicates oligodendroglia in multiple sclerosis susceptibility",
     "author": "Meijer",
     "year": 2022,
@@ -2391,7 +2391,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 876,
     "height": 1050,
-    "src": "data/figures/pmc9810341.jpg",
+    "src": "data/figures/10.1016_j.neuron.2021.12.034.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9810341.1/nihms-1854707-f0005.jpg",
     "palette": [
       "#f8e7b8",
@@ -2401,8 +2401,8 @@ Object.assign(PAPERS,{
       "#3a1952"
     ]
   },
-  "pmc12302006": {
-    "id": "pmc12302006",
+  "10.1016/j.immuni.2025.05.003": {
+    "id": "10.1016/j.immuni.2025.05.003",
     "title": "A CD4+ T cell-intrinsic complement C5aR2-prostacyclin-IL-1R2 axis orchestrates Th1 cell contraction",
     "author": "Rahman",
     "year": 2025,
@@ -2417,7 +2417,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1991,
     "height": 1883,
-    "src": "data/figures/pmc12302006.jpg",
+    "src": "data/figures/10.1016_j.immuni.2025.05.003.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12302006.1/nihms-2086046-f0007.jpg",
     "palette": [
       "#964e28",
@@ -2427,8 +2427,8 @@ Object.assign(PAPERS,{
       "#f96f70"
     ]
   },
-  "pmc13588789": {
-    "id": "pmc13588789",
+  "10.1038/s41467-026-74959-0": {
+    "id": "10.1038/s41467-026-74959-0",
     "title": "Sensory nerve-derived signaling coordinates oropharyngeal structural organization that supports suckling and vocalization in neonatal mice",
     "author": "Cha",
     "year": 2026,
@@ -2443,7 +2443,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 2017,
-    "src": "data/figures/pmc13588789.webp",
+    "src": "data/figures/10.1038_s41467-026-74959-0.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13588789.1/41467_2026_74959_Fig4_HTML.webp",
     "palette": [
       "#effd4f",
@@ -2453,8 +2453,8 @@ Object.assign(PAPERS,{
       "#f34f50"
     ]
   },
-  "pmc12710707": {
-    "id": "pmc12710707",
+  "10.1126/sciadv.aea2960": {
+    "id": "10.1126/sciadv.aea2960",
     "title": "lncRNA LINC-PINT controls lymphatic function and inflammatory profile in lymphedema",
     "author": "Laugero",
     "year": 2025,
@@ -2469,7 +2469,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 800,
     "height": 973,
-    "src": "data/figures/pmc12710707.jpg",
+    "src": "data/figures/10.1126_sciadv.aea2960.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12710707.1/sciadv.aea2960-f1.jpg",
     "palette": [
       "#fd3837",
@@ -2479,8 +2479,8 @@ Object.assign(PAPERS,{
       "#b291fa"
     ]
   },
-  "pmc13588199": {
-    "id": "pmc13588199",
+  "10.1126/sciadv.aef7756": {
+    "id": "10.1126/sciadv.aef7756",
     "title": "Systems biology framework for the rational design of operational conditions for in vitro/in vivo translation of tissue models",
     "author": "Cadavid",
     "year": 2026,
@@ -2495,7 +2495,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 1599,
     "height": 837,
-    "src": "data/figures/pmc13588199.webp",
+    "src": "data/figures/10.1126_sciadv.aef7756.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13588199.1/sciadv.aef7756-f6.webp",
     "palette": [
       "#ca5c5b",
@@ -2505,8 +2505,8 @@ Object.assign(PAPERS,{
       "#93b1cc"
     ]
   },
-  "pmc13793624": {
-    "id": "pmc13793624",
+  "10.1038/s41467-026-78547-0": {
+    "id": "10.1038/s41467-026-78547-0",
     "title": "Human brain organoids reveal MGE interneuron defects independent of mTOR-hyperactivation in genetic focal epilepsy",
     "author": "Yang",
     "year": 2026,
@@ -2521,7 +2521,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 1634,
-    "src": "data/figures/pmc13793624.webp",
+    "src": "data/figures/10.1038_s41467-026-78547-0.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13793624.1/41467_2026_78547_Fig1_HTML.webp",
     "palette": [
       "#0df310",
@@ -2531,8 +2531,8 @@ Object.assign(PAPERS,{
       "#b10708"
     ]
   },
-  "pmc13457953": {
-    "id": "pmc13457953",
+  "10.1038/s41467-026-74571-2": {
+    "id": "10.1038/s41467-026-74571-2",
     "title": "A pilot translational study of neoadjuvant fulvestrant plus abemaciclib in women with advanced low-grade serous carcinoma",
     "author": "Cobb",
     "year": 2026,
@@ -2547,7 +2547,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 798,
     "height": 929,
-    "src": "data/figures/pmc13457953.jpg",
+    "src": "data/figures/10.1038_s41467-026-74571-2.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13457953.1/41467_2026_74571_Fig6_HTML.jpg",
     "palette": [
       "#f5ea13",
@@ -2557,8 +2557,8 @@ Object.assign(PAPERS,{
       "#ef1c2c"
     ]
   },
-  "pmc13398490": {
-    "id": "pmc13398490",
+  "10.1126/sciadv.aee5316": {
+    "id": "10.1126/sciadv.aee5316",
     "title": "Signaling mechanisms and dynamics governing the myocardial-epicardial fate switch during human cardiogenesis",
     "author": "Zhou",
     "year": 2026,
@@ -2573,7 +2573,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 729,
     "height": 1018,
-    "src": "data/figures/pmc13398490.jpg",
+    "src": "data/figures/10.1126_sciadv.aee5316.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13398490.1/sciadv.aee5316-f4.jpg",
     "palette": [
       "#d99595",
@@ -2587,8 +2587,8 @@ Object.assign(PAPERS,{
 
 // Main-text figures with bulk expression data. Each note identifies the relevant panels.
 Object.assign(PAPERS,{
-  "pmc13818257": {
-    "id": "pmc13818257",
+  "10.1016/j.isci.2026.118280": {
+    "id": "10.1016/j.isci.2026.118280",
     "title": "New molecular insights into tendinopathy reveal different drivers of pathology",
     "author": "Hoffmann",
     "year": 2026,
@@ -2603,7 +2603,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 895,
-    "src": "data/figures/pmc13818257.webp",
+    "src": "data/figures/10.1016_j.isci.2026.118280.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13818257.1/gr4.webp",
     "palette": [
       "#00aa64",
@@ -2613,8 +2613,8 @@ Object.assign(PAPERS,{
       "#4486b3"
     ]
   },
-  "pmc13893719": {
-    "id": "pmc13893719",
+  "10.1038/s41698-026-01703-8": {
+    "id": "10.1038/s41698-026-01703-8",
     "title": "Integrated multi-omics reveals ITGB2 drives the mesenchymal transition in glioblastoma via FAK signaling",
     "author": "Song",
     "year": 2026,
@@ -2629,7 +2629,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 2091,
-    "src": "data/figures/pmc13893719.webp",
+    "src": "data/figures/10.1038_s41698-026-01703-8.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13893719.1/41698_2026_1703_Fig1_HTML.webp",
     "palette": [
       "#6783b0",
@@ -2639,8 +2639,8 @@ Object.assign(PAPERS,{
       "#eee5cf"
     ]
   },
-  "pmc13841537": {
-    "id": "pmc13841537",
+  "10.1016/j.isci.2026.118291": {
+    "id": "10.1016/j.isci.2026.118291",
     "title": "Spatial and single-nucleus transcriptomic analysis of long non-coding RNAs in Alzheimer’s disease",
     "author": "Ng",
     "year": 2026,
@@ -2655,7 +2655,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 1114,
-    "src": "data/figures/pmc13841537.webp",
+    "src": "data/figures/10.1016_j.isci.2026.118291.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13841537.1/gr3.webp",
     "palette": [
       "#0170b9",
@@ -2665,8 +2665,8 @@ Object.assign(PAPERS,{
       "#c4bdeb"
     ]
   },
-  "pmc13848813": {
-    "id": "pmc13848813",
+  "10.1038/s43856-026-01880-4": {
+    "id": "10.1038/s43856-026-01880-4",
     "title": "Integrated transcriptomic and proteomic analysis reveals innate and adaptive immune dynamics in systemic autoinflammatory diseases",
     "author": "van Wijngaarden",
     "year": 2026,
@@ -2681,7 +2681,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 1812,
-    "src": "data/figures/pmc13848813.webp",
+    "src": "data/figures/10.1038_s43856-026-01880-4.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13848813.1/43856_2026_1880_Fig1_HTML.webp",
     "palette": [
       "#f89a9b",
@@ -2691,8 +2691,8 @@ Object.assign(PAPERS,{
       "#4874b0"
     ]
   },
-  "pmc13889730": {
-    "id": "pmc13889730",
+  "10.1038/s43856-026-01887-x": {
+    "id": "10.1038/s43856-026-01887-x",
     "title": "Paired blood-skin transcriptomic profiling during dupilumab treatment of SPINK5-FLG-mutated Netherton syndrome",
     "author": "Bajo-Santos",
     "year": 2026,
@@ -2707,7 +2707,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 2275,
-    "src": "data/figures/pmc13889730.webp",
+    "src": "data/figures/10.1038_s43856-026-01887-x.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889730.1/43856_2026_1887_Fig4_HTML.webp",
     "palette": [
       "#1600ff",
@@ -2721,8 +2721,8 @@ Object.assign(PAPERS,{
 
 // R1 · 2026-12-29
 Object.assign(PAPERS,{
-  "pmid43138045": {
-    "id": "pmid43138045",
+  "10.1016/j.celrep.2026.118447": {
+    "id": "10.1016/j.celrep.2026.118447",
     "title": "Mutant Huntingtin disrupts global DNA methylation in human iPSC-derived cerebral organoids",
     "author": "Pushett",
     "year": 2026,
@@ -2738,7 +2738,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 3218,
     "height": 4151,
-    "src": "data/figures/pmid43138045.jpg",
+    "src": "data/figures/10.1016_j.celrep.2026.118447.jpg",
     "source": "https://ars.els-cdn.com/content/image/1-s2.0-S2211124726015263-gr2_lrg.jpg",
     "palette": [
       "#ee746c",
@@ -2749,8 +2749,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://www.sciencedirect.com/science/article/pii/S2211124726015263#fig2"
   },
-  "pmid43187718": {
-    "id": "pmid43187718",
+  "10.1038/s41564-026-02532-y": {
+    "id": "10.1038/s41564-026-02532-y",
     "title": "Ageing-related gut microbial metabolites alter RNA splicing and chromatin accessibility in the mouse brain",
     "author": "Chakraborty",
     "year": 2026,
@@ -2766,7 +2766,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1640,
     "height": 1750,
-    "src": "data/figures/pmid43187718.png",
+    "src": "data/figures/10.1038_s41564-026-02532-y.png",
     "source": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41564-026-02532-y/MediaObjects/41564_2026_2532_Fig4_HTML.png",
     "palette": [
       "#090684",
@@ -2777,8 +2777,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://www.nature.com/articles/s41564-026-02532-y/figures/4"
   },
-  "pmc13817767": {
-    "id": "pmc13817767",
+  "10.1016/j.isci.2026.118310": {
+    "id": "10.1016/j.isci.2026.118310",
     "title": "Transcriptome derived T cell receptor repertoires reveal compartmental variation and shared CDR3 features",
     "author": "Ntayi",
     "year": 2026,
@@ -2794,7 +2794,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 1779,
-    "src": "data/figures/pmc13817767.webp",
+    "src": "data/figures/10.1016_j.isci.2026.118310.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817767.1/gr1.webp",
     "palette": [
       "#007e7f",
@@ -2805,8 +2805,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13817767/#fig1"
   },
-  "pmc13848867": {
-    "id": "pmc13848867",
+  "10.1038/s41540-026-00820-1": {
+    "id": "10.1038/s41540-026-00820-1",
     "title": "Multi-omics analysis reveals extracellular matrix influences glioma progression via remodeling the immune microenvironment",
     "author": "Fang",
     "year": 2026,
@@ -2822,7 +2822,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 863,
-    "src": "data/figures/pmc13848867.webp",
+    "src": "data/figures/10.1038_s41540-026-00820-1.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13848867.1/41540_2026_820_Fig3_HTML.webp",
     "palette": [
       "#c74540",
@@ -2833,8 +2833,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13848867/#Fig3"
   },
-  "pmc13818946": {
-    "id": "pmc13818946",
+  "10.1016/j.isci.2026.117858": {
+    "id": "10.1016/j.isci.2026.117858",
     "title": "Cross-species RNA sequencing identifies candidate lateralized genes in teleost brains",
     "author": "Takeuchi",
     "year": 2026,
@@ -2850,7 +2850,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 3042,
-    "src": "data/figures/pmc13818946.webp",
+    "src": "data/figures/10.1016_j.isci.2026.117858.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13818946.1/gr2.webp",
     "palette": [
       "#00b0e6",
@@ -2864,8 +2864,8 @@ Object.assign(PAPERS,{
 });
 
 const COMPANIONS = {
-  "pmc13830796": {
-    "id": "pmc13830796",
+  "10.1038/s41540-026-00817-w": {
+    "id": "10.1038/s41540-026-00817-w",
     "title": "Causal genetics prioritizes therapeutic targets and blood signatures in primary biliary cholangitis",
     "author": "Wang",
     "year": 2026,
@@ -2881,7 +2881,7 @@ const COMPANIONS = {
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 2287,
-    "src": "data/figures/pmc13830796.webp",
+    "src": "data/figures/10.1038_s41540-026-00817-w.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13830796.1/41540_2026_817_Fig1_HTML.webp",
     "palette": [
       "#6ccfbe",
@@ -2984,8 +2984,8 @@ const COMPANIONS = {
 
 // R1 · 追加 10 篇，按原图标注 bulk 证据
 Object.assign(PAPERS,{
-  "pmc13855906": {
-    "id": "pmc13855906",
+  "10.1038/s41698-026-01680-y": {
+    "id": "10.1038/s41698-026-01680-y",
     "title": "HIF-associated progression-prone state precedes relapse and nominates STEAP2 as a candidate vulnerability in resected NSCLC",
     "author": "Zhang",
     "year": 2026,
@@ -3001,7 +3001,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 2185,
-    "src": "data/figures/pmc13855906.webp",
+    "src": "data/figures/10.1038_s41698-026-01680-y.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855906.1/41698_2026_1680_Fig3_HTML.webp",
     "palette": [
       "#f36c73",
@@ -3012,8 +3012,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13855906/#Fig3"
   },
-  "pmc13882068": {
-    "id": "pmc13882068",
+  "10.1038/s43856-026-01879-x": {
+    "id": "10.1038/s43856-026-01879-x",
     "title": "Multi-omic profiling reveals antibody-drug conjugate targetability in ovarian cancer",
     "author": "Pöllänen",
     "year": 2026,
@@ -3029,7 +3029,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 1142,
-    "src": "data/figures/pmc13882068.webp",
+    "src": "data/figures/10.1038_s43856-026-01879-x.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882068.1/43856_2026_1879_Fig2_HTML.webp",
     "palette": [
       "#f08180",
@@ -3040,8 +3040,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13882068/#Fig2"
   },
-  "pmc13855890": {
-    "id": "pmc13855890",
+  "10.1038/s42003-026-11333-2": {
+    "id": "10.1038/s42003-026-11333-2",
     "title": "Patient iPSC-derived proximal tubule-on-a-chip model captures flow-responsive epithelial phenotypes associated with ADPKD",
     "author": "Ma",
     "year": 2026,
@@ -3057,7 +3057,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 1185,
-    "src": "data/figures/pmc13855890.webp",
+    "src": "data/figures/10.1038_s42003-026-11333-2.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855890.1/42003_2026_11333_Fig6_HTML.webp",
     "palette": [
       "#4981b0",
@@ -3068,8 +3068,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13855890/#Fig6"
   },
-  "pmc13874436": {
-    "id": "pmc13874436",
+  "10.1038/s41698-026-01672-y": {
+    "id": "10.1038/s41698-026-01672-y",
     "title": "Intra-tumoral epigenetic heterogeneity and aberrant molecular clocks in hepatocellular carcinoma",
     "author": "Restrepo",
     "year": 2026,
@@ -3085,7 +3085,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 1015,
-    "src": "data/figures/pmc13874436.webp",
+    "src": "data/figures/10.1038_s41698-026-01672-y.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874436.1/41698_2026_1672_Fig3_HTML.webp",
     "palette": [
       "#25b9d9",
@@ -3096,8 +3096,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13874436/#Fig3"
   },
-  "pmc13820704": {
-    "id": "pmc13820704",
+  "10.1038/s41467-026-79439-z": {
+    "id": "10.1038/s41467-026-79439-z",
     "title": "Pericytes modulate brain vascular integrity in social stress in mice and human depression",
     "author": "Dion-Albert",
     "year": 2026,
@@ -3113,7 +3113,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 2160,
-    "src": "data/figures/pmc13820704.webp",
+    "src": "data/figures/10.1038_s41467-026-79439-z.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13820704.1/41467_2026_79439_Fig7_HTML.webp",
     "palette": [
       "#f9bc7e",
@@ -3124,8 +3124,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13820704/#Fig7"
   },
-  "pmc13832515": {
-    "id": "pmc13832515",
+  "10.1016/j.isci.2026.118286": {
+    "id": "10.1016/j.isci.2026.118286",
     "title": "The transcriptomic analysis demonstrates the expression characteristics of long noncoding RNAs in various skin diseases",
     "author": "Liu",
     "year": 2026,
@@ -3141,7 +3141,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 1964,
-    "src": "data/figures/pmc13832515.webp",
+    "src": "data/figures/10.1016_j.isci.2026.118286.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832515.1/gr2.webp",
     "palette": [
       "#97c4c5",
@@ -3152,8 +3152,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13832515/#fig2"
   },
-  "pmc13834705": {
-    "id": "pmc13834705",
+  "10.1016/j.isci.2026.118307": {
+    "id": "10.1016/j.isci.2026.118307",
     "title": "Transient IL-4 stimulation durably activates an alternative macrophage program and modulates the inflammatory response",
     "author": "Sayed Issa",
     "year": 2026,
@@ -3169,7 +3169,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1600,
     "height": 2054,
-    "src": "data/figures/pmc13834705.webp",
+    "src": "data/figures/10.1016_j.isci.2026.118307.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13834705.1/gr5.webp",
     "palette": [
       "#c03c2d",
@@ -3180,8 +3180,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834705/#fig5"
   },
-  "pmc13814807": {
-    "id": "pmc13814807",
+  "10.1038/s41598-026-68270-7": {
+    "id": "10.1038/s41598-026-68270-7",
     "title": "Beyond binary: mapping the evolution of melanoma across a discrete gradient of acquired chemoresistance",
     "author": "Wang",
     "year": 2026,
@@ -3197,7 +3197,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 1558,
-    "src": "data/figures/pmc13814807.webp",
+    "src": "data/figures/10.1038_s41598-026-68270-7.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814807.1/41598_2026_68270_Fig4_HTML.webp",
     "palette": [
       "#ff6247",
@@ -3208,8 +3208,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814807/#Fig4"
   },
-  "pmc13869781": {
-    "id": "pmc13869781",
+  "10.1038/s41467-026-80155-x": {
+    "id": "10.1038/s41467-026-80155-x",
     "title": "Estrogen receptor α modulates T cell-mediated alloimmune responses in murine cardiac transplantation",
     "author": "Xiao",
     "year": 2026,
@@ -3225,7 +3225,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 1599,
     "height": 1122,
-    "src": "data/figures/pmc13869781.webp",
+    "src": "data/figures/10.1038_s41467-026-80155-x.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869781.1/41467_2026_80155_Fig7_HTML.webp",
     "palette": [
       "#6adaf4",
@@ -3236,8 +3236,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13869781/#Fig7"
   },
-  "pmc13808878": {
-    "id": "pmc13808878",
+  "10.1038/s41598-026-76299-x": {
+    "id": "10.1038/s41598-026-76299-x",
     "title": "Microplastics inhibit macrophage bioenergetics impairing homeostatic function and immune responsiveness",
     "author": "Dhupar",
     "year": 2026,
@@ -3253,7 +3253,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1386,
     "height": 2363,
-    "src": "data/figures/pmc13808878.webp",
+    "src": "data/figures/10.1038_s41598-026-76299-x.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13808878.1/41598_2026_76299_Fig5_HTML.webp",
     "palette": [
       "#d89ca3",
@@ -3268,8 +3268,8 @@ Object.assign(PAPERS,{
 
 // R2 · 15 篇，保留原图与逐步解读的面板对应关系
 Object.assign(PAPERS,{
-  "pmc11252308": {
-    "id": "pmc11252308",
+  "10.1038/s41467-024-47000-5": {
+    "id": "10.1038/s41467-024-47000-5",
     "title": "Immunomic longitudinal profiling of the NeoPembrOv trial identifies drivers of immunoresistance in high-grade ovarian carcinoma",
     "author": "Le Saux",
     "year": 2024,
@@ -3285,7 +3285,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 647,
     "height": 993,
-    "src": "data/figures/pmc11252308.jpg",
+    "src": "data/figures/10.1038_s41467-024-47000-5.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11252308.1/41467_2024_47000_Fig1_HTML.jpg",
     "palette": [
       "#b6aad2",
@@ -3296,8 +3296,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11252308/#Fig1"
   },
-  "pmc8326195": {
-    "id": "pmc8326195",
+  "10.1016/j.isci.2021.102831": {
+    "id": "10.1016/j.isci.2021.102831",
     "title": "Network analysis identifies DAPK3 as a potential biomarker for lymphatic invasion and colon adenocarcinoma prognosis",
     "author": "Chen",
     "year": 2021,
@@ -3313,7 +3313,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 736,
     "height": 1291,
-    "src": "data/figures/pmc8326195.jpg",
+    "src": "data/figures/10.1016_j.isci.2021.102831.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8326195.1/gr4.jpg",
     "palette": [
       "#eecaca",
@@ -3324,8 +3324,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8326195/#fig4"
   },
-  "pmc13573676": {
-    "id": "pmc13573676",
+  "10.1016/j.isci.2026.117408": {
+    "id": "10.1016/j.isci.2026.117408",
     "title": "Uninflamed colonic tissue harbors humoral activity linked to anti-TNF therapy non-response in ulcerative colitis",
     "author": "Walaas",
     "year": 2026,
@@ -3341,7 +3341,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 1600,
     "height": 1910,
-    "src": "data/figures/pmc13573676.webp",
+    "src": "data/figures/10.1016_j.isci.2026.117408.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13573676.1/gr5.webp",
     "palette": [
       "#a7d055",
@@ -3352,8 +3352,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13573676/#fig5"
   },
-  "pmc10545679": {
-    "id": "pmc10545679",
+  "10.1038/s41467-023-41857-8": {
+    "id": "10.1038/s41467-023-41857-8",
     "title": "Multifaceted analysis of cross-tissue transcriptomes reveals phenotype–endotype associations in atopic dermatitis",
     "author": "Sekita",
     "year": 2023,
@@ -3369,7 +3369,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 726,
     "height": 1020,
-    "src": "data/figures/pmc10545679.jpg",
+    "src": "data/figures/10.1038_s41467-023-41857-8.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10545679.1/41467_2023_41857_Fig8_HTML.jpg",
     "palette": [
       "#bdd7ee",
@@ -3380,8 +3380,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545679/#Fig8"
   },
-  "pmc6978526": {
-    "id": "pmc6978526",
+  "10.1038/s41467-019-14266-z": {
+    "id": "10.1038/s41467-019-14266-z",
     "title": "Dissecting transcriptomic signatures of neuronal differentiation and maturation using iPSCs",
     "author": "Burke",
     "year": 2020,
@@ -3397,7 +3397,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 799,
     "height": 341,
-    "src": "data/figures/pmc6978526.jpg",
+    "src": "data/figures/10.1038_s41467-019-14266-z.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6978526.1/41467_2019_14266_Fig2_HTML.jpg",
     "palette": [
       "#fcfaca",
@@ -3408,8 +3408,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6978526/#Fig2"
   },
-  "pmc12513425": {
-    "id": "pmc12513425",
+  "10.1126/sciadv.ads2905": {
+    "id": "10.1126/sciadv.ads2905",
     "title": "Functional recovery of islet β cells in human type 2 diabetes: Transcriptome signatures unveil therapeutic approaches",
     "author": "Suleiman",
     "year": 2025,
@@ -3425,7 +3425,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 800,
     "height": 384,
-    "src": "data/figures/pmc12513425.jpg",
+    "src": "data/figures/10.1126_sciadv.ads2905.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12513425.1/sciadv.ads2905-f3.jpg",
     "palette": [
       "#a1cfb3",
@@ -3436,8 +3436,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12513425/#F3"
   },
-  "pmc12223067": {
-    "id": "pmc12223067",
+  "10.1038/s41467-025-60987-9": {
+    "id": "10.1038/s41467-025-60987-9",
     "title": "Deep molecular profiling of synovial biopsies in the STRAP trial identifies signatures predictive of treatment response to biologic therapies in rheumatoid arthritis",
     "author": "Lewis",
     "year": 2025,
@@ -3453,7 +3453,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 797,
     "height": 827,
-    "src": "data/figures/pmc12223067.jpg",
+    "src": "data/figures/10.1038_s41467-025-60987-9.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12223067.1/41467_2025_60987_Fig1_HTML.jpg",
     "palette": [
       "#0000fc",
@@ -3464,8 +3464,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12223067/#Fig1"
   },
-  "pmc12756580": {
-    "id": "pmc12756580",
+  "10.1016/j.isci.2025.114119": {
+    "id": "10.1016/j.isci.2025.114119",
     "title": "Splicing across adipocyte differentiation is highly dynamic and impacted by the metabolic phenotype",
     "author": "Farris",
     "year": 2025,
@@ -3481,7 +3481,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 748,
     "height": 633,
-    "src": "data/figures/pmc12756580.jpg",
+    "src": "data/figures/10.1016_j.isci.2025.114119.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12756580.1/gr1.jpg",
     "palette": [
       "#c500c1",
@@ -3492,8 +3492,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12756580/#fig1"
   },
-  "pmc13826996": {
-    "id": "pmc13826996",
+  "10.1126/sciadv.aeg6821": {
+    "id": "10.1126/sciadv.aeg6821",
     "title": "CXCL14 orchestrates astrocyte-microglia cross-talk to promote amyloid plaque clearance in Alzheimer’s disease",
     "author": "Pathoulas",
     "year": 2026,
@@ -3509,7 +3509,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 1600,
     "height": 1682,
-    "src": "data/figures/pmc13826996.webp",
+    "src": "data/figures/10.1126_sciadv.aeg6821.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13826996.1/sciadv.aeg6821-f4.webp",
     "palette": [
       "#f8f70f",
@@ -3520,8 +3520,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13826996/#F4"
   },
-  "pmc13882990": {
-    "id": "pmc13882990",
+  "10.1016/j.isci.2026.118455": {
+    "id": "10.1016/j.isci.2026.118455",
     "title": "iPS-MSC-derived small extracellular vesicles suppress inflammation in acute liver failure through miR-181d-5p",
     "author": "Shi",
     "year": 2026,
@@ -3537,7 +3537,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 1600,
     "height": 2197,
-    "src": "data/figures/pmc13882990.webp",
+    "src": "data/figures/10.1016_j.isci.2026.118455.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882990.1/gr3.webp",
     "palette": [
       "#6c9ed4",
@@ -3548,8 +3548,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13882990/#fig3"
   },
-  "pmc13039344": {
-    "id": "pmc13039344",
+  "10.1038/s42003-026-09818-1": {
+    "id": "10.1038/s42003-026-09818-1",
     "title": "NAD+ controls circadian rhythmicity during cardiac aging",
     "author": "Carpenter",
     "year": 2026,
@@ -3565,7 +3565,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 682,
     "height": 745,
-    "src": "data/figures/pmc13039344.jpg",
+    "src": "data/figures/10.1038_s42003-026-09818-1.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13039344.1/42003_2026_9818_Fig3_HTML.jpg",
     "palette": [
       "#fedf22",
@@ -3576,8 +3576,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13039344/#Fig3"
   },
-  "pmc9065075": {
-    "id": "pmc9065075",
+  "10.1038/s42003-022-03339-3": {
+    "id": "10.1038/s42003-022-03339-3",
     "title": "Dietary intervention improves health metrics and life expectancy of the genetically obese Titan mouse",
     "author": "Müller-Eigner",
     "year": 2022,
@@ -3593,7 +3593,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 796,
     "height": 642,
-    "src": "data/figures/pmc9065075.jpg",
+    "src": "data/figures/10.1038_s42003-022-03339-3.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9065075.1/42003_2022_3339_Fig5_HTML.jpg",
     "palette": [
       "#f28119",
@@ -3604,8 +3604,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9065075/#Fig5"
   },
-  "pmc7968847": {
-    "id": "pmc7968847",
+  "10.1126/sciadv.abf2283": {
+    "id": "10.1126/sciadv.abf2283",
     "title": "Breast cancer–secreted factors perturb murine bone growth in regions prone to metastasis",
     "author": "Chiou",
     "year": 2021,
@@ -3621,7 +3621,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 306,
     "height": 440,
-    "src": "data/figures/pmc7968847.jpg",
+    "src": "data/figures/10.1126_sciadv.abf2283.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7968847.1/abf2283-F1.jpg",
     "palette": [
       "#c0899e",
@@ -3632,8 +3632,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7968847/#F1"
   },
-  "pmc12396305": {
-    "id": "pmc12396305",
+  "10.1016/j.isci.2025.113272": {
+    "id": "10.1016/j.isci.2025.113272",
     "title": "Gene expression dynamics before and after zygotic gene activation in Drosophila early embryogenesis",
     "author": "Na",
     "year": 2025,
@@ -3649,7 +3649,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 728,
     "height": 857,
-    "src": "data/figures/pmc12396305.jpg",
+    "src": "data/figures/10.1016_j.isci.2025.113272.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12396305.1/gr2.jpg",
     "palette": [
       "#dfbd9a",
@@ -3660,8 +3660,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12396305/#fig2"
   },
-  "pmc11063075": {
-    "id": "pmc11063075",
+  "10.1038/s41467-024-45966-w": {
+    "id": "10.1038/s41467-024-45966-w",
     "title": "The impact of exercise on gene regulation in association with complex trait genetics",
     "author": "Vetr",
     "year": 2024,
@@ -3677,7 +3677,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 800,
     "height": 654,
-    "src": "data/figures/pmc11063075.jpg",
+    "src": "data/figures/10.1038_s41467-024-45966-w.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11063075.1/41467_2024_45966_Fig1_HTML.jpg",
     "palette": [
       "#025939",
@@ -3692,8 +3692,8 @@ Object.assign(PAPERS,{
 
 // R3 · 15 篇，保留原图与逐步解读的面板对应关系
 Object.assign(PAPERS,{
-  "pmc12765840": {
-    "id": "pmc12765840",
+  "10.1016/j.xcrm.2025.102461": {
+    "id": "10.1016/j.xcrm.2025.102461",
     "title": "Precision prediction of venetoclax-azacitidine treatment efficacy in acute myeloid leukemia via integrative drug screening and machine learning",
     "author": "Jin",
     "year": 2025,
@@ -3709,7 +3709,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 748,
     "height": 581,
-    "src": "data/figures/pmc12765840.jpg",
+    "src": "data/figures/10.1016_j.xcrm.2025.102461.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12765840.1/gr4.jpg",
     "palette": [
       "#92c197",
@@ -3720,8 +3720,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12765840/#fig4"
   },
-  "pmc8111681": {
-    "id": "pmc8111681",
+  "10.1016/j.isci.2021.102451": {
+    "id": "10.1016/j.isci.2021.102451",
     "title": "A network approach reveals driver genes associated with survival of patients with triple-negative breast cancer",
     "author": "Dill",
     "year": 2021,
@@ -3737,7 +3737,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 726,
     "height": 812,
-    "src": "data/figures/pmc8111681.jpg",
+    "src": "data/figures/10.1016_j.isci.2021.102451.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8111681.1/gr6.jpg",
     "palette": [
       "#cb181b",
@@ -3748,8 +3748,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8111681/#fig6"
   },
-  "pmc11648249": {
-    "id": "pmc11648249",
+  "10.1016/j.isci.2024.111423": {
+    "id": "10.1016/j.isci.2024.111423",
     "title": "Integrated proteomic and transcriptomic landscape of human placenta in small for gestational age infants",
     "author": "Jin",
     "year": 2024,
@@ -3765,7 +3765,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 741,
     "height": 570,
-    "src": "data/figures/pmc11648249.jpg",
+    "src": "data/figures/10.1016_j.isci.2024.111423.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11648249.1/gr2.jpg",
     "palette": [
       "#3fe0d0",
@@ -3776,8 +3776,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11648249/#fig2"
   },
-  "pmc13486859": {
-    "id": "pmc13486859",
+  "10.1016/j.isci.2026.117038": {
+    "id": "10.1016/j.isci.2026.117038",
     "title": "Multi-region brain transcriptomes uncover two subtypes of aging individuals with differences in Alzheimer risk and the impact of APOEε4",
     "author": "Lee",
     "year": 2026,
@@ -3793,7 +3793,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 689,
     "height": 1185,
-    "src": "data/figures/pmc13486859.jpg",
+    "src": "data/figures/10.1016_j.isci.2026.117038.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13486859.1/gr2.jpg",
     "palette": [
       "#fffece",
@@ -3804,8 +3804,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13486859/#fig2"
   },
-  "pmc12727815": {
-    "id": "pmc12727815",
+  "10.1038/s41467-025-66366-8": {
+    "id": "10.1038/s41467-025-66366-8",
     "title": "Cardiometabolic and molecular adaptations to 6-month intermittent fasting in middle-aged men and women with overweight: secondary outcomes of a randomized controlled trial",
     "author": "Barve",
     "year": 2025,
@@ -3821,7 +3821,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 700,
     "height": 719,
-    "src": "data/figures/pmc12727815.jpg",
+    "src": "data/figures/10.1038_s41467-025-66366-8.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12727815.1/41467_2025_66366_Fig3_HTML.jpg",
     "palette": [
       "#054e92",
@@ -3832,8 +3832,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12727815/#Fig3"
   },
-  "pmc12375241": {
-    "id": "pmc12375241",
+  "10.1016/j.isci.2025.112804": {
+    "id": "10.1016/j.isci.2025.112804",
     "title": "Blood immunomap for prediction of responses to anti-PD-1 immunotherapy in metastatic non-small cell lung cancer",
     "author": "Semitekolou",
     "year": 2025,
@@ -3849,7 +3849,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 748,
     "height": 741,
-    "src": "data/figures/pmc12375241.jpg",
+    "src": "data/figures/10.1016_j.isci.2025.112804.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12375241.1/gr6.jpg",
     "palette": [
       "#f8fbce",
@@ -3860,8 +3860,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12375241/#fig6"
   },
-  "pmc8357784": {
-    "id": "pmc8357784",
+  "10.1038/s41467-021-24981-1": {
+    "id": "10.1038/s41467-021-24981-1",
     "title": "Downregulation of exhausted cytotoxic T cells in gene expression networks of multisystem inflammatory syndrome in children",
     "author": "Beckmann",
     "year": 2021,
@@ -3877,7 +3877,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 796,
     "height": 554,
-    "src": "data/figures/pmc8357784.jpg",
+    "src": "data/figures/10.1038_s41467-021-24981-1.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8357784.1/41467_2021_24981_Fig3_HTML.jpg",
     "palette": [
       "#377db8",
@@ -3888,8 +3888,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8357784/#Fig3"
   },
-  "pmc8060402": {
-    "id": "pmc8060402",
+  "10.1038/s42003-021-02000-9": {
+    "id": "10.1038/s42003-021-02000-9",
     "title": "Transcriptomic analysis of immune cells in a multi-ethnic cohort of systemic lupus erythematosus patients identifies ethnicity- and disease-specific expression signatures",
     "author": "Andreoletti",
     "year": 2021,
@@ -3905,7 +3905,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 702,
     "height": 996,
-    "src": "data/figures/pmc8060402.jpg",
+    "src": "data/figures/10.1038_s42003-021-02000-9.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8060402.1/42003_2021_2000_Fig4_HTML.jpg",
     "palette": [
       "#67111e",
@@ -3916,8 +3916,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8060402/#Fig4"
   },
-  "pmc6598981": {
-    "id": "pmc6598981",
+  "10.1038/s41467-019-10769-x": {
+    "id": "10.1038/s41467-019-10769-x",
     "title": "Conserved transcriptomic profile between mouse and human colitis allows unsupervised patient stratification",
     "author": "Czarnewski",
     "year": 2019,
@@ -3933,7 +3933,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 788,
     "height": 316,
-    "src": "data/figures/pmc6598981.jpg",
+    "src": "data/figures/10.1038_s41467-019-10769-x.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6598981.1/41467_2019_10769_Fig2_HTML.jpg",
     "palette": [
       "#8ce0bf",
@@ -3944,8 +3944,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6598981/#Fig2"
   },
-  "pmc12663429": {
-    "id": "pmc12663429",
+  "10.1038/s41467-025-66504-2": {
+    "id": "10.1038/s41467-025-66504-2",
     "title": "Elevated synaptic PKA activity and abnormal striatal dopamine signaling in Akap11 mutant mice, a genetic model of schizophrenia and bipolar disorder",
     "author": "Song",
     "year": 2025,
@@ -3961,7 +3961,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 800,
     "height": 758,
-    "src": "data/figures/pmc12663429.jpg",
+    "src": "data/figures/10.1038_s41467-025-66504-2.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12663429.1/41467_2025_66504_Fig6_HTML.jpg",
     "palette": [
       "#008b8a",
@@ -3972,8 +3972,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12663429/#Fig6"
   },
-  "pmc12857411": {
-    "id": "pmc12857411",
+  "10.1016/j.isci.2026.114639": {
+    "id": "10.1016/j.isci.2026.114639",
     "title": "Thrombospondin 1 aggravates cardiac remodeling in heart failure with preserved ejection fraction by inhibiting mitophagy",
     "author": "Bu",
     "year": 2026,
@@ -3989,7 +3989,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 749,
     "height": 918,
-    "src": "data/figures/pmc12857411.jpg",
+    "src": "data/figures/10.1016_j.isci.2026.114639.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12857411.1/gr2.jpg",
     "palette": [
       "#ccccfe",
@@ -4000,8 +4000,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857411/#fig2"
   },
-  "pmc7411074": {
-    "id": "pmc7411074",
+  "10.1038/s41467-020-17704-5": {
+    "id": "10.1038/s41467-020-17704-5",
     "title": "Immune phenotyping of diverse syngeneic murine brain tumors identifies immunologically distinct types",
     "author": "Khalsa",
     "year": 2020,
@@ -4017,7 +4017,7 @@ Object.assign(PAPERS,{
     "lic": "by",
     "width": 672,
     "height": 975,
-    "src": "data/figures/pmc7411074.jpg",
+    "src": "data/figures/10.1038_s41467-020-17704-5.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7411074.1/41467_2020_17704_Fig1_HTML.jpg",
     "palette": [
       "#ffbda7",
@@ -4028,8 +4028,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7411074/#Fig1"
   },
-  "pmc12800341": {
-    "id": "pmc12800341",
+  "10.1038/s41467-025-67134-4": {
+    "id": "10.1038/s41467-025-67134-4",
     "title": "Partial restoration of mitochondrial dysfunction by AAV-Ant1 protects from dilated cardiomyopathy in Ant1-/- plus mtDNA mutant mice",
     "author": "Angelin",
     "year": 2025,
@@ -4045,7 +4045,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc-nd",
     "width": 774,
     "height": 1000,
-    "src": "data/figures/pmc12800341.jpg",
+    "src": "data/figures/10.1038_s41467-025-67134-4.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12800341.1/41467_2025_67134_Fig5_HTML.jpg",
     "palette": [
       "#fea500",
@@ -4056,8 +4056,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12800341/#Fig5"
   },
-  "pmc13883538": {
-    "id": "pmc13883538",
+  "10.1016/j.isci.2026.118396": {
+    "id": "10.1016/j.isci.2026.118396",
     "title": "Sexual dimorphisms in the hearing systems of Malaya genurostris mosquitoes",
     "author": "Lee",
     "year": 2026,
@@ -4073,7 +4073,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 1600,
     "height": 2373,
-    "src": "data/figures/pmc13883538.webp",
+    "src": "data/figures/10.1016_j.isci.2026.118396.webp",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13883538.1/gr4.webp",
     "palette": [
       "#f8921c",
@@ -4084,8 +4084,8 @@ Object.assign(PAPERS,{
     ],
     "caption": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13883538/#fig4"
   },
-  "pmc12828385": {
-    "id": "pmc12828385",
+  "10.1016/j.isci.2025.114542": {
+    "id": "10.1016/j.isci.2025.114542",
     "title": "Comparative transcriptomic analysis of embryonic stem cells across mammalian species",
     "author": "Fang",
     "year": 2025,
@@ -4101,7 +4101,7 @@ Object.assign(PAPERS,{
     "lic": "by-nc",
     "width": 738,
     "height": 804,
-    "src": "data/figures/pmc12828385.jpg",
+    "src": "data/figures/10.1016_j.isci.2025.114542.jpg",
     "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12828385.1/gr4.jpg",
     "palette": [
       "#d6ebfe",

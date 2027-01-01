@@ -47,12 +47,12 @@ export function buildReadme({records,stories,pairs,plans,examples,sketch,steps,s
   const main=rows.filter(flagship).length;
   return `| ${name} | ${journalCount(rows)} | ${main} | ${rows.length-main} | ${rows.length} |`;
  };
- const families=[['Cell','Cell Press（含 iScience）'],['Nature','Nature Portfolio'],['Science','Science 系列']];
+ const families=['Cell','Nature','Science'];
  const stats=[
   `论文发表于 ${Math.min(...years)}–${Math.max(...years)} 年，每篇选一张正文组图，共整理出 **${steps} 步面板解读**。\n`,
   '| 出版系列 | 期刊数 | 正刊组图 | 系列期刊组图 | 合计 |',
   '| :--- | ---: | ---: | ---: | ---: |',
-  ...families.map(([key,name])=>summary(name,all.filter(r=>family(r)===key))),
+  ...families.map(key=>summary(key+' 系列',all.filter(r=>family(r)===key))),
   summary('**合计**',all)
  ].join('\n');
  const badge=(label,value,color,href)=>`[![${label} ${value}](https://img.shields.io/badge/${label}-${value}-${color})](${href})`;
@@ -96,7 +96,7 @@ export function buildReadme({records,stories,pairs,plans,examples,sketch,steps,s
 
 Each row links to the gallery entry, article DOI, original figure legend and article license. Figures are unmodified. Check the caption for separate third-party credits and terms.
 
-${entries}\n## 扩展对照\n\n[Wang 等，Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13830796/#Fig1) · [组图解读](${indexSite}#fig-pmc13830796) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · 人肝表达芯片与小鼠单细胞，不计入 bulk RNA-seq。\n`;
+${entries}\n## 扩展对照\n\n[Wang 等，Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13830796/#Fig1) · [组图解读](${indexSite}#fig-10.1038/s41540-026-00817-w) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · 人肝表达芯片与小鼠单细胞，不计入 bulk RNA-seq。\n`;
  writeFileSync('src/assets/banner.svg',banner(plans.find(p=>p.id==='pathway'),sketch));
  writeFileSync('docs/figures.md',sources);
  writeFileSync('README.md',intro);

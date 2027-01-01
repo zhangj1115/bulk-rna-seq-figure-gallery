@@ -10,10 +10,12 @@ import {buildReadme} from './build-readme.mjs';
 process.chdir(dirname(dirname(fileURLToPath(import.meta.url))));
 const read=f=>readFileSync(f,'utf8');
 const releases=parseReleases(read('CHANGELOG.md'));
-const original=read('index.html');
+const original=read('bulk.html');
 const files=Array.from(original.matchAll(/<script defer src="((?:data|src)\/[\w/-]+\.js)(?:\?v=[\d.]+)?"><\/script>/g),m=>m[1]);
 assert.equal(files.pop(),'src/js/gallery.js','入口脚本须在数据和功能脚本之后加载');
-const dataset=files.map(read).join('\n');
+const coreFile='src/js/gallery-core.js';
+assert.ok(files.includes(coreFile),'画廊缺少共享脚本');
+const dataset=files.filter(f=>f!==coreFile).map(read).join('\n');
 const [records,stories,pairs,areas,plans,examples,sketch,trimNotes,companions,studies,facets]=runInNewContext(dataset+';[PAPERS,STORIES,PAIRS,REGIONS,PLANS,PLAN_CASES,panelSketch,PLAN_TRIM,COMPANIONS,STUDIES,STUDY_FACETS]');
 const all=Object.values(records);
 const figures=[...all,...Object.values(companions)];
@@ -26,6 +28,11 @@ for(const [id,study] of Object.entries(studies)){
  assert.ok(designs.every(d=>facets.design.includes(d))&&new Set(designs).size===designs.length,id+' 设计标签');
 }
 for(const attr of ['doi','src','id','source'])assert.equal(new Set(figures.map(x=>x[attr])).size,figures.length,attr);
+for(const [key,paper] of Object.entries({...records,...companions})){
+ assert.equal(key,paper.doi.toLowerCase(),'文献索引键须为 DOI');
+ assert.equal(paper.id,key);
+ assert.equal(paper.src.slice(0,paper.src.lastIndexOf('.')),'data/figures/'+key.replace('/','_'));
+}
 const pmcs=figures.map(x=>x.pmc).filter(Boolean);
 assert.equal(new Set(pmcs).size,pmcs.length);
 for(const attr of ['q','id','finding','lesson','limit'])assert.equal(new Set(stories.map(x=>x[attr])).size,stories.length,attr);
@@ -38,7 +45,7 @@ for(const x of figures){
   assert.match(x.pmid,/^\d+$/);
   assert.match(x.caption,/^https:\/\//);
  }
- if(x.lic==='pending'||x.reviewPending)assert.ok(read('index.html').includes('release preview-note'),x.id+' 请在正式发布前核对'+(x.reviewPending||'图片许可'));
+ if(x.lic==='pending'||x.reviewPending)assert.ok(read('bulk.html').includes('release preview-note'),x.id+' 请在正式发布前核对'+(x.reviewPending||'图片许可'));
  const ext=x.src.split('.').pop(),bytes=readFileSync(x.src);
  hashes.add(createHash('sha256').update(bytes).digest('hex'));
  plates[x.id]=['image/'+(ext==='jpg'?'jpeg':ext),bytes.toString('base64')];
@@ -84,17 +91,18 @@ function unpackImages(data){
  }
 }
 const embedded='('+unpackImages.toString()+')('+JSON.stringify(plates)+');';
-const scripts=[dataset,embedded,read('src/js/gallery.js')].join('\n');
+const scripts=[dataset,embedded,read(coreFile),read('src/js/gallery.js')].join('\n');
 new Script(scripts);
 assert.ok(!/<\/script/i.test(scripts));
 const page=applyReleases(original,releases);
-const html=page.replace(/<link rel="stylesheet" href="(src\/css\/(?:gallery|templates|studio))\.css(?:\?v=[\d.]+)?">/g,(_,name)=>'<style>'+read(name+'.css')+'</style>').replace(/<script defer[^>]+><\/script>/g,'').replace('</body>',()=>'<script>\n'+scripts+'\n</script></body>');
+// The standalone Bulk file doesn't require the portal files.
+const html=page.replace(/<nav class="omics-nav"[\s\S]*?<\/nav>/,'').replace(/<link rel="stylesheet" href="(src\/css\/(?:gallery|templates|studio))\.css(?:\?v=[\d.]+)?">/g,(_,name)=>'<style>'+read(name+'.css')+'</style>').replace(/<script defer[^>]+><\/script>/g,'').replace('</body>',()=>'<script>\n'+scripts+'\n</script></body>');
 assert.ok(!/<link rel="stylesheet"|<script defer/.test(html),'离线资源未完整嵌入');
-if(page!==original)writeFileSync('index.html',page);
+if(page!==original)writeFileSync('bulk.html',page);
 const preview=page.match(/class="release preview-note"><h3>(v[0-9.]+)</);
 const suffix=preview?'-'+preview[1]+'-预览':'';
 const folder='output/releases/'+(preview?.[1]||releases[0].tag);
 mkdirSync(folder,{recursive:true});
 writeFileSync(folder+'/Bulk-RNA-seq-组图指南'+suffix+'.html',html);
 const site=html.match(/<link rel="canonical" href="(https:[^"]+)">/)[1];
-buildReadme({records,stories,pairs,plans,examples,sketch,steps,site,preview:!!preview,tag:releases[0].tag});
+if(!preview)buildReadme({records,stories,pairs,plans,examples,sketch,steps,site,preview:!!preview,tag:releases[0].tag});

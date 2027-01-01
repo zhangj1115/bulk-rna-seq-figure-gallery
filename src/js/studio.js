@@ -11,16 +11,19 @@ function applyPreset(i){
  const [,design,,data]=FIGURE_PRESETS[i];
  Object.assign(figureState,{preset:i,review:'main',placement:{},design,goal:'',evidence:data.split(' '),expanded:false});
 }
-function startStudio(){
+// A gallery may supply its own design exercise and use the same editing tools.
+let studioAdapter=null;
+function startStudio(adapter=null){
+ studioAdapter=adapter;
  const preview=document.querySelector('.preview-note');
  if(preview){
   $('versionTag').textContent=preview.querySelector('h3').firstChild.textContent+' 预览';
   $('versionDialog').querySelector('.release:not(.preview-note) small').textContent='已发布'
  }
- applyPreset(0);
+ if(!adapter)applyPreset(0);
  restoreFigures();
  window.addEventListener('storage',e=>{
-  if(e.key!=='rnaseq.gallery.'+figureStorageKey||!figureState.stored)return;
+  if(e.key!==galleryKey(figureStorageKey)||!figureState.stored)return;
   if(!restoreFigures())return;
   if(mode==='studio'){
    if($('studioDialog').open)$('studioDialog').close();
@@ -28,7 +31,7 @@ function startStudio(){
    renderStudio();toast('已同步另一个标签页中的方案')
   }
  });
- setupDesignFilters();
+ if(adapter)adapter.setup();else setupDesignFilters();
  const host=$('studioPage');
  host.addEventListener('click',studioClick);
  $('studioDialog').addEventListener('click',studioClick);
@@ -54,15 +57,18 @@ function showStudio(view,push=true){
  if(push)$(view==='design'?'designBtn':'studioHeading').focus({preventScroll:true});
 }
 function renderStudio(){
+ if(studioAdapter&&mode==='design')return studioAdapter.design();
  $('studioPage').classList.toggle('design-page',mode==='design');
  $('studioPage').innerHTML=mode==='design'?'<div id="proposal"></div><aside id="proposalRefs" aria-label="参考组图"></aside>':workbenchView();
  if(mode==='design')paintRecommendation();
 }
 function studioReferences(){
+ if(studioAdapter)return studioAdapter.cases();
  const id=mode==='design'?recommendFigure(figureState).plan.id:currentDoc()?.plan;
  return (PLAN_CASES[id]||[]).slice(0,3);
 }
 function studioCases(){
+ if(studioAdapter)return studioAdapter.references(currentDoc());
  const rows=studioReferences();
  if(!rows.length)return '';
  return `<section class="studio-refs">
@@ -527,7 +533,7 @@ function studioClick(e){
  }
 }
 function figureMarkdown(d){
- const refs=(PLAN_CASES[d.plan]||[]).slice(0,3).map(([id,i])=>{
+ const refs=studioAdapter?[]:(PLAN_CASES[d.plan]||[]).slice(0,3).map(([id,i])=>{
   const x=find(id);return '- '+x.author+' et al. · '+x.journal+' ('+x.year+') Fig. '+x.fig+' '+x.steps[i][0]+' · https://doi.org/'+x.doi
  });
  return ['# '+(d.title||'未命名方案'),d.question&&'研究问题　'+d.question,d.caption&&'图题草稿　'+d.caption,
@@ -535,7 +541,7 @@ function figureMarkdown(d){
   ...d.panels.flatMap((p,i)=>['### '+figureLetter(i)+' · '+(p.label||'未命名面板'),p.question,p.basis&&'依据　'+p.basis,p.note,p.loss&&'移出后　'+p.loss]),
   d.suggestions?.length&&'## 补图与备选结果',...(d.suggestions||[]).map(p=>'- '+p.label+'　'+p.reason),
   d.recheck&&'编辑提示　'+d.recheck,d.gaps?.length&&'## 导入时的证据缺口',...(d.gaps||[]),d.limit&&'## 原模板的结论边界',d.limit,
-  refs.length&&'## 参考组图',refs.join('\n'),'Bulk RNA-seq Figure Gallery · 排版示意，未使用实验数据。'
+  refs.length&&'## 参考组图',refs.join('\n'),(studioAdapter?.name||'Bulk RNA-seq Figure Gallery')+' · 排版示意，未使用实验数据。'
  ].filter(Boolean).join('\n\n')
 }
 function studioSVG(d){

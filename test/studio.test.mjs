@@ -62,14 +62,14 @@ test('export follows reordered panels and quotes XML text',()=>{
 });
 
 test('the gallery and both studio tools share one navigation strip',()=>{
- const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
+ const html=readFileSync(new URL('../bulk.html',import.meta.url),'utf8');
  const nav=html.match(/<nav class="tabs"[^>]*>([\s\S]*?)<\/nav>/)[1];
  const sections=['wallBtn','plansBtn','pairsBtn','designBtn','studioBtn'];
  assert.deepEqual(Array.from(nav.matchAll(/<button id="([^"]+)"/g),m=>m[1]),sections);
  for(const id of sections)assert.equal(html.split('id="'+id+'"').length,2);
 });
 test('gallery filters stay in reading order and studio assets load before the router',()=>{
- const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
+ const html=readFileSync(new URL('../bulk.html',import.meta.url),'utf8');
  const filters=html.split('id="facets"')[1].split('id="pairFilters"')[0];
  const ids=Array.from(filters.matchAll(/id="(journals|years|topics|types)"/g),m=>m[1]);
  assert.deepEqual(ids,['journals','years','topics','types']);

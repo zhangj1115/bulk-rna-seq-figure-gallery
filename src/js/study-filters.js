@@ -1,13 +1,18 @@
 'use strict';
 // One species and background per figure. Both primary and secondary designs are searchable.
-const STUDY_FACETS = {
+const STUDY_FACETS = typeof spatialFacets==="undefined" ? {
   species: ['人源','小鼠','其他物种','跨物种比较'],
   background: ['肿瘤','免疫与炎症','神经系统','代谢与心血管','其他疾病','非疾病'],
   design: ['独立两组','配对比较','条件对照','多组比较','多因素','时间序列','表型关联','干预与恢复','独立队列复核','跨数据对照']
-};
-const STUDY_LABELS = {species:'物种',background:'疾病背景',design:'实验设计'};
+} : spatialFacets;
+const STUDY_LABELS = typeof spatialLabels==='undefined' ? {species:'物种',background:'疾病背景',design:'实验设计'} : spatialLabels;
 const studyKeys = Object.keys(STUDY_FACETS);
-const studyValues = (study,key) => key==='design' ? [study.design,...study.also] : [study[key]];
+function studyValues(study,key){
+  if(key==='design')return [study.design,...study.also];
+  // A spatial figure can use multiple technologies. Count it once per distinct platform.
+  const value=study[key];
+  return Array.isArray(value)?[...new Set(value)]:[value];
+}
 const studySelection = () => Object.fromEntries(studyKeys.map(key=>[key,new Set()]));
 function matchesStudy(study,selection,except){
   return studyKeys.every(key=>key===except || !selection[key].size ||
@@ -18,7 +23,7 @@ function studyCounts(base,selection,key){
   const counts=new Map(['',...STUDY_FACETS[key]].map(value=>[value,0]));
   for(const {study} of base){
     if(!matchesStudy(study,selection,key))continue;
-    for(const value of ['',...studyValues(study,key)])counts.set(value,counts.get(value)+1);
+    for(const value of ['',...studyValues(study,key)])counts.set(value,(counts.get(value)??0)+1);
   }
   return counts;
 }
@@ -40,7 +45,7 @@ function studyDetail(study){
 function createStudyFilters(){
   const selection=studySelection();
   const toggle=$('studyToggle'), panel=$('studyPanel'), selected=$('studySelected');
-  const inputs={};
+  const updateRows={};
   const hints={
     '人源':'包括人源细胞、类器官及按人源表达分析的异种移植瘤',
     '跨物种比较':'直接对照多个物种的 bulk 表达数据',
@@ -68,39 +73,50 @@ function createStudyFilters(){
     row.setAttribute('aria-labelledby',key+'Label');
     row.innerHTML='<span id="'+key+'Label">'+STUDY_LABELS[key]+'</span><div class="chips" id="study-'+key+'"></div>';
     panel.append(row);
-    inputs[key]=['',...STUDY_FACETS[key]].map(value=>{
+    const area=row.lastChild,set=selection[key];
+    const choose=value=>{
+      if(!value)set.clear();
+      else if(set.has(value))set.delete(value);
+      else set.add(value);
+    };
+    const updateMenu=createMoreTags(STUDY_LABELS[key],choose);
+    function chip(value){
       const b=document.createElement('button');
       b.type='button';
       b.className='chip';
       b.dataset.value=value;
-      b.append(value||'全部',document.createElement('b'));
+      b.textContent=value||'全部';
       if(hints[value])b.title=hints[value];
-      b.onclick=()=>{
-        const set=selection[key];
-        if(!value)set.clear();
-        else if(set.has(value))set.delete(value);
-        else set.add(value);
-        render();
-      };
-      row.lastChild.append(b);
+      b.onclick=()=>{choose(value);render()};
       return b;
-    });
+    }
+    let previousCollection,buttons,more;
+    updateRows[key]=(base,collection)=>{
+      if(collection!==previousCollection){
+        // Split after excluding other collections. A zero count never moves a tag.
+        const values=collection.flatMap(it=>studyValues(it.study,key));
+        const tags=splitFilterTags(values,STUDY_FACETS[key]);
+        buttons=['',...tags.visible].map(chip);
+        more=tags.more;
+        area.replaceChildren(...buttons);
+        previousCollection=collection;
+      }
+      const counts=studyCounts(base,selection,key);
+      for(const b of buttons){
+        const value=b.dataset.value;
+        pressed(b,value?set.has(value):!set.size);
+        b.classList.toggle('no-matches',!counts.get(value));
+      }
+      updateMenu(area,more,set);
+    };
   }
   function active(){
     return studyKeys.flatMap(key=>Array.from(selection[key],value=>({
       key:key+'-'+value, label:value, remove:()=>selection[key].delete(value)
     })));
   }
-  function update(base){
-    for(const key of studyKeys){
-      const counts=studyCounts(base,selection,key);
-      for(const b of inputs[key]){
-        const value=b.dataset.value;
-        pressed(b,value?selection[key].has(value):!selection[key].size);
-        b.lastChild.textContent=counts.get(value);
-        b.classList.toggle('no-matches',counts.get(value)===0);
-      }
-    }
+  function update(base,collection){
+    for(const key of studyKeys)updateRows[key](base,collection);
     const terms=active();
     selected.hidden=!terms.length;
     selected.replaceChildren();

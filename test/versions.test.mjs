@@ -8,7 +8,7 @@ const log=(tag,date='2026-01-01')=>'## '+tag+' ('+date+')\n\n- 更新示例\n\n'
 
 test('published files agree with the changelog',()=>{
  const releases=parseReleases(read('CHANGELOG.md'));
- const html=read('index.html');
+ const html=read('bulk.html');
  assert.equal(applyReleases(html,releases),html);
  assert.ok(read('README.md').includes('/releases/tag/'+releases[0].tag+')'));
  for(const {tag} of releases)assert.ok(html.includes('/archive/refs/tags/'+tag+'.zip'));
@@ -16,7 +16,7 @@ test('published files agree with the changelog',()=>{
 
 test('header follows the latest release date without duplicating it',()=>{
  const versions=parseReleases(log('v0.1.1','2026-02-03')+log('v0.1.0','2026-01-01'));
- const html=applyReleases(read('index.html'),versions);
+ const html=applyReleases(read('bulk.html'),versions);
  const header=html.split('</header>')[0];
  assert.ok(header.includes('<span id="versionTag">v0.1.1</span><time id="versionDate" datetime="2026-02-03">更新于 2026-02-03</time>'));
  assert.equal(header.match(/id="versionDate"/g).length,1);
@@ -25,7 +25,7 @@ test('header follows the latest release date without duplicating it',()=>{
 
 test('feature and patch releases keep earlier 0.x snapshots',()=>{
  const versions=parseReleases(log('v0.2.0')+log('v0.1.1')+log('v0.1.0'));
- const html=applyReleases(read('index.html'),versions);
+ const html=applyReleases(read('bulk.html'),versions);
  assert.ok(html.includes('data/papers/papers.js?v=0.2.0'));
  assert.ok(html.includes('src/js/gallery.js?v=0.2.0'));
  assert.ok(html.includes('src/css/gallery.css?v=0.2.0'));
