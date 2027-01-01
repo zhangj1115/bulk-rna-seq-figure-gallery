@@ -28,6 +28,10 @@ test('正式索引只收题录，定位校验拒绝错图、错面板和越界�
 
 test('两种语言和双馆索引只依赖正式目录，同文跨馆保留两张图',()=>{
  const files=generateReadmes({publicOnly:true});
+ const zh=files['README.md'];
+ assert.ok(zh.includes('| [常规转录组（Bulk RNA-seq）](bulk.html) |'));
+ assert.ok(zh.includes('| [空间转录组（Spatial Transcriptomics）](spatial.html) |'));
+ assert.ok(zh.includes('| 出版系列 | 常规转录组（Bulk RNA-seq） | 空间转录组（Spatial Transcriptomics） |'));
  for(const name of ['README.md','README.en.md']){
   const text=files[name];
   assert.match(text,/^# Omics Figure Gallery$/m);

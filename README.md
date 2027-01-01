@@ -40,14 +40,14 @@
 
 | 分馆 | 论文状态 | 发表年份 | 期刊 | 组图 | 解读步骤 | 模板 | 对读 |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
-| [Bulk RNA-seq](bulk.html) | 正式收录 | 2019–2026 | 27 | 150 | 494 | [12](bulk.html#templates) | [9](bulk.html#pairs) |
-| [空间转录组](spatial.html) | 正式收录 | 2022–2026 | 24 | 200 | 1620 | [12](spatial.html#templates) | [3](spatial.html#pairs) 模拟 |
+| [常规转录组（Bulk RNA-seq）](bulk.html) | 正式收录 | 2019–2026 | 27 | 150 | 494 | [12](bulk.html#templates) | [9](bulk.html#pairs) |
+| [空间转录组（Spatial Transcriptomics）](spatial.html) | 正式收录 | 2022–2026 | 24 | 200 | 1620 | [12](spatial.html#templates) | [3](spatial.html#pairs) 模拟 |
 
 空间馆另有 **4 个模拟教学示例**，不计入论文和组图。双馆索引包含全部收录记录。空间原图与逐格解读仅在本机提供，精修稿待人工复核。
 
 **分出版系列看组图**
 
-| 出版系列 | Bulk RNA-seq | 空间转录组 |
+| 出版系列 | 常规转录组（Bulk RNA-seq） | 空间转录组（Spatial Transcriptomics） |
 | :--- | ---: | ---: |
 | Cell | **60** 张（正刊 3，子刊 57） | **57** 张（正刊 25，子刊 32） |
 | Nature | **59** 张（正刊 6，子刊 53） | **110** 张（正刊 32，子刊 78） |

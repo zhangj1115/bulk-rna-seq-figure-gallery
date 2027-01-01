@@ -81,6 +81,8 @@ export function totals(rows){
 
 function statistics({bulk,spatial,rows,catalogRows,tag,preview},en){
  const t=(zh,eng)=>en?eng:zh;
+ const bulkName=t('常规转录组（Bulk RNA-seq）','Bulk RNA-seq');
+ const spatialName=t('空间转录组（Spatial Transcriptomics）','Spatial transcriptomics');
  const summary=[];
  const {papers,figures,journals}=totals([...rows,...catalogRows]);
  const n=bulk.plans.length+spatial.plans.length;
@@ -91,12 +93,12 @@ function statistics({bulk,spatial,rows,catalogRows,tag,preview},en){
  const row=(name,path,status,g,simulated)=>`| [${name}](${path}) | ${status} | ${g.stats?.years??'—'} | ${g.stats?.journals??'—'} | ${g.stats?.figures??'—'} | ${g.stats?.steps??'—'} | [${g.plans.length}](${path}#templates) | [${g.pairs.length}](${path}#pairs)${simulated?t(' 模拟',' simulated'):''} |`;
  summary.push(t('| 分馆 | 论文状态 | 发表年份 | 期刊 | 组图 | 解读步骤 | 模板 | 对读 |','| Gallery | Papers | Years | Journals | Figures | Reading steps | Templates | Comparisons |'),
   '| :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |',
-  row('Bulk RNA-seq','bulk.html',t('正式收录','Included'),bulk,false),
-  row(t('空间转录组','Spatial transcriptomics'),'spatial.html',t('正式收录','Included'),spatial,true),'',
+  row(bulkName,'bulk.html',t('正式收录','Included'),bulk,false),
+  row(spatialName,'spatial.html',t('正式收录','Included'),spatial,true),'',
   t(`空间馆另有 **${spatial.demos.length} 个模拟教学示例**，不计入论文和组图。双馆索引包含全部收录记录。空间原图与逐格解读仅在本机提供，精修稿待人工复核。`,
     `The spatial gallery also includes **${spatial.demos.length} simulated examples**, excluded from paper and figure counts. Both galleries are indexed. Spatial plates and detailed readings are local only. Revised drafts await human review.`),'',
   t('**分出版系列看组图**','**Figures by journal family**'),'',
-  t('| 出版系列 | Bulk RNA-seq | 空间转录组 |','| Journal family | Bulk RNA-seq | Spatial transcriptomics |'),
+  `| ${t('出版系列','Journal family')} | ${bulkName} | ${spatialName} |`,
   '| :--- | ---: | ---: |');
  for(const family of families){
   const breakdown=list=>{
