@@ -2,11 +2,13 @@
 
 🌐 [简体中文](README.md) · **English**
 
-<a href="https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/"><img src="src/assets/banner.svg" width="920" alt="Open the Bulk RNA-seq Figure Gallery. The six panels illustrate a possible layout."></a>
+<a href="https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/"><img src="src/assets/banner.svg" width="920" alt="Open the Omics Figure Gallery. The six panels illustrate a possible layout."></a>
 
-# Bulk RNA-seq Figure Gallery
+# Omics Figure Gallery
 
-**A gallery of figure ideas to help you tell a compelling scientific story with transcriptomic data.**
+**A gallery of figure ideas to help you tell a compelling scientific story with omics data.**
+
+[**Open the local gallery**](index.html) · [Bulk RNA-seq](bulk.html) · [Spatial transcriptomics](spatial.html)
 
 ### 💖 Sponsorship and resources
 
@@ -16,6 +18,8 @@ We welcome **financial sponsorship, access to AI models or API credits, and clou
 
 [❤️ Ways to help](#support) · [Offer resources](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new?title=Resource%20support)
 
+**Online release · Bulk RNA-seq**
+
 [![Release v0.4.0](https://img.shields.io/badge/Release-v0.4.0-314555)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/v0.4.0) [![Figures 150](https://img.shields.io/badge/Figures-150-0c766d)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) [![Templates 12](https://img.shields.io/badge/Templates-12-366caa)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) [![Comparisons 9](https://img.shields.io/badge/Comparisons-9-a15a27)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) [![Journals 27](https://img.shields.io/badge/Journals-27-7652a4)](docs/figures.md) [![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)
 
 [**🌐 Open the gallery**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) · [**🧩 Choose a template**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) · [**🔍 Compare figures**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) · [**📚 Paper index**](docs/figures.md) · [**❤️ Support the author**](#support)
@@ -24,32 +28,46 @@ We welcome **financial sponsorship, access to AI models or API credits, and clou
 
 I think the most valuable thing this gallery does is help researchers answer one question.
 
-> I’ve finished my RNA-seq analysis and have dozens of plots. Which ones should I choose, and in what order, to build a convincing figure?
+> I’ve finished my omics analysis and have dozens of plots. Which ones should I choose, and in what order, to build a convincing figure?
 
 The interactive guide and downloadable outlines are in **Simplified Chinese**. This page includes the Chinese names of key controls so you can find them in the gallery.
 
 ## 📊 Inside the collection
 
-The gallery features **150 figures from 150 papers** from the **Cell, Nature and Science journal families**. Each guide follows one main-text figure that includes bulk RNA-seq results. Follow the panel letters to see how the authors frame a question, select evidence and check their conclusions.
+Start with **Bulk RNA-seq** to compare expression across samples. Choose **spatial transcriptomics** to locate changes in tissue and examine which cells are neighbors.
 
-The papers span 2019–2026. Together they provide **494 guided reading steps**, 12 templates and 9 side-by-side comparisons.
+**v0.5.0 local preview** · **350 figures** from **349 papers in 34 journals**, with **24 templates** to choose from.
 
-| Journal family | Journals | Figures in the flagship journal | Figures in other journals | Total |
-| :--- | ---: | ---: | ---: | ---: |
-| Cell family | 11 | 3 | 57 | 60 |
-| Nature family | 12 | 6 | 53 | 59 |
-| Science family | 4 | 2 | 29 | 31 |
-| **Total** | **27** | **11** | **139** | **150** |
+Papers are deduplicated by DOI. A paper with one figure in each gallery counts as one paper and two figures.
 
-Samples include tissues, sorted cells and cultured cell populations. For studies that combine methods, the index identifies the panels that use bulk RNA-seq. The counts exclude figures based solely on aggregated single-cell measurements.
+| Gallery | Papers | Years | Journals | Figures | Reading steps | Templates | Comparisons |
+| :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
+| [Bulk RNA-seq](bulk.html) | v0.4.0 released | 2019–2026 | 27 | 150 | 494 | [12](bulk.html#templates) | [9](bulk.html#pairs) |
+| [Spatial transcriptomics](spatial.html) | Local candidates | 2022–2026 | 24 | 200 | 1620 | [12](spatial.html#templates) | [3](spatial.html#pairs) simulated |
+
+The spatial gallery also includes **4 simulated examples**, excluded from paper and figure counts. The online gallery, badges and paper index cover Bulk only. Spatial candidate figures and readings are local.
+
+**Figures by journal family**
+
+| Journal family | Bulk RNA-seq | Spatial transcriptomics |
+| :--- | ---: | ---: |
+| Cell | **60** (3 flagship, 57 other) | **57** (25 flagship, 32 other) |
+| Nature | **59** (6 flagship, 53 other) | **110** (32 flagship, 78 other) |
+| Science | **31** (2 flagship, 29 other) | **33** (15 flagship, 18 other) |
+
+Bulk samples include tissues, sorted cells and cultured cell populations. For studies that combine methods, the index identifies the panels that use bulk RNA-seq. Bulk counts exclude figures based solely on aggregated single-cell measurements.
 
 ## 🌐 Open the gallery
+
+**Spatial transcriptomics · local preview** — [Explore the cell neighborhood template](spatial.html#templates/neighbours). If both cell types become more abundant, do they also cluster together? Mark their positions, define a neighborhood, compare against random placement and quantify enrichment. Without the random comparison, more neighboring pairs could simply reflect higher abundance.
+
+**Bulk RNA-seq · online gallery**
 
 [**Explore the figures →**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) Filter by research question, plot type, journal or publication year. Expand **更多筛选** (more filters) to narrow the results by species, disease context or study design. Open a figure and select a reading step to zoom in on the relevant panels.
 
 **Why put the volcano plot in the middle?**
 
-[![Wang et al., Science, Figure 1. Gene categories, a volcano plot highlighting Snhg9, and qPCR measurements in three groups of mice.](https://raw.githubusercontent.com/zhangj1115/bulk-rna-seq-figure-gallery/v0.4.0/data/figures/snhg9.jpg)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-snhg9)
+[![Wang et al., Science, Figure 1. Gene categories, a volcano plot highlighting Snhg9, and qPCR measurements in three groups of mice.](data/figures/10.1126_science.ade0522.jpg)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-snhg9)
 
 <sub>Wang et al. · Science (2023) · Fig. 1 · [Paper](https://doi.org/10.1126/science.ade0522) · [Caption](https://pmc.ncbi.nlm.nih.gov/articles/PMC10688608/#F1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Unmodified</sub>
 
@@ -77,6 +95,8 @@ Together, these panels support a difference in *Snhg9* expression between groups
 
 [**Start with a research question →**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) Try the **four-panel layout** (核心版, A–D) for the main conclusion. Switch to **six panels** (扩展版, A–F) to add independent validation or explain divergent results. Select any panel to see its question, the data it needs and when you could leave it out.
 
+### Bulk RNA-seq
+
 | Research question | Template | Suggested order | Examples |
 | :--- | :--- | :--- | ---: |
 | Which functions differ between groups? | [From differential expression to pathways](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/pathway) | Define the contrast → identify changes → interpret function | 15 |
@@ -94,7 +114,11 @@ Together, these panels support a difference in *Snhg9* expression between groups
 
 Each figure belongs to one template according to the step that readers can learn most from. The counts reflect the selection of examples in this gallery.
 
-**Plan a figure with your own results.** Open [我要组图 (Plan a figure)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#design). Use **一句话填入** to describe your design and results in one sentence in Chinese. Check the suggested panels for the main figure and supplement, then review the draft title.
+### Spatial transcriptomics
+
+[Browse spatial templates](spatial.html#templates) · [Compare simulated examples](spatial.html#pairs) · [Open the spatial workspace](spatial.html#studio). For the full list of spatial templates and local case counts, see the [Chinese guide](README.md#空间转录组).
+
+**Plan a figure with your own results in Bulk.** Open [我要组图 (Plan a figure)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#design). Use **一句话填入** to describe your design and results in one sentence in Chinese. Check the suggested panels for the main figure and supplement, then review the draft title.
 
 Try moving the GSEA panel to the supplement in the default example. Watch the title change, then open **证据检查** (evidence check) to see which evidence could support the pathway claim. The tool uses your selections. It does not analyze expression matrices or assess statistical significance.
 
@@ -125,7 +149,7 @@ Flag any claims in the title that need more evidence. Do not invent experiments,
 
 Explore [how authors choose heatmap rows](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs/heatmap), [when enrichment plots reveal or test a pathway](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs/enrichment), or [why two WGCNA analyses lead to different next steps](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs/wgcna).
 
-## 📚 Paper index
+## 📚 Bulk paper index
 
 [**Open the full paper and figure index →**](docs/figures.md) The index groups papers by template. Use `Ctrl + F` or `⌘ + F` to search for a DOI, author or journal.
 
@@ -148,7 +172,7 @@ For example, the index lists only **A–B** as bulk panels in Wang et al., Fig. 
 
 When referring to an original figure or research finding, cite the paper and specify the figure number and panel letters. When citing the gallery’s panel guides or templates, include the version and access date.
 
-> [zhangj1115](https://github.com/zhangj1115). *Bulk RNA-seq Figure Gallery*. Version [version], accessed [date]. [Online gallery](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)
+> [zhangj1115](https://github.com/zhangj1115). *Omics Figure Gallery*. Version [version], accessed [date]. [Online gallery](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)
 
 **Copyright and licensing.** Original figures remain the property of their respective rights holders. The gallery displays unmodified figures with optional panel highlights. Check the [figure licenses and third-party credits](docs/figures.md) before reuse. The panel guides, layout suggestions and discussions of what the evidence supports are intended for noncommercial learning.
 

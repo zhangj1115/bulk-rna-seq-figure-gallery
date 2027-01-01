@@ -2,13 +2,13 @@
 
 🌐 **简体中文** · [English](README.en.md)
 
-<a href="https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/"><img src="src/assets/banner.svg" alt="Bulk RNA-seq Figure Gallery，点击进入在线画廊。右侧为六格组图示意。" width="920"></a>
+<a href="https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/"><img src="src/assets/banner.svg" alt="Omics Figure Gallery，点击进入在线画廊。右侧为六格组图示意。" width="920"></a>
 
-# Bulk RNA-seq Figure Gallery
+# Omics Figure Gallery
 
-**一个专门教你如何用转录组数据讲好科研故事的组图灵感库。**
+**一个专门教你如何用组学数据讲好科研故事的组图灵感库。**
 
-[**打开 v0.5.0 本地预览**](index.html)　·　[常规转录组](bulk.html)　·　[空间转录组](spatial.html)
+[**打开组学总入口**](index.html)　·　[常规转录组](bulk.html)　·　[空间转录组](spatial.html)
 
 ### 💖 寻求赞助与资源支持
 
@@ -18,55 +18,58 @@
 
 [♡ 了解支持方式](#support)　·　[联系作者提供资源](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new?title=Resource%20support)
 
+**线上正式版 · Bulk RNA-seq**
+
 [![Release v0.4.0](https://img.shields.io/badge/Release-v0.4.0-314555)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/v0.4.0) [![Figures 150](https://img.shields.io/badge/Figures-150-0c766d)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) [![Templates 12](https://img.shields.io/badge/Templates-12-366caa)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) [![Comparisons 9](https://img.shields.io/badge/Comparisons-9-a15a27)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) [![Journals 27](https://img.shields.io/badge/Journals-27-7652a4)](docs/figures.md) [![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)
 
 [**🌐 打开在线画廊**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)　·　[**🧩 选组图模板**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates)　·　[**🔍 同图型对读**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs)　·　[**📚 论文索引**](docs/figures.md)　·　[**❤️ 支持作者**](#support)
 
 </div>
 
-我认为这个网站最有价值的地方，在于帮助用户解决一个问题
+这座画廊从一个常见的问题出发
 
-> 我已经做完了转录组分析，手里有几十张结果图，到底应该选哪几张，按照什么顺序，组成一张有说服力的 Figure？
+> 我已经做完了组学分析，手里有几十张结果图，到底应该选哪几张，按照什么顺序，组成一张有说服力的 Figure？
 
-## 🧭 本地预览 · v0.5.0
+## 📊 收录规模
 
-在项目根目录双击 `index.html`，按研究问题选择画廊。想看不同样本之间的表达差异，从 **Bulk** 开始。想知道变化发生在组织的哪里、附近有哪些细胞，从**空间转录组**开始。
+想比较不同样本的表达变化，从 **Bulk RNA-seq** 开始。想知道变化发生在组织的哪里、哪些细胞彼此相邻，从**空间转录组**开始。打开一张组图，沿着面板字母看作者如何提出问题、选择证据、核对结论。
 
-| 画廊 | 论文组图 | 组图模板 | 同图型对读 |
-| :--- | :--- | :--- | :--- |
-| [常规转录组 · Bulk RNA-seq](bulk.html) | 150 张已发布 | [12 套](bulk.html#templates) | [9 组](bulk.html#pairs) |
-| [空间转录组 · Spatial Transcriptomics](spatial.html) | 200 张本机候选 | [12 套](spatial.html#templates) | [3 组模拟对读](spatial.html#pairs) |
+**v0.5.0 本地预览** · **350 张组图**，来自 **349 篇论文、34 本期刊**，可按研究问题选择 **24 套模板**。
+
+论文按 DOI 跨馆去重。同一篇论文在两个馆各选一张图时，计为一篇论文、两张组图。
+
+| 分馆 | 论文状态 | 发表年份 | 期刊 | 组图 | 解读步骤 | 模板 | 对读 |
+| :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
+| [Bulk RNA-seq](bulk.html) | v0.4.0 已上线 | 2019–2026 | 27 | 150 | 494 | [12](bulk.html#templates) | [9](bulk.html#pairs) |
+| [空间转录组](spatial.html) | 本机候选 | 2022–2026 | 24 | 200 | 1620 | [12](spatial.html#templates) | [3](spatial.html#pairs) 模拟 |
+
+空间馆另有 **4 个模拟教学示例**，不计入论文和组图。在线画廊、徽章和论文索引目前只统计 Bulk。空转候选原图与解读仅在本机加载。
+
+**分出版系列看组图**
+
+| 出版系列 | Bulk RNA-seq | 空间转录组 |
+| :--- | ---: | ---: |
+| Cell | **60** 张（正刊 3，子刊 57） | **57** 张（正刊 25，子刊 32） |
+| Nature | **59** 张（正刊 6，子刊 53） | **110** 张（正刊 32，子刊 78） |
+| Science | **31** 张（正刊 2，子刊 29） | **33** 张（正刊 15，子刊 18） |
+
+Bulk 样本包括组织、分选细胞和培养细胞群体。多组学论文只要有符合条件的 bulk RNA-seq 面板即可收录，索引会标明具体位置。仅由单细胞数据汇总得到的结果不计入 Bulk 统计。
+
+## 🌐 打开在线画廊
+
+**本地读图 · 空间转录组**
 
 **两类细胞都变多了，就能说它们更常相邻吗？** 打开[细胞邻域模板](spatial.html#templates/neighbours)，先看四格核心版。A 标出两类细胞的位置，B 说明多近才算相邻，C 对照随机分布，D 比较邻近富集的程度。删掉 C，就很难判断相邻的细胞对多，是因为两类细胞本来就多，还是因为它们更倾向于靠在一起。
 
 有多个独立样本时，切换到六格扩展版，检查不同样本和邻域半径下的结果。把选好的面板带入[空间馆工作台](spatial.html#studio)，调整顺序、改写图题，再导出组图提纲。
 
-> **版本与数据范围**　`dev/v0.5.0` 是本地 Git 开发分支，页面直接放在项目根目录。空间馆的 200 张原图和逐格解读仅在配有本机资料的工作区中显示。单独检出代码仍可浏览模板和 4 个模拟教学示例。模拟示例单独计数。
-
-## 📊 收录规模 · 线上正式版 v0.4.0
-
-以下统计、论文索引和在线示例均对应已发布的 Bulk 画廊。空间馆仍在本地预览，尚未计入线上收录量。
-
-画廊收录来自 **Cell 系列、Nature 系列和 Science 系列**的研究论文，每篇精读一张含 bulk RNA-seq 结果的正文组图。你可以沿着原图的面板字母，逐步看作者怎样提出问题、选择证据、核对结论。
-
-论文发表于 2019–2026 年，每篇选一张正文组图，共整理出 **494 步面板解读**。
-
-| 出版系列 | 期刊数 | 正刊组图 | 系列期刊组图 | 合计 |
-| :--- | ---: | ---: | ---: | ---: |
-| Cell 系列 | 11 | 3 | 57 | 60 |
-| Nature 系列 | 12 | 6 | 53 | 59 |
-| Science 系列 | 4 | 2 | 29 | 31 |
-| **合计** | 27 | 11 | 139 | 150 |
-
-样本包括组织、分选细胞和培养细胞群体。多组学论文只要有符合条件的 bulk RNA-seq 面板即可收录，索引会标明具体位置。仅由单细胞数据汇总得到的结果不计入上表。
-
-## 🌐 打开在线画廊
+**在线读图 · Bulk RNA-seq**
 
 [**进入组图画廊 →**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)　按研究问题、图形类型、期刊或年份筛选。展开「更多筛选」可以限定物种、疾病背景和实验设计。点击整张图，再点解读步骤，原图会放大到对应面板。
 
 **为什么这张图把火山图放在中间？**
 
-[![Wang 等的 Science 图 1。A 为差异基因分类，B 为标出 Snhg9 的火山图，C 为三组小鼠的 qPCR 结果。点击查看逐格解读。](https://raw.githubusercontent.com/zhangj1115/bulk-rna-seq-figure-gallery/v0.4.0/data/figures/snhg9.jpg)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-snhg9)
+[![Wang 等的 Science 图 1。A 为差异基因分类，B 为标出 Snhg9 的火山图，C 为三组小鼠的 qPCR 结果。点击查看逐格解读。](data/figures/10.1126_science.ade0522.jpg)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-snhg9)
 
 <sub>Wang et al. · Science (2023) · Fig. 1 · [论文](https://doi.org/10.1126/science.ade0522) · [图注](https://pmc.ncbi.nlm.nih.gov/articles/PMC10688608/#F1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · 原图未修改</sub>
 
@@ -86,13 +89,15 @@
 - 按 `/` 搜索，多个关键词用空格隔开。打开组图后，按 `←`、`→` 切换，按 `Esc` 关闭。
 - 点击色块复制 HEX，点击 `R` 复制整组配色向量。色值从原图像素近似提取。
 - [下载项目 ZIP](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/heads/main.zip)，解压后打开 `index.html` 即可离线浏览。查看原文需要联网。
-- 需要保留特定版本时，可查阅[更新记录](CHANGELOG.md)，从 [GitHub Releases](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases) 下载对应版本。要生成单文件离线版，安装 Node.js 后在项目根目录运行 `node scripts/package-offline.mjs`。
+- 需要保留特定版本时，可查阅[更新记录](CHANGELOG.md)，从 [GitHub Releases](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases) 下载对应版本。要生成 Bulk 单文件离线版，安装 Node.js 后在项目根目录运行 `node scripts/package-offline.mjs`。
 
 </details>
 
 ## 🧩 选组图模板
 
 [**按研究问题选模板 →**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates)　先用 **A–D 四格**讲清主要结论。需要补充独立验证或解释不同结果时，再看 **A–F 六格**。点开任一格，可以查看这一步需要的数据、要回答的问题和删减建议。
+
+### Bulk RNA-seq
 
 | 你的研究问题 | 打开模板 | 组图顺序 | 案例 |
 | :--- | :--- | :--- | ---: |
@@ -109,9 +114,28 @@
 | 转录组提出的线索，能在另一层看到吗？ | [跨层证据衔接](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/omics) | 提出线索 → 配对证据 → 对照方向 | 13 |
 | 换一批样本，原来的结论还成立吗？ | [跨队列复核](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/replicate) | 固定发现 → 换数据复查 → 界定适用范围 | 13 |
 
+### 空间转录组
+
+[**打开空间馆模板 →**](spatial.html#templates)　先确认要比较的是位置、邻域还是组织区域，再选择合适的对照。案例数来自本机候选组图，未加载时显示「—」。
+
+| 你的研究问题 | 打开模板 | 组图顺序 | 案例 |
+| :--- | :--- | :--- | ---: |
+| 目标细胞在哪儿富集？ | [细胞定位](spatial.html#templates/margin) | 标定组织 → 找到细胞 → 比较区域密度 | 19 |
+| 表达划出的边界，和组织结构吻合吗？ | [组织分区](spatial.html#templates/layers) | 建立参照 → 对齐空间域 → 检查分界 | 17 |
+| 同一个点位里的信号，主要来自哪类细胞？ | [混合信号溯源](spatial.html#templates/mixture) | 定义参考 → 拆开点位 → 回查组织 | 16 |
+| 两类细胞真的更常相邻吗？ | [细胞邻域](spatial.html#templates/neighbours) | 标出双方 → 定义邻接 → 对照随机期望 | 22 |
+| 离病灶或血管越远，信号怎样变化？ | [空间梯度](spatial.html#templates/vessel) | 确定零点 → 追踪信号 → 比较距离曲线 | 17 |
+| 哪些配体和受体值得进一步验证？ | [通讯假说](spatial.html#templates/signals) | 限定邻居 → 核对分子 → 寻找响应 | 15 |
+| 处理效应在哪个组织区域最明显？ | [同区条件对照](spatial.html#templates/conditions) | 对齐取样 → 区内对照 → 比较效应 | 19 |
+| 变化最早出现在哪里，随后扩展到哪一层？ | [时空变化](spatial.html#templates/dynamics) | 安排时点 → 固定地标 → 比较各区轨迹 | 11 |
+| 推断出的分化路径，在组织里走得通吗？ | [发育轨迹](spatial.html#templates/development) | 标记状态 → 提出路径 → 映回组织 | 13 |
+| 参考图谱里的细胞群，在新切片上对应哪里？ | [参考图谱映射](spatial.html#templates/atlas) | 统一标签 → 映射位置 → 核对地标 | 19 |
+| 换一种测量方法，同一空间模式还在吗？ | [跨技术复核](spatial.html#templates/validation) | 配对取材 → 统一尺度 → 检查一致性 | 20 |
+| 局部空间特征能解释个体间的表型差异吗？ | [表型关联](spatial.html#templates/outcome) | 定义特征 → 汇总到个体 → 检验关联 | 12 |
+
 每张组图按最值得借鉴的一步归入一套模板。表中案例数仅反映画廊的选例分布。
 
-**把模板换成自己的结果。** 打开[我要组图](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#design)，用一句话写下实验设计和已有结果，核对推荐的主图、补图和图题。带入[我的工作台](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#studio)后，可以调整顺序、改写图题，导出 Markdown 提纲和 SVG 草图。收藏与方案保存在当前浏览器。
+**把 Bulk 模板换成自己的结果。** 打开[我要组图](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#design)，用一句话写下实验设计和已有结果，核对推荐的主图、补图和图题。带入[我的工作台](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#studio)后，可以调整顺序、改写图题，导出 Markdown 提纲和 SVG 草图。收藏与方案保存在当前浏览器。
 
 <details>
 <summary>用 AI 检查组图逻辑的提问示例</summary>
@@ -129,6 +153,8 @@
 
 ## 🔍 同图型对读
 
+[**空间馆模拟对读 →**](spatial.html#pairs)　比较同一种图在不同研究问题中承担的任务。以下在线示例来自 Bulk 论文。
+
 [**并排看两篇论文的火山图 →**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs)　先看两张火山图各自要回答什么问题，再看作者为什么给它们接上不同的下一格。
 
 | 论文 | 火山图承担的任务 | 下一格怎么接 |
@@ -140,7 +166,7 @@
 
 ## 📚 论文索引
 
-[**打开完整论文与原图索引 →**](docs/figures.md)　索引按组图模板归类。知道 DOI、作者或期刊时，用浏览器的 `Ctrl + F` 或 `⌘ + F` 搜索即可。
+[**打开 Bulk 论文与原图索引 →**](docs/figures.md)　索引按组图模板归类。知道 DOI、作者或期刊时，用浏览器的 `Ctrl + F` 或 `⌘ + F` 搜索即可。
 
 - 点**研究问题**回到画廊，查看这张图的逐格解读。
 - 点 **DOI** 打开论文，点**图号**查阅原始图注。
@@ -161,8 +187,8 @@
 
 **引用原图或研究结论**时，请引用原论文并注明图号及面板字母。引用本项目的中文解读或组图模板时，可按下面的格式填写实际使用的版本和访问日期。
 
-> [zhangj1115](https://github.com/zhangj1115). *Bulk RNA-seq Figure Gallery · 转录组论文组图指南*. 版本号，访问日期。[在线画廊](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)
+> [zhangj1115](https://github.com/zhangj1115). *Omics Figure Gallery · 组学论文组图指南*. 版本号，访问日期。[在线画廊](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)
 
-**版权与许可**　原图版权归原作者及相应权利人所有。画廊保留原图，定位框是网页上的可关闭标记。使用图片前，请核对[逐图许可及第三方素材说明](docs/figures.md)。组图顺序、取舍建议和证据边界由本项目整理，供非商业学习交流。
+**版权与许可**　原图版权归原作者及相应权利人所有。画廊保留原图，定位框是网页上的可关闭标记。使用图片前，请核对[Bulk 逐图许可及第三方素材说明](docs/figures.md)。组图顺序、取舍建议和证据边界由本项目整理，供非商业学习交流。
 
 **致谢**　感谢原论文作者、[PubMed Central](https://pmc.ncbi.nlm.nih.gov/) 和 [Europe PMC](https://europepmc.org/)。画廊界面及本页编排参考了 [daydayup-xq 的 CNS Paper Figure Gallery](https://github.com/daydayup-xq/cns-paper-figure-gallery)。
