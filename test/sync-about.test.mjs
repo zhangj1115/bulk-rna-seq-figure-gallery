@@ -18,3 +18,16 @@ test('About rejects previews, missing fields and mismatched releases',()=>{
     assert.throws(()=>publishedDescription(html,badge.replace(value,'other')));
   }
 });
+
+test('双馆 About 只接受已发布且与首页和 README 一致的数量',()=>{
+ const home='<body data-stage="release" data-version="v0.5.0"><b data-count="bulk">150</b><span data-count="spatial">200 张</span>';
+ const gallery=(n,pairs)=>html.replace('v0.2.1','v0.5.0').replace('105',n).replace('>9<','>'+pairs+'<');
+ const pages={bulk:gallery(150,9),spatial:gallery(200,3)};
+ const row=(id,n,pairs)=>'| ['+id+']('+id+'.html) | Included | 2025 | 10 | '+n+' | 60 | [12]('+id+'.html#templates) | ['+pairs+']('+id+'.html#pairs) |';
+ const md=['[Release v0.5.0] [Figures 350] [Templates 24] [Comparisons 9] [Simulated 3]',row('bulk',150,9),row('spatial',200,3)].join('\n');
+ assert.match(publishedDescription(home,md,pages).description,/150 张.*200 张.*24 套/);
+ assert.throws(()=>publishedDescription(home.replace('release','preview'),md,pages));
+ assert.throws(()=>publishedDescription(home,md.replace('200','199'),pages));
+ assert.throws(()=>publishedDescription(home.replace('150','149'),md,pages));
+ assert.throws(()=>publishedDescription(home,md,{...pages,spatial:pages.bulk}));
+});

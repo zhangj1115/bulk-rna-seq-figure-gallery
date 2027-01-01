@@ -1,41 +1,44 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {generateReadmes,spatialRows,summarize,totals} from '../scripts/build-readme.mjs';
+import {generateReadmes,summarize,totals} from '../scripts/build-readme.mjs';
 
+import {catalog,validateGuide} from '../scripts/spatial-edition.mjs';
 const paper={doi:'10.1234/Test',fig:'Fig. 2',journal:'Cell',year:'2025',steps:['base']};
-const bundle=guide=>'window.spatialPreviewData='+JSON.stringify({
- papers:[paper],readings:{[paper.doi]:guide},pending:[{doi:'10.1234/pending'}]
-})+';';
-
 test('同文跨馆只计一篇论文，各馆组图独立计数',()=>{
  const rows=[paper,{...paper,doi:'https://doi.org/10.1234/test',fig:'Fig. 4'}];
  assert.deepEqual(totals(rows),{figures:2,papers:1,journals:1});
  assert.throws(()=>summarize(rows.map(r=>({...r,steps:r.steps.length})),[]),/重复/);
 });
 
-test('空间馆匹配图号、精读步骤和模板，不导出私有文字',()=>{
- const guide={fig:paper.fig,steps:['private','notes'],templateCase:{plan:'layers',note:'private'}};
- const rows=spatialRows(bundle(guide));
- assert.equal(rows.length,1);
- assert.ok(!JSON.stringify(rows).includes('private'));
- const stats=summarize(rows,[{id:'layers'}]);
- assert.equal(stats.steps,2);
- assert.equal(stats.cases.get('layers'),1);
- assert.throws(()=>summarize(rows,[]),/未知组图模板/);
- const [base]=spatialRows(bundle({...guide,fig:'Fig. 1'}));
- assert.equal(base.steps,1);
- assert.equal(base.plan,undefined);
- assert.throws(()=>spatialRows(bundle(guide)+'alert(1)'),SyntaxError);
+test('正式索引只收题录，定位校验拒绝错图、错面板和越界坐标',()=>{
+ const rows=catalog();
+ assert.ok(rows.length>=200);
+ for(const p of rows){
+  assert.ok(!('reading' in p||'answer' in p||'crop' in p||'fileStem' in p));
+  assert.ok(Number.isInteger(p.steps));
+ }
+ const p={fig:'Fig. 1',steps:1,plan:'layers',panel:'B'};
+ const guide={fig:p.fig,steps:[{label:'B',read:'x',task:'y',loss:'z',rects:[[0,0,5,5]]}],
+  crop:[0,0,10,10],templateCase:{plan:'layers',label:'B'}};
+ assert.equal(validateGuide(p,guide),1);
+ assert.throws(()=>validateGuide(p,{...guide,fig:'Fig. 2'}));
+ assert.throws(()=>validateGuide({...p,panel:'A'},guide));
+ assert.throws(()=>validateGuide(p,{...guide,crop:[0,0,4,4]}));
 });
 
-test('公开生成保留双馆入口，缺失的论文资料不写成零',()=>{
+test('两种语言和双馆索引只依赖正式目录，同文跨馆保留两张图',()=>{
  const files=generateReadmes({publicOnly:true});
  for(const name of ['README.md','README.en.md']){
   const text=files[name];
   assert.match(text,/^# Omics Figure Gallery$/m);
-  assert.match(text,/\(spatial.html\) \| [^|]+ \| — \| — \| — \| — \|/);
+  assert.ok(text.includes(' | '+catalog().length+' | '+catalog().reduce((n,r)=>n+r.steps,0)+' | '));
   assert.match(text,/\(bulk.html#templates\)/);
   assert.doesNotMatch(text,/<!-- (stats|cases|plans)|output\/releases|spatialPreviewData/);
  }
+ const index=files['docs/figures.html'];
+ const entries=JSON.parse(index.match(/const records=(.*);/)[1]);
+ assert.deepEqual(entries.filter(r=>r.doi==='10.1126/sciadv.aec6749').map(r=>r.fig).sort(),['Fig. 4','Fig. 8']);
+ assert.equal(entries.filter(r=>r.gallery==='spatial').length,catalog().length);
+ assert.doesNotMatch(index,/spatialEdition|data\/spatial|output\/releases|literature\//);
  assert.match(files['src/assets/banner.svg'],/<title>Omics Figure Gallery<\/title>/);
 });

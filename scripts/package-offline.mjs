@@ -1,12 +1,13 @@
-// Rebuild the standalone page and the annotated source index. No network required.
+// Build both galleries and reader indexes offline. Private plates require explicit --local.
 import {mkdirSync,readFileSync, writeFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {dirname} from 'node:path';
 import {runInNewContext, Script} from 'node:vm';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {parseReleases,applyReleases} from './versions.mjs';
-import {buildReadme,writeIndex} from './build-readme.mjs';
+import {parseReleases,synchronizePages} from './versions.mjs';
+import {catalog,edition,packSpatial} from './spatial-edition.mjs';
+import {buildReadme} from './build-readme.mjs';
 process.chdir(dirname(dirname(fileURLToPath(import.meta.url))));
 const read=f=>readFileSync(f,'utf8');
 const releases=parseReleases(read('CHANGELOG.md'));
@@ -94,15 +95,29 @@ const embedded='('+unpackImages.toString()+')('+JSON.stringify(plates)+');';
 const scripts=[dataset,embedded,read(coreFile),read('src/js/gallery.js')].join('\n');
 new Script(scripts);
 assert.ok(!/<\/script/i.test(scripts));
-const page=applyReleases(original,releases);
+const args=process.argv.slice(2);
+assert.ok(args.every(a=>['--public','--local'].includes(a))&&args.length<=1,'使用 --local 或 --public');
+const spatial=catalog();
+const local=edition(spatial,!args.includes('--local'));
+if(args.includes('--local'))assert.ok(local,'没有本机正式原图，无法构建本机图文版');
+const [spacePlans,spacePairs]=runInNewContext(read('src/js/spatial-examples.js')+'\n'+read('data/templates/spatial.js')+';[PLANS,PAIRS]');
+assert.ok(spatial.every(row=>spacePlans.some(p=>p.id===row.plan)),'未知空间模板');
+const pages={bulk:original,spatial:read('spatial.html'),index:read('index.html')};
+const built=synchronizePages(pages,releases,{
+ bulk:{figures:stories.length,plans:plans.length,pairs:pairs.length},
+ spatial:{figures:spatial.length,plans:spacePlans.length,pairs:spacePairs.length,journals:new Set(spatial.map(p=>p.journal)).size}
+});
+const page=built.bulk;
 // The standalone Bulk file doesn't require the portal files.
 const html=page.replace(/<nav class="omics-nav"[\s\S]*?<\/nav>/,'').replace(/<link rel="stylesheet" href="(src\/css\/(?:gallery|templates|studio))\.css(?:\?v=[\d.]+)?">/g,(_,name)=>'<style>'+read(name+'.css')+'</style>').replace(/<script defer[^>]+><\/script>/g,'').replace('</body>',()=>'<script>\n'+scripts+'\n</script></body>');
 assert.ok(!/<link rel="stylesheet"|<script defer/.test(html),'离线资源未完整嵌入');
-if(page!==original)writeFileSync('bulk.html',page);
-const preview=page.match(/class="release preview-note"><h3>(v[0-9.]+)</);
-const suffix=preview?'-'+preview[1]+'-预览':'';
-const folder='output/releases/'+(preview?.[1]||releases[0].tag);
+const tag=built.preview||releases[0].tag;
+const suffix=built.preview?'-'+tag+'-预览':'';
+const folder='output/releases/'+tag;
 mkdirSync(folder,{recursive:true});
+packSpatial(built.spatial,local,folder+'/Spatial-'+(local?'本机图文版':'题录版')+suffix+'.html');
 writeFileSync(folder+'/Bulk-RNA-seq-组图指南'+suffix+'.html',html);
-buildReadme({publicOnly:!preview});
-if(!preview)writeIndex({records,stories,plans,examples,site:html.match(/<link rel="canonical" href="(https:[^"]+)">/)[1]});
+for(const name of Object.keys(pages))if(built[name]!==pages[name])writeFileSync(name+'.html',built[name]);
+buildReadme();
+console.log({tag,spatial:spatial.length,templates:spacePlans.length,simulatedPairs:spacePairs.length,
+  mode:local?'本机图文版，禁止上传':'公开题录版',...(local?{boxes:local.boxes}:{})});

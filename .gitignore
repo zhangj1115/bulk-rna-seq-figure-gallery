@@ -14,9 +14,10 @@
 !/scripts/
 !/docs/
 
-# Local documents and private collections. Only the two reader pages are public.
+# Local documents and private collections. Only the reader pages are public.
 /docs/*
 !/docs/figures.md
+!/docs/figures.html
 !/docs/figure-demo.html
 /literature/
 /work/
@@ -43,3 +44,6 @@ __pycache__/
 *.py[cod]
 node_modules/
 Bulk-RNA-seq-组图指南*.html
+
+# Accepted local spatial plates and editorial records. Only the bibliographic index is shared.
+/data/spatial/

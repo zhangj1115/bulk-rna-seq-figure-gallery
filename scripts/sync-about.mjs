@@ -9,7 +9,31 @@ const site='https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/';
 const api=(...args)=>execFileSync('gh',['api','repos/'+repo+args.shift(),...args],{encoding:'utf8'});
 const info=()=>JSON.parse(api(''));
 
-export function publishedDescription(html,readme){
+export function publishedDescription(html,readme,galleries){
+  if(html.includes('data-stage=')){
+    assert.ok(html.includes('data-stage="release"'),'预览不能同步 About');
+    const version=html.match(/data-version="(v[0-9.]+)"/)?.[1];
+    assert.ok(version&&readme.includes('[Release '+version+']'),'版本不一致');
+    const facts={};
+    for(const name of ['bulk','spatial']){
+      const page=galleries[name];
+      assert.doesNotMatch(page,/release preview-note|class="local-version"/);
+      assert.ok(page.includes('id="versionTag">'+version+'<'),'分馆版本不一致');
+      const count=id=>Number(page.split('id="'+id+'"')[1]?.split('</button>')[0].match(/<b>(\d+)<\/b>/)?.[1]);
+      const figures=count('wallBtn'),plans=count('plansBtn'),pairs=count('pairsBtn');
+      const row=readme.split('\n').find(line=>line.startsWith('| [')&&line.includes(']('+name+'.html) |'));
+      const homeCount=Number(html.split('data-count="'+name+'">')[1]?.match(/^([0-9]+)/)?.[1]);
+      assert.ok(figures&&plans&&pairs&&homeCount===figures,'首页数量不一致');
+      assert.ok(row&&Number(row.split('|')[5])===figures&&row.includes('['+plans+']('+name+'.html#templates)')&&
+        row.includes('['+pairs+']('+name+'.html#pairs)'),'分馆与 README 不一致');
+      facts[name]={figures,plans,pairs};
+    }
+    const {bulk,spatial}=facts;
+    const templates=bulk.plans+spatial.plans;
+    assert.ok(readme.includes('[Figures '+(bulk.figures+spatial.figures)+']')&&readme.includes('[Templates '+templates+']')&&
+      readme.includes('[Comparisons '+bulk.pairs+']')&&readme.includes('[Simulated '+spatial.pairs+']'),'徽章不一致');
+    return {version,...facts,description:'Omics Figure Gallery · 用组学数据讲好科研故事 · Bulk RNA-seq '+bulk.figures+' 张 · 空间转录组 '+spatial.figures+' 张 · '+templates+' 套组图模板'};
+  }
   assert.doesNotMatch(html,/release preview-note|本地预览/,'预览内容不能写入 About');
   const version=html.match(/id="versionTag">(v\d+\.\d+\.\d+)</)?.[1];
   assert.ok(version&&readme.includes('[Release '+version+']'),'页面和 README 版本不一致');
@@ -32,10 +56,12 @@ function run(write){
   assert.equal(build.status,'built','Pages 尚未成功构建');
   assert.equal(build.commit,head(),'Pages 尚未发布最新 main');
   const fromCommit=file=>api('/contents/'+file+'?ref='+build.commit,'-H','Accept: application/vnd.github.raw+json');
-  const live=execFileSync('curl',['-fsSL','--max-time','30',site+'?build='+build.commit],{encoding:'utf8'});
+  const published=file=>execFileSync('curl',['-fsSL','--max-time','30',site+file+'?build='+build.commit],{encoding:'utf8'});
+  const live=published('');
+  const pages=load=>live.includes('data-stage=')?{bulk:load('bulk.html'),spatial:load('spatial.html')}:null;
   const readme=fromCommit('README.md');
-  const desired=publishedDescription(live,readme);
-  assert.deepEqual(desired,publishedDescription(fromCommit('index.html'),readme),'Pages 和 main 未对齐');
+  const desired=publishedDescription(live,readme,pages(published));
+  assert.deepEqual(desired,publishedDescription(fromCommit('index.html'),readme,pages(fromCommit)),'Pages 和 main 未对齐');
   const changed=state.description!==desired.description;
   console.log(JSON.stringify({...desired,commit:build.commit,previous:state.description,stars:state.stargazers_count,watch:state.subscribers_count,forks:state.forks_count,changed},null,2));
   if(!changed) return;

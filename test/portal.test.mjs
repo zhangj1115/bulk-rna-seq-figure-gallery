@@ -4,6 +4,7 @@ import {readFileSync} from 'node:fs';
 import {runInNewContext} from 'node:vm';
 
 const read=file=>readFileSync(new URL('../'+file,import.meta.url),'utf8');
+const roster=JSON.parse(read('data/papers/spatial.js').split('window.spatialCatalog=')[1].trim().slice(0,-1));
 const home=read('index.html'),bulk=read('bulk.html'),spatial=read('spatial.html');
 
 test('the portal points at independent galleries; legacy URLs keep their original target',()=>{
@@ -42,23 +43,20 @@ test('all omics galleries use the Bulk header, controls, viewer and shared code'
   assert.match(spatial,/href="bulk.html"/);
 });
 
-test('only the local spatial gallery reads preview papers; the portal reads only the count',async()=>{
-  const loader=read('src/js/spatial-preview.js')+';spatialPreview';
-  for(const page of [home,spatial])assert.match(page,/src="src\/js\/spatial-preview\.js"/);
-  for(const [url,gallery,asset] of [
-    ['https://example.org/','spatial',null],
-    ['https://example.org/','',null],
-    ['file:///tmp/spatial.html','spatial','papers.js'],
-    ['http://127.0.0.1:8765/','','summary.js'],
-    ['http://localhost:8765/spatial.html','spatial','papers.js']
-  ]){
-    const requests=[],count={},data=gallery?[{id:'sample'}]:{count:1};
-    const document={body:{dataset:{gallery}},querySelector:()=>gallery?null:count,
-      createElement:()=>({}),head:{append(script){requests.push(script.src.split('/').at(-1));script.onload()}}};
-    const result=await runInNewContext(loader,{location:new URL(url),document,window:{spatialPreviewData:data}});
-    assert.deepEqual(requests,asset?[asset]:[]);
-    assert.equal(result,asset?data:null);
-    if(asset==='summary.js')assert.match(count.textContent,/^1 张论文组图/);
+test('the portal only needs counts and only local readers can load matching private plates',async()=>{
+  assert.doesNotMatch(home,/spatial-preview|data\/papers/);
+  for(const url of ['https://example.org/','file:///tmp/spatial.html','http://127.0.0.1:8765/spatial.html']){
+   for(const valid of [true,false]){
+    const requests=[];
+    const document={createElement:()=>({}),head:{append(script){requests.push(script.src);script.onload()}}};
+    const spatialEdition={enrolled:true,papers:valid?roster:[]};
+    const result=await runInNewContext(read('src/js/spatial-preview.js')+';spatialPreview',
+      {location:new URL(url),document,window:{spatialEdition,spatialCatalog:roster}});
+    const local=!url.startsWith('https:');
+    assert.deepEqual(requests,local?['data/spatial/papers.js']:[]);
+    if(local&&valid)assert.equal(result,spatialEdition);
+    else assert.equal(result.catalog,roster);
+   }
   }
 });
 
@@ -67,9 +65,9 @@ test('preview counts separate simulated examples from papers; every panel has a 
   assert.ok(home.includes('data-count="bulk">'+count+'</b>'));
   const ctx={URL,Blob,window:{},document:{querySelectorAll:()=>[]}};
   const examples=runInNewContext(read('src/js/figure-art.js')+'\n'+read('src/js/spatial-examples.js')+';spatialExamples',ctx);
-  assert.match(spatial,/论文组图 <b>0<\/b>/);
+  assert.ok(spatial.includes('论文组图 <b>'+roster.length+'</b>'));
   assert.ok(spatial.includes('教学示例 <b>'+examples.length+'</b>'));
-  assert.ok(home.includes(examples.length+' 个教学示例'));
+  assert.ok(home.includes('data-count="spatial">'+roster.length+' 张论文组图'));
   assert.equal(new Set(examples.map(e=>e.id)).size,examples.length);
   for(const example of examples){
     assert.ok(example.id.startsWith('example-')&&!example.doi&&!example.journal);
@@ -89,7 +87,7 @@ test('the two homepages keep the same five tabs, layout switches and publication
   const facets=page=>page.split('<div id="facets">')[1].split('<div id="studyBar">')[0]
     .replace(/<small class="publication-note">.*?<\/small>/,'');
   assert.equal(facets(spatial),facets(bulk));
-  assert.match(spatial,/id="journal"[^>]*disabled/);
+  assert.doesNotMatch(spatial,/id="journal"[^>]*disabled/);
   assert.doesNotMatch(spatial,/id="(?:papers|demos)Btn"/);
 });
 
@@ -97,7 +95,7 @@ const examples=runInNewContext(read('src/js/spatial-examples.js')+'\n'+read('dat
   ';({spatialExamples,PLANS,PAIRS,PLAN_CASES,spatialFacets})');
 test('spatial templates work independently of local papers and teaching comparisons',()=>{
   const {spatialExamples,PLANS,PAIRS,PLAN_CASES,spatialFacets}=examples;
-  for(const [id,n] of [['wallBtn',spatialExamples.length],['plansBtn',PLANS.length],['pairsBtn',PAIRS.length]]){
+  for(const [id,n] of [['wallBtn',roster.length],['plansBtn',PLANS.length],['pairsBtn',PAIRS.length]]){
     assert.ok(spatial.split('id="'+id+'"')[1].split('</button>')[0].includes('<b>'+n+'</b>'));
   }
   const ids=new Set(PLANS.map(p=>p.id));

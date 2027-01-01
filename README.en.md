@@ -42,10 +42,10 @@ Papers are deduplicated by DOI. A paper with one figure in each gallery counts a
 
 | Gallery | Papers | Years | Journals | Figures | Reading steps | Templates | Comparisons |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
-| [Bulk RNA-seq](bulk.html) | v0.4.0 released | 2019–2026 | 27 | 150 | 494 | [12](bulk.html#templates) | [9](bulk.html#pairs) |
-| [Spatial transcriptomics](spatial.html) | Local candidates | 2022–2026 | 24 | 200 | 1620 | [12](spatial.html#templates) | [3](spatial.html#pairs) simulated |
+| [Bulk RNA-seq](bulk.html) | Included | 2019–2026 | 27 | 150 | 494 | [12](bulk.html#templates) | [9](bulk.html#pairs) |
+| [Spatial transcriptomics](spatial.html) | Included | 2022–2026 | 24 | 200 | 1620 | [12](spatial.html#templates) | [3](spatial.html#pairs) simulated |
 
-The spatial gallery also includes **4 simulated examples**, excluded from paper and figure counts. The online gallery, badges and paper index cover Bulk only. Spatial candidate figures and readings are local.
+The spatial gallery also includes **4 simulated examples**, excluded from paper and figure counts. Both galleries are indexed. Spatial plates and detailed readings are local only. Revised drafts await human review.
 
 **Figures by journal family**
 
@@ -116,7 +116,7 @@ Each figure belongs to one template according to the step that readers can learn
 
 ### Spatial transcriptomics
 
-[Browse spatial templates](spatial.html#templates) · [Compare simulated examples](spatial.html#pairs) · [Open the spatial workspace](spatial.html#studio). For the full list of spatial templates and local case counts, see the [Chinese guide](README.md#空间转录组).
+[Browse spatial templates](spatial.html#templates) · [Compare simulated examples](spatial.html#pairs) · [Open the spatial workspace](spatial.html#studio). For the full list of spatial templates and case counts, see the [Chinese guide](README.md#空间转录组).
 
 **Plan a figure with your own results in Bulk.** Open [我要组图 (Plan a figure)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#design). Use **一句话填入** to describe your design and results in one sentence in Chinese. Check the suggested panels for the main figure and supplement, then review the draft title.
 
@@ -149,7 +149,9 @@ Flag any claims in the title that need more evidence. Do not invent experiments,
 
 Explore [how authors choose heatmap rows](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs/heatmap), [when enrichment plots reveal or test a pathway](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs/enrichment), or [why two WGCNA analyses lead to different next steps](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs/wgcna).
 
-## 📚 Bulk paper index
+## 📚 Paper index
+
+[**Search both galleries →**](docs/figures.html) by DOI, title, author, journal, template or year. Open a figure to visit its gallery.
 
 [**Open the full paper and figure index →**](docs/figures.md) The index groups papers by template. Use `Ctrl + F` or `⌘ + F` to search for a DOI, author or journal.
 

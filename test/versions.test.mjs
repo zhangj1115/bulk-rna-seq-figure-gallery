@@ -44,3 +44,21 @@ test('reject malformed, undated, duplicate or out-of-order releases',()=>{
   log('v1.0.0').split('- 更新')[0],log('v1.0.0')+log('v1.0.0'),log('v1.0.0')+log('v1.1.0'),
   log('v2.0.0')+log('v1.0.0','2026-02-01')])assert.throws(()=>parseReleases(text));
 });
+
+test('新正式记录同步两馆与入口，保留旧版本并移除预览标记',async()=>{
+ const {synchronizePages}=await import('../scripts/versions.mjs');
+ const pages=Object.fromEntries(['index','bulk','spatial'].map(k=>[k,read(k+'.html')]));
+ const tag=pages.bulk.match(/release preview-note"><h3>(v[0-9.]+)</)?.[1]||parseReleases(read('CHANGELOG.md'))[0].tag;
+ const released=parseReleases(log(tag,'2030-01-01')+log('v0.1.0'));
+ const counts={bulk:{figures:151,plans:12,pairs:9},spatial:{figures:201,plans:12,pairs:3,journals:25}};
+ const result=synchronizePages(pages,released,counts);
+ assert.equal(result.preview,null);
+ assert.match(result.index,/data-stage="release"/);
+ assert.match(result.index,/data-count="spatial">201 张/);
+ for(const name of ['bulk','spatial']){
+  assert.doesNotMatch(result[name],/local-version|release preview-note/);
+  assert.ok(result[name].includes('id="versionTag">'+tag+'<'));
+  assert.match(result[name],/更新于 2030-01-01/);
+ }
+ assert.deepEqual(synchronizePages(result,released,counts),result);
+});

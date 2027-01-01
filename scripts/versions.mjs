@@ -47,3 +47,38 @@ export function applyReleases(html,releases){
  assert.ok(result.includes(badge)&&result.includes(sections),'缺少网页版本标记');
  return result;
 }
+
+// A preview graduates only when its exact tag appears at the top of CHANGELOG.
+export function synchronizePages(pages,releases,counts){
+ const {tag,date}=releases[0];
+ const previewOf=html=>html.match(/class="release preview-note"><h3>(v[0-9.]+)</)?.[1];
+ const planned=previewOf(pages.bulk);
+ assert.equal(planned,previewOf(pages.spatial),'分馆预览版本不一致');
+ const preview=planned&&planned!==tag?planned:null;
+ if(preview)assert.ok(preview.localeCompare(tag,'en',{numeric:true})>0,'过期的预览标记');
+ const result={};
+ for(const name of ['bulk','spatial']){
+  let html=pages[name];
+  if(!preview)html=html.replace(/<span class="local-version">[^<]+<\/span>/,'')
+   .replace(/ <section class="release preview-note">[\s\S]*?<\/section>\s*/,' ');
+  html=applyReleases(html,releases).replace(/双馆正式收录 Bulk \d+ 张、空间转录组 \d+ 张/,
+   '双馆正式收录 Bulk '+counts.bulk.figures+' 张、空间转录组 '+counts.spatial.figures+' 张');
+  const {figures,plans,pairs}=counts[name];
+  for(const [id,n] of Object.entries({wallBtn:figures,plansBtn:plans,pairsBtn:pairs})){
+   const re=new RegExp('(<button id="'+id+'"[^>]*>[^<]*?(?:<i [^>]*></i>)?[^<]*<b>)\\d+(</b>)');
+   assert.ok(re.test(html),'缺少馆内统计 '+id);
+   html=html.replace(re,(_,a,b)=>a+n+b);
+  }
+  if(name==='spatial')html=html.replace(/论文组图 \d+ 张/g,'论文组图 '+figures+' 张')
+   .replace(/论文组图 <b>\d+<\/b>/g,'论文组图 <b>'+figures+'</b>')
+   .replace(/全部期刊 · \d+ 本/,'全部期刊 · '+counts.spatial.journals+' 本');
+  result[name]=html;
+ }
+ const portal=pages.index.replace(/data-version="[^"]+" data-stage="[^"]+" data-stable="[^"]+"/,
+  'data-version="'+(preview||tag)+'" data-stage="'+(preview?'preview':'release')+'" data-stable="'+tag+'"')
+  .replace(/data-count="(bulk|spatial)">\d+/g,(_,name)=>'data-count="'+name+'">'+counts[name].figures)
+  .replace(/更新于 \d{4}-\d{2}-\d{2}/,'更新于 '+date)
+  .replace(/((?:src|href)="src\/[\w/-]+\.(?:js|css))(?:\?v=[\d.]+)?"/g,(_,path)=>path+'?v='+tag.slice(1)+'"');
+ assert.ok(portal.includes('data-version="'+(preview||tag)+'"'));
+ return {...result,index:portal,preview};
+}

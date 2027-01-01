@@ -1,5 +1,5 @@
 'use strict';
-// Published examples and local paper previews share the viewer, never the counts.
+// Catalog entries, local readings and simulated examples share the viewer, never the counts.
 const REGIONS={};
 const examples=spatialExamples.map((e,i)=>{
   const {width,height,boxes,src}=spatialPlate(e.panels);
@@ -27,6 +27,32 @@ function readingDiagram(d){
   <text x="56" y="550" font-size="22" fill="#4c6268">${safe(d.doi)}</text></g></svg>`;
  return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
 }
+const plateURL=name=>window.spatialImages?.[name]||spatialAssets+name;
+// A source card uses bibliographic facts only. Never substitute a simulated tissue image.
+function sourceCard(p){
+ const plan=PLANS.find(t=>t.id===p.plan);
+ const lines=[p.fig+'   /   '+p.category,p.platform,p.study.tissue+' · '+p.study.comparison,'重点面板 '+p.panel+'    ↗  原图见论文'];
+ const svg='<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330">'+
+  '<rect width="640" height="330" fill="#f0f7f5"/><path stroke="#138379" stroke-width="5" d="M42 36h58"/>'+
+  lines.map((v,i)=>'<text x="42" y="'+(87+65*i)+'" fill="'+(i===1?'#0a786e':'#213947')+'" font-size="'+
+   Math.min(i===1?38:28,Math.floor(546/v.length))+'" font-family="system-ui,sans-serif">'+safe(v)+'</text>').join('')+'</svg>';
+ const url='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+ return {...p,id:p.doi,sourceOnly:true,originalURL:p.source,src:url,thumb:url,width:640,height:330,
+  fig:p.fig.replace(/^Fig\.\s*/,''),topic:p.category,short:journalShort[p.journal]||p.journal,q:plan.ask,
+  units:p.platform,route:safe(p.author+' · '+p.fig+' · '+p.study.tissue),study:spatialStudy(p.study),n:p.steps,
+  steps:[[p.panel,plan.name,plan.ask]],clickRegions:false,templateCase:{plan:p.plan,label:p.panel,rank:0,note:'对照原文 '+p.fig+' '+p.panel}};
+}
+function sourceArticle(it){
+ $('original').removeAttribute('download');
+ $('original').innerHTML='查看原文 '+icon('external');
+ return '<div class="eyebrow">论文索引 · Fig. '+safe(it.fig)+'</div><h2 id="q">'+safe(it.title)+'</h2>'+
+  '<p>'+safe(it.author)+' et al. · '+safe(it.journal)+' · '+it.year+'</p>'+linkFromPaper(it)+
+  '<p class="answer">'+safe(it.platform)+' · '+safe(it.study.tissue)+' · '+safe(it.study.comparison)+'</p>'+
+  '<p>对照论文 Fig. '+safe(it.fig)+' 的 '+safe(it.panel)+' 面板。'+safe(it.q)+'</p>'+
+  '<p>左侧为题录卡。原图与逐格解读仅在配有本机资料时显示。</p>'+
+  '<a class="btn primary" href="'+safe(it.source)+'" target="_blank" rel="noopener">查阅原文 ↗</a> '+
+  '<a href="https://doi.org/'+it.doi+'" target="_blank" rel="noopener">'+it.doi+'</a>';
+}
 function spatialPaper(d){
  d={...d,id:d.doi};
  const [x,y,r,b]=d.crop,width=r-x,height=b-y;
@@ -42,14 +68,14 @@ function spatialPaper(d){
   q:d.question,topic:d.category,subject:d.topic,finding:d.answer,fig:d.fig.replace(/^Fig\.\s*/,''),
   units:d.units.replace(/Slide-seqV([12])\b/gi,'Slide-seq V$1'),
   short:journalShort[d.journal]||d.journal,unit:d.study.unit,study:spatialStudy(d.study),
-  src:diagram||spatialAssets+d.fileStem+'.jpg',thumb:diagram||spatialAssets+d.fileStem+'-thumb.jpg'};
+  src:diagram||plateURL(d.fileStem+'.jpg'),thumb:diagram||plateURL(d.fileStem+'-thumb.jpg')};
 }
 const papers=[],items=[...examples];
 const find=id=>items.find(it=>it.id===id);
 const saved=new Set();
 let showDemos=false;
 const refinementLabel=r=>r.round?'精修第 '+r.round+' 批':'优先精修';
-const panelLabel=it=>it.demo?'教学示例 · 模拟数据':it.how?it.how+' · 选读 '+it.n+' 个面板':
+const panelLabel=it=>it.sourceOnly?'论文索引 · 重点面板 '+it.panel:it.demo?'教学示例 · 模拟数据':it.how?it.how+' · 选读 '+it.n+' 个面板':
  (it.reading?.refined?refinementLabel(it.reading):it.reading?.draft?'精读稿 · 第 '+it.reading.batch+' 批':'逐格精读')+' · '+it.n+' 格';
 function label(it,full=false){
  if(it.demo)return '<span class="jname"><span>教学示例</span></span><span class="date">0'+it.number+'</span>';
@@ -57,7 +83,7 @@ function label(it,full=false){
 }
 const figTag=it=>'<span class="figTag">'+(it.demo?'A–'+it.steps.at(-1)[0]:'Fig. '+it.fig)+'</span>';
 function meta(it){
- const note=it.demo?it.unit+' · '+it.tissue:it.reading?(it.reading.refined?'精修稿':it.reading.draft?'精读稿':'精读')+' · '+it.n+' 格':it.how==='图注导读'?'图注导读':it.author;
+ const note=it.sourceOnly?'论文索引':it.demo?it.unit+' · '+it.tissue:it.reading?(it.reading.refined?'精修稿':it.reading.draft?'精读稿':'精读')+' · '+it.n+' 格':it.how==='图注导读'?'图注导读':it.author;
  return '<div class="meta">'+label(it)+'<span class="bulkTag right" title="'+safe(it.author||note)+'">'+safe(note)+'</span>'+figTag(it)+favorite(it)+'</div>';
 }
 function paperStep([key,title,read,,loss,why,alternative],i,guided){
@@ -91,7 +117,7 @@ function paperArticle(it){
    [...species,...background].map(value=>'<span>'+safe(value)+'</span>').join('')+
    '</div><p>论文联合组学 · '+safe(omics.join('、'))+'</p></div>':'';
  const local=it.source?' · '+link(it.source,sourceLabel)+
-  (it.pdfPage&&location.protocol==='file:'?' · '+link(pdf+it.pdfPage,'PDF 原图')+(it.captionPage!==it.pdfPage?' · '+link(pdf+it.captionPage,'PDF 图注'):'')+(continued?' · '+link(pdf+it.captionEnd,'图注续页'):''):''):location.protocol==='file:'?' · '+link(pdf+it.page,'PDF 原图')+' · '+link(pdf+it.captionEnd,'图注'+(it.captionEnd!==it.caption?'续页':'')):'';
+  (it.pdfPage&&!window.spatialImages&&location.protocol==='file:'?' · '+link(pdf+it.pdfPage,'PDF 原图')+(it.captionPage!==it.pdfPage?' · '+link(pdf+it.captionPage,'PDF 图注'):'')+(continued?' · '+link(pdf+it.captionEnd,'图注续页'):''):''):!window.spatialImages&&location.protocol==='file:'?' · '+link(pdf+it.page,'PDF 原图')+' · '+link(pdf+it.captionEnd,'图注'+(it.captionEnd!==it.caption?'续页':'')):'';
  return '<div class="eyebrow">'+safe(it.subject)+'　/　'+safe(reading?.direction||it.topic)+'</div><h2 id="q">'+safe(it.q)+'</h2>'+
   '<p class="sample">'+safe(it.units)+'</p>'+studyInfo+linkFromPaper(it)+'<p class="answer">'+safe(it.finding)+'</p>'+note+guide+
   '<h3 class="sectionTitle">组图拆解 <small>'+it.steps.length+' 步 · '+(it.how?(it.originalURL?'按原文图注选读，左侧为示意':'按面板字母对照原图，可放大'):'点击原图或步骤定位')+'</small></h3>'+steps+
@@ -103,9 +129,10 @@ function paperArticle(it){
   (it.source?'<p>'+safe(it.figureTitle)+'</p>'+(it.pdfPage?'<p>原图第 '+it.pdfPage+' 页 · 图注第 '+it.captionPage+(continued?'–'+it.captionEnd:'')+' 页（含封面）</p>':it.captionSummary?'<p>依据公开图注摘记，原图请查看原文。</p>':''):'<p>原图第 '+it.page+' 页 · 图注第 '+it.caption+(it.captionEnd===it.caption?'':'–'+it.captionEnd)+' 页（含封面）</p>')+
   (reading?.review?'<p>这篇论文在全文提取优先复核清单中。</p>':'')+
   (it.archivePending?'<p>已核对期刊原图与图注，正文尚未在本机归档。</p>':'')+
-  '<p>'+safe(it.license)+' · 仅本机选图预览，公开展示许可待核。</p></div>';
+  '<p>'+safe(it.license)+' · 本地正式收录，原图公开展示许可待核。</p></div>';
 }
 function article(it){
+  if(it.sourceOnly)return sourceArticle(it);
   if(!it.demo)return paperArticle(it);
   $('original').download='空间转录组-教学示例.svg';
   $('original').innerHTML='整版示例 '+icon('download');
@@ -271,6 +298,8 @@ function connectSpatialPlans(rows){
 }
 function startSpatial(records){
  previousBookmarks=records?.bookmarks||[];
+ const catalogOnly=!!records?.catalog;
+ if(catalogOnly)papers.push(...records.catalog.map(sourceCard));
  if(Array.isArray(records?.papers))papers.push(...spatialCollection(records));
  items.unshift(...papers);
  connectSpatialPlans(papers);
@@ -295,14 +324,13 @@ function startSpatial(records){
   if(url.href!==location.href)try{history.replaceState(history.state,'',url.href)}catch{}
  }
  if(papers.length){
-  const summary='论文组图 '+papers.length+' 张 · '+Object.entries(names)
-   .filter(([id])=>['classic','recent','guides','captions'].includes(id)&&sets[id].length)
-   .map(([id,name])=>name+' '+sets[id].length+' 张').join(' · ')+' · 教学示例 '+examples.length+' 张';
-  $('spatialTotals').textContent='Spatial Transcriptomics Figure Gallery　·　'+summary+' · 本地预览';
-  $('spatialVersion').textContent='空间转录组馆已接入本地论文预览。'+summary+'。';
-  $('spatialSummary').textContent=summary+'。论文原图可放大查看。'+(captions.length?'图注导读用阅读顺序示意并链接原文。':'')+'组图模板可对照本机论文原图，排版示意与教学示例均为模拟。';
+  const summary='正式收录 '+papers.length+' 张组图 · 教学示例 '+examples.length+' 个';
+  $('spatialTotals').textContent='Spatial Transcriptomics Figure Gallery　·　'+summary;
+  if($('spatialVersion'))$('spatialVersion').textContent='空间转录组馆'+summary+'。';
+  $('spatialSummary').textContent=summary+'。'+(catalogOnly?'当前为题录模式。查看原图请打开论文。':
+   '本机显示原图与 '+papers.reduce((n,p)=>n+p.steps.length,0)+' 格解读。原图公开展示待确认，精修稿待人工复核。')+'教学示例及对读均为模拟。';
   $('scopeTitle').textContent='论文怎么选？';
-  $('scopeText').textContent='按 DOI 核对正文、图号和空间面板。物种按所选组图的样本标注，研究背景可多选。联合组学按论文使用的数据标注，包含复用的参考数据，并不要求同一切片共测。未见明确联合表示暂未找到明确证据。仅供本机预览。';
+  $('scopeText').textContent='按 DOI 核对正文、图号和空间面板。物种按所选组图的样本标注，研究背景可多选。联合组学按论文使用的数据标注，包含复用的参考数据，并不要求同一切片共测。未见明确联合表示暂未找到明确证据。';
   if(recent.length||captions.length||sets.added.length){
    $('sort').querySelector('[value=short]').textContent='选读面板从少到多';
    $('sort').querySelector('[value=long]').textContent='选读面板从多到少';
@@ -333,6 +361,7 @@ function startSpatial(records){
    // Keep object identity for the shared reader, while using the seven teaching
    // directions only in the curated collection. Full-library facets stay intact.
    for(const p of sets.classic)p.topic=(section==='classic'||section==='added')&&p.reading?p.reading.direction:p.category;
+   if(catalogOnly)$('guide').textContent=showDemos?'模拟数据':'题录模式 · 原图见论文';
    if(select){
     select.value=section;select.hidden=showDemos;
     const legendsOnly=rows.length>0&&rows.every(it=>it.originalURL);

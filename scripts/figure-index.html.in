@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>论文索引 · Omics Figure Gallery</title>
+<style>
+:root{font:15px/1.6 system-ui,"PingFang SC",sans-serif;color:#192636;background:#f8f9f7;--ink:#08766b;--rule:#dce4e4;--paper:white;--muted:#586b7c;--tint:#e8f4f0}
+*{box-sizing:border-box}body{margin:0}header,main{max-width:1160px;margin:auto;padding:0 4%}header{padding-top:30px}nav,.bar,.meta,.links,article,section{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav,section{justify-content:space-between}a{color:var(--ink);text-decoration:none}a:hover{text-decoration:underline}nav a:first-child{font:700 21px Georgia,serif}h1{font-size:34px;letter-spacing:-1px;margin:28px 0 4px}p{margin:4px 0 18px;color:var(--muted)}.bar{gap:8px;padding:16px 0}input,button,select{border:1px solid var(--rule);background:var(--paper);color:inherit;padding:9px 13px;border-radius:10px;font:inherit}input{min-width:200px;flex:1}button,select{cursor:pointer}button[aria-pressed=true]{background:#172c35;border-color:#172c35;color:white}section{color:var(--muted);font-size:14px;margin-bottom:12px}#results{border-radius:14px;border:1px solid var(--rule);overflow:hidden;background:var(--paper);margin-bottom:42px}article{padding:19px 23px;border-bottom:1px solid var(--rule);gap:5px 24px}article:last-child{border:0}article>div{flex:1;min-width:0}.meta,.links{color:var(--muted);font-size:13px;gap:6px 12px}.meta b{background:var(--tint);color:var(--ink);border-radius:6px;padding:1px 8px}.meta b.s{color:#5267a2;background:#eef1fb}h2{font:600 17px/1.48 Georgia,serif;margin:6px 0;overflow-wrap:anywhere}h2 a{color:inherit}.go{font-weight:600;background:var(--tint);border-radius:9px;padding:7px 14px}.links{overflow-wrap:anywhere}#results:empty:after{display:block;content:'未找到匹配的论文，请更换关键词或清空筛选。';padding:32px}
+@media(max-width:740px){article{display:block;padding:15px}.go{display:inline-block;margin-top:10px}input{flex-basis:100%;order:-1}.bar button,.bar select{padding:6px 9px;font-size:13px}h1{font-size:28px}}
+@media(prefers-color-scheme:dark){:root{background:#111c22;color:#eff7f5;--paper:#192932;--ink:#7fddc8;--tint:#193e3d;--muted:#b9c9d2;--rule:#334750}button[aria-pressed=true]{background:#137469}}
+</style>
+<header><nav><a href="../index.html">Omics Figure Gallery</a><a href="../index.html">返回画廊 ↗</a></nav>
+<h1>论文索引</h1><p id="summary"></p>
+<p>点击图号进入对应分馆。空间馆的原图与逐格解读仅在本机提供，题录可跳转至原文。引用前请核对原文图注及许可。</p></header>
+<main><div class="bar"><button data-filter="" aria-pressed="true">全部</button><button data-filter="bulk">Bulk RNA-seq</button><button data-filter="spatial">空间转录组</button>
+<input type="search" id="query" aria-label="搜索论文" placeholder="搜索标题、作者、期刊、模板或 DOI">
+<select aria-label="发表年份" id="year"><option value="">全部年份</option></select><button id="clear">清空</button></div>
+<section><strong id="status" role="status"></strong><span>论文按 DOI 去重，同一篇论文在两个分馆分别计图。</span></section>
+<div id="results"></div></main>
+<script>
+const records=/* records */;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const unique=(list,key)=>new Set(list.map(p=>p[key])).size;
+let current='';
+$('summary').textContent=unique(records,'doi')+' 篇论文　·　'+records.length+' 张组图　·　'+unique(records,'journal')+' 本期刊';
+for(const year of [...new Set(records.map(p=>String(p.year)))].sort().reverse())$('year').add(new Option(year,year));
+function draw(){
+ const q=$('query').value.trim().toLowerCase().replace(/^https?:\/\/(?:dx\.)?doi\.org\//,'').split(/\s+/);
+ const rows=records.filter(p=>(!current||current===p.gallery)&&(!$('year').value||String(p.year)===$('year').value)&&
+   q.every(k=>[p.doi,p.author,p.title,p.journal,p.plan,p.fig,p.extra].join(' ').toLowerCase().includes(k)));
+ $('status').textContent=unique(rows,'doi')+' 篇论文 · '+rows.length+' 张组图';
+ for(const b of document.querySelectorAll('[data-filter]'))b.setAttribute('aria-pressed',String(b.dataset.filter===current));
+ $('results').innerHTML=rows.map(p=>{
+  const spatial=p.gallery==='spatial',url='../'+p.gallery+'.html#fig-'+p.doi;
+  return '<article><div><div class="meta"><b class="'+(spatial?'s':'')+'">'+(spatial?'空间转录组':'Bulk RNA-seq')+'</b>'+
+   '<span>'+esc(p.journal)+' · '+p.year+'</span><span>'+esc(p.author)+' et al.</span><span>'+esc(p.plan)+'</span></div>'+
+   '<h2><a href="'+url+'">'+esc(p.title)+'</a></h2><div class="links"><a href="https://doi.org/'+p.doi+'">'+p.doi+'</a>'+
+   '<a href="'+esc(p.source)+'">原文与图注 ↗</a><span>'+esc(p.extra)+'</span></div></div>'+
+   '<a class="go" href="'+url+'">'+esc(p.fig)+' →</a></article>';
+ }).join('');
+}
+for(const b of document.querySelectorAll('[data-filter]')){
+ const key=b.dataset.filter;
+ b.textContent+=' '+records.filter(p=>!key||p.gallery===key).length;
+ b.onclick=()=>{current=key;draw()};
+}
+$('query').oninput=$('year').onchange=draw;
+$('clear').onclick=()=>{current='';$('query').value=$('year').value='';draw()};
+draw();
+</script></html>

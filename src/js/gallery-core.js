@@ -102,7 +102,7 @@ function art(it,step=-1){
  return '<button class="art" '+action(it,step)+' aria-label="查看 '+safe(it.demo?it.q:it.author+' 等的 Fig. '+it.fig)+' 组图拆解"><img loading="lazy" decoding="async" src="'+(it.thumb||it.src)+'" width="'+it.width+'" height="'+it.height+'" alt="'+safe(it.demo?it.q:it.title+' · Fig. '+it.fig)+'"><span class="expand">'+icon('fit')+'</span></button>'
 }
 function card(it){
- return '<article class="card" data-id="'+it.id+'">'+meta(it)+'<div class="topicHead"><button class="question" '+action(it)+'>'+it.q+'</button><p class="route">'+it.route+'</p></div>'+art(it)+'<div class="cardBody"><div class="byline"><span>'+it.topic+'</span>'+it.tags.slice(0,2).map(t=>'<span>'+t+'</span>').join('')+'<button class="jump" '+action(it)+'>组图拆解 →</button></div>'+palette(it)+'</div></article>'
+ return '<article class="card" data-id="'+it.id+'">'+meta(it)+'<div class="topicHead"><button class="question" '+action(it)+'>'+it.q+'</button><p class="route">'+it.route+'</p></div>'+art(it)+'<div class="cardBody"><div class="byline"><span>'+it.topic+'</span>'+it.tags.slice(0,2).map(t=>'<span>'+t+'</span>').join('')+'<button class="jump" '+action(it)+'>'+(it.sourceOnly?'论文索引':'组图拆解')+' →</button></div>'+palette(it)+'</div></article>'
 }
 function countColumns(){
  let w=innerWidth;
@@ -233,7 +233,8 @@ function openDetail(id,step=-1){
   copyLink.title='复制当前组图链接';
   copyLink.onclick=()=>copyText(it.demo||it.localPreview||document.querySelector('.preview-note')||it.basis&&location.protocol==='file:'?directURL.href:publicLink(directURL.hash),'组图链接');
  }
- $('outline').onclick=copyOutline;$('prev').onclick=()=>browse(-1);$('next').onclick=()=>browse(1);
+ if($('outline'))$('outline').onclick=copyOutline;
+ $('prev').onclick=()=>browse(-1);$('next').onclick=()=>browse(1);
  $('prev').disabled=$('next').disabled=sequence.length===1;
  $('close').onclick=()=>detail.close();if(!detail.open)detail.showModal();
  $('close').focus({preventScroll:true});focusStep(step);

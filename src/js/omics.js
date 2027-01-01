@@ -11,7 +11,11 @@
  <g fill="#067b72"><circle cx="12" cy="13" r="2.1"/><circle cx="20" cy="19" r="1.6"/><circle cx="23" cy="10" r="1.8"/><rect x="9" y="34" width="4" height="11" rx="1"/><rect x="15" y="30" width="4" height="15" rx="1" fill="#5397c6"/><rect x="21" y="38" width="4" height="7" rx="1" fill="#edb257"/></g>
  <path fill="#347eb4" d="M30 9h7v7h-7z"/><path fill="#a2ced6" d="M38 9h7v7h-7z"/><path fill="#f5c79d" d="M30 17h7v7h-7z"/><path fill="#d56853" d="M38 17h7v7h-7z"/>
  </svg>`;
-  const version=`<button class="preview-btn" type="button" aria-haspopup="dialog" aria-controls="previewDialog"><i data-icon="history"></i>v0.5.0 预览</button>`;
+  const {version:tag,stage,stable}=document.body.dataset;
+  const preview=stage==='preview';
+  const count=id=>document.querySelector('[data-count="'+id+'"]').textContent;
+  const date=document.querySelector('.omics-footer .preview-btn').textContent.split('更新于 ').pop();
+  const version=`<button class="preview-btn" type="button" aria-haspopup="dialog" aria-controls="previewDialog"><i data-icon="history"></i>${tag}${preview?' 预览':''}</button>`;
   $('siteHeader').innerHTML=`
     <div class="site-bar">
       <a class="site-brand" href="index.html" aria-label="组学首页">${logo}<strong lang="en">Omics Figure Gallery</strong><span>生信技能树出品</span></a>
@@ -37,11 +41,10 @@
     <dialog id="previewDialog" class="info-dialog" aria-labelledby="previewTitle">
       <form method="dialog"><button class="ico x" aria-label="关闭版本记录" autofocus><i data-icon="x"></i></button></form>
       <h2 id="previewTitle">版本记录</h2>
-      <section class="release"><h3>v0.5.0<small>本地预览</small><time datetime="2026-12-30">2026-12-30</time></h3>
-       <ul><li>组学首页提供常规转录组和空间转录组两个入口。</li><li>空间转录组开放逐格读图示例，论文组图尚未收录。</li></ul>
-      </section>
-      <section class="release"><h3>v0.4.0<small>线上正式版</small><time datetime="2026-12-30">2026-12-30</time></h3>
-        <p>常规转录组已支持主补图取舍、证据检查、图题草稿与工作台导出。</p>
+      <section class="release"><h3>${tag}<small>${preview?'本地预览':'当前版本'}</small><time datetime="${date}">${date}</time></h3>
+        <p>常规转录组 · ${count('bulk')}　空间转录组 · ${count('spatial')}</p>
+        <p>同一篇论文在不同分馆分别选图。教学示例单列，空间原图与详细解读仅在配有本机资料时显示。</p>
+        ${preview?'<p>线上正式版 '+stable+'</p>':''}
         <a href="https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases" target="_blank" rel="noopener">查看全部发布记录 ↗</a>
       </section>
     </dialog>`);
