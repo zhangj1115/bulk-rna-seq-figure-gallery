@@ -8,14 +8,6 @@
 
 **A gallery of figure ideas to help you tell a compelling scientific story with omics data.**
 
-### 💖 Sponsorship and resources
-
-**Help keep the figures, panel guides and templates free for everyone.**
-
-We welcome **financial sponsorship, access to AI models or API credits, and cloud computing resources** from individuals and organizations. Your support helps us search for new papers each month, write panel guides and improve the figure planning and color palette tools. You can also star the repository, suggest a figure or share the gallery with your lab.
-
-[❤️ Ways to help](#support) · [Offer resources](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new?title=Resource%20support)
-
 [**常规转录组（Bulk RNA-seq）**](bulk.html) · 150 figures　·　[**空间转录组（Spatial Transcriptomics）**](spatial.html) · 200 figures
 
 [![Figures 350](https://img.shields.io/badge/Figures-350-0c766d)](docs/figures.html) [![Papers 349](https://img.shields.io/badge/Papers-349-314555)](docs/figures.html) [![Templates 24](https://img.shields.io/badge/Templates-24-366caa)](#templates) [![Journals 34](https://img.shields.io/badge/Journals-34-7652a4)](docs/figures.html) [![Comparisons 9](https://img.shields.io/badge/Comparisons-9-a15a27)](bulk.html#pairs) [![Simulated 3](https://img.shields.io/badge/Simulated-3-6f5395)](spatial.html#pairs) [![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)

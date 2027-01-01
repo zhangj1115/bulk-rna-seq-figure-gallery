@@ -8,14 +8,6 @@
 
 **一个专门教你如何用组学数据讲好科研故事的组图灵感库。**
 
-### 💖 寻求赞助与资源支持
-
-**让论文组图、逐格解读和组图模板持续免费开放。**
-
-欢迎个人和机构提供 **资金赞助、AI 模型或 API 额度、云算力**，帮助我们每月检索新论文、补充逐图解读，持续改进组图和配色工具。也欢迎点亮 Star、推荐好图，或把画廊分享给课题组同伴。
-
-[♡ 了解支持方式](#support)　·　[联系作者提供资源](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new?title=Resource%20support)
-
 [**常规转录组（Bulk RNA-seq）**](bulk.html) · 150 张　·　[**空间转录组（Spatial Transcriptomics）**](spatial.html) · 200 张
 
 [![Figures 350](https://img.shields.io/badge/Figures-350-0c766d)](docs/figures.html) [![Papers 349](https://img.shields.io/badge/Papers-349-314555)](docs/figures.html) [![Templates 24](https://img.shields.io/badge/Templates-24-366caa)](#templates) [![Journals 34](https://img.shields.io/badge/Journals-34-7652a4)](docs/figures.html) [![Comparisons 9](https://img.shields.io/badge/Comparisons-9-a15a27)](bulk.html#pairs) [![Simulated 3](https://img.shields.io/badge/Simulated-3-6f5395)](spatial.html#pairs) [![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)
