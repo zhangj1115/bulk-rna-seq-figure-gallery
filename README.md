@@ -10,7 +10,7 @@
 
 [**常规转录组（Bulk RNA-seq）**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/bulk.html) · 150 张　·　[**空间转录组（Spatial Transcriptomics）**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/spatial.html) · 200 张
 
-[![Release v0.5.1](https://img.shields.io/badge/Release-v0.5.1-314555)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/v0.5.1) [![Figures 350](https://img.shields.io/badge/Figures-350-0c766d)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/docs/figures.html) [![Papers 349](https://img.shields.io/badge/Papers-349-314555)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/docs/figures.html) [![Templates 24](https://img.shields.io/badge/Templates-24-366caa)](#templates) [![Journals 34](https://img.shields.io/badge/Journals-34-7652a4)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/docs/figures.html) [![Comparisons 9](https://img.shields.io/badge/Comparisons-9-a15a27)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/bulk.html#pairs) [![Simulated 3](https://img.shields.io/badge/Simulated-3-6f5395)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/spatial.html#pairs) [![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)
+[![Release v0.5.2](https://img.shields.io/badge/Release-v0.5.2-314555)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/v0.5.2) [![Figures 350](https://img.shields.io/badge/Figures-350-0c766d)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/docs/figures.html) [![Papers 349](https://img.shields.io/badge/Papers-349-314555)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/docs/figures.html) [![Templates 24](https://img.shields.io/badge/Templates-24-366caa)](#templates) [![Journals 34](https://img.shields.io/badge/Journals-34-7652a4)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/docs/figures.html) [![Comparisons 9](https://img.shields.io/badge/Comparisons-9-a15a27)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/bulk.html#pairs) [![Simulated 3](https://img.shields.io/badge/Simulated-3-6f5395)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/spatial.html#pairs) [![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)
 
 [**🏠 组学总首页**](index.html)　·　[**🌐 打开在线画廊**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)　·　[**🧩 选组图模板**](#templates)　·　[**🔍 同图型对读**](#comparisons)　·　[**📚 论文索引**](docs/figures.html)　·　[**❤️ 支持作者**](#support)
 
@@ -33,7 +33,7 @@
 | [常规转录组（Bulk RNA-seq）](bulk.html) | 正式收录 | 2019–2026 | 27 | 150 | 494 | [12](bulk.html#templates) | [9](bulk.html#pairs) |
 | [空间转录组（Spatial Transcriptomics）](spatial.html) | 正式收录 | 2022–2026 | 24 | 200 | 1620 | [12](spatial.html#templates) | [3](spatial.html#pairs) 模拟 |
 
-另有 **4 个模拟教学示例**，不计入论文和组图。双馆索引包含全部收录记录。点击任一组图即可逐格阅读。空间馆有 120 张原图可直接查看，其余可对照面板示意和原文图页。
+另有 **4 个模拟教学示例**，不计入论文和组图。双馆索引包含全部收录记录。点击任一组图即可逐格阅读。空间馆有 200 张论文原图可直接查看，点击面板即可定位对应解读。
 
 **分出版系列看组图**
 
@@ -102,7 +102,7 @@
 
 - 按 `/` 搜索，多个关键词用空格隔开。打开组图后，按 `←`、`→` 切换，按 `Esc` 关闭。
 - 点击色块复制 HEX，点击 `R` 复制整组配色向量。色值从原图像素近似提取。
-- [下载项目 ZIP](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/heads/main.zip)，解压后打开 `index.html`。公开包提供双馆逐格解读、可直接展示的原图、组图模板和模拟示例。查看期刊原文需要联网。
+- [下载项目 ZIP](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/heads/main.zip)，解压后打开 `index.html`。公开包提供双馆逐格解读、论文原图、组图模板和模拟示例。查看期刊原文需要联网。
 - 需要保留特定版本时，可查阅[更新记录](CHANGELOG.md)，从 [GitHub Releases](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases) 下载对应版本。要生成双馆单文件离线版，安装 Node.js 后在项目根目录运行 `node scripts/package-offline.mjs`。
 
 </details>

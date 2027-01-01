@@ -917,7 +917,18 @@ window.spatialGuides={
     "read": "I 把主成分投回前后、背腹和内外方向。J 读PC1两端高载荷基因。K 比较两物种基因与位置的相关方向。",
     "loss": "缺少判断「表达梯度方向是否保守」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#B4849C",
+   "#FCFC0C",
+   "#E4B4CC",
+   "#FCFCB4",
+   "#6C549C"
+  ],
+  "hashes": {
+   "10.1016_j.neuron.2025.12.032.jpg": "f8fa8d2cffd87d878a40dc475530374a7b49f40af0fbdbd8df2929e7a0baa67e",
+   "10.1016_j.neuron.2025.12.032-thumb.jpg": "cd50f2f927916ca6c796ebb8e27cb1f90170483afdfeb0919174db2111170ff5"
+  }
  },
  "10.1126/science.abp9444": {
   "fig": "Fig. 3",
@@ -1101,7 +1112,18 @@ window.spatialGuides={
     "read": "F 看发育和再生来源细胞在状态图中的重叠。G 沿第2天伤缘对照Tnc与Sdc1相邻信号。H 回到第5与20天的同一边界核对信号。",
     "loss": "缺少判断「早期排列能否延续」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#6C0C3C",
+   "#84543C",
+   "#9C9C54",
+   "#0C8484",
+   "#6C2484"
+  ],
+  "hashes": {
+   "10.1126_science.abp9444.jpg": "d262211e9ad331e174799e15451a67a44b9790646f1466e7a9ea9536e00e7faa",
+   "10.1126_science.abp9444-thumb.jpg": "eaac1414b92ca9f465988fc63b8418c85c139cb1621811a426115eb3182a7986"
+  }
  },
  "10.1126/science.adf1226": {
   "fig": "Fig. 2",
@@ -1193,7 +1215,18 @@ window.spatialGuides={
     "read": "64个簇的位置依据",
     "loss": "只能认出组织区，无法给64个簇分配位置。"
    }
-  ]
+  ],
+  "palette": [
+   "#FCFC9C",
+   "#E4B49C",
+   "#0C9C9C",
+   "#84B43C",
+   "#FCE454"
+  ],
+  "hashes": {
+   "10.1126_science.adf1226.jpg": "e1e3fd4eb7724644bba17ffc13b188bcab9509798a271805ecf32046c506199c",
+   "10.1126_science.adf1226-thumb.jpg": "6c9e70a8b8dfc3162b7d2aa956ef6e15fc3a18222c215bd06ffdaefb19781e3c"
+  }
  },
  "10.1126/science.adf8486": {
   "fig": "Fig. 3",
@@ -1371,7 +1404,18 @@ window.spatialGuides={
     "read": "G 按患者比较配对轻重链的空间相关。H 对齐两组配对链的实际切片热点。",
     "loss": "缺少判断「高相关是否由相同局部区域贡献」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#9C84B4",
+   "#6C2424",
+   "#E46C6C",
+   "#9C546C",
+   "#0C9CCC"
+  ],
+  "hashes": {
+   "10.1126_science.adf8486.jpg": "6b5d467f49b088cd4ab68e6321035f268940fdfa10e118fbf01c88d49b5897b0",
+   "10.1126_science.adf8486-thumb.jpg": "0d8215ef1349e0f841d39f465909f92d5d2a5ebfd66e41ca54aa3e64257a5875"
+  }
  },
  "10.1126/science.adt3439": {
   "fig": "Fig. 6",
@@ -1517,7 +1561,18 @@ window.spatialGuides={
     "read": "胚层内的流线 → 两个外包阶段的差异",
     "loss": "无法判断同一流线解释能否跨时期沿用。"
    }
-  ]
+  ],
+  "palette": [
+   "#E49CCC",
+   "#CC9C84",
+   "#9C5454",
+   "#8484E4",
+   "#E4E4B4"
+  ],
+  "hashes": {
+   "10.1126_science.adt3439.jpg": "8fbd647901ab01a7537218d29cb3c14e958c6ec588e59c5ed93c5d3ca73f62a7",
+   "10.1126_science.adt3439-thumb.jpg": "27cf18b9d51ea2bde61961a3d24c763de24171b09e2c1d809df0d162c241dd83"
+  }
  },
  "10.1126/science.aea2673": {
   "fig": "Fig. 1",
@@ -1695,7 +1750,18 @@ window.spatialGuides={
     "read": "F 沿多个切面辨认皮层区。G 同一层内跨区比较点和区间。H 对齐层间过渡、细胞图和组成热图。",
     "loss": "缺少判断「界线是否伴随细胞类型替换」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#FCE424",
+   "#9CCCE4",
+   "#24843C",
+   "#B4846C",
+   "#FCCCB4"
+  ],
+  "hashes": {
+   "10.1126_science.aea2673.jpg": "f809eda13df5fb92016da58784cd92c7d7a26f70fae6ce050abed4448c03df58",
+   "10.1126_science.aea2673-thumb.jpg": "82b1f2599119ecb581e9cd4eeec6588aa9fffeaa1df673237728271ebba9001e"
+  }
  },
  "10.1126/science.aeg1125": {
   "fig": "Fig. 1",
@@ -1857,7 +1923,18 @@ window.spatialGuides={
     "read": "全身空间参照 → 局部解剖核验",
     "loss": "解离后的分类失去解剖检验。"
    }
-  ]
+  ],
+  "palette": [
+   "#CC5454",
+   "#6C9CCC",
+   "#FCB424",
+   "#3C6C84",
+   "#CC849C"
+  ],
+  "hashes": {
+   "10.1126_science.aeg1125.jpg": "aacca9909fb6eea290061c0bacc39eb1a5160afba6030ff43338f7f4615f93c9",
+   "10.1126_science.aeg1125-thumb.jpg": "f73f17e26d50a4f66f4293588ed4bcbc0f3e7c4121b078998f3b66b4c6daa13f"
+  }
  },
  "10.1126/scitranslmed.adg1323": {
   "fig": "Fig. 2",
@@ -2019,7 +2096,18 @@ window.spatialGuides={
     "read": "F 对齐半乳糖凝集素和补体等分子热区。G 按同一基因比较两组各脑区标准化值。",
     "loss": "缺少判断「相同区域在对照中的本底」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#6C6C9C",
+   "#9CCCCC",
+   "#9C2454",
+   "#CC9C84",
+   "#FCCCB4"
+  ],
+  "hashes": {
+   "10.1126_scitranslmed.adg1323.jpg": "99fd7334081f922b3e44b2774e832f583f11a14c24f0a97ff23a185cd6c5501e",
+   "10.1126_scitranslmed.adg1323-thumb.jpg": "7e17b661bfb32be25912f842abeec70dd12b5682388db6aea8416117f762cf72"
+  }
  },
  "10.1126/scitranslmed.adp6864": {
   "fig": "Fig. 2",
@@ -2197,7 +2285,18 @@ window.spatialGuides={
     "read": "F 核对球内增殖标志。G 按热图检查培养后的身份程序。H 逐通道辨认诱导后的视网膜标志。",
     "loss": "缺少判断「从自我扩增推到分化潜力的依据」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#24246C",
+   "#FC9C9C",
+   "#8484CC",
+   "#E43C24",
+   "#54549C"
+  ],
+  "hashes": {
+   "10.1126_scitranslmed.adp6864.jpg": "918ac97d09df275ad6bd1bfab78ba4013dba8a62c6a4e2baa8bd4eb0c80b8aed",
+   "10.1126_scitranslmed.adp6864-thumb.jpg": "95ad93fa9c26a4f378a764a1714f1bdd97bebffc6704b9b51a15ad56372aff85"
+  }
  },
  "10.1016/j.ccell.2024.04.012": {
   "fig": "Fig. 6",
@@ -2635,7 +2734,18 @@ window.spatialGuides={
     "read": "受体体细胞高频突变 → 抗体亲和力评分 → 受体多样性 → 克隆规模构成",
     "loss": "不能区分大量独立细胞和少数克隆扩增。"
    }
-  ]
+  ],
+  "palette": [
+   "#846CB4",
+   "#84CCE4",
+   "#0C0C6C",
+   "#FCCCB4",
+   "#E4CC6C"
+  ],
+  "hashes": {
+   "10.1016_j.ccell.2024.07.006.jpg": "396e600c5f518f27d8229a0056fef93b114a14cd0a8aab9671854164b0095100",
+   "10.1016_j.ccell.2024.07.006-thumb.jpg": "3c197c0d11e989cd07fea75a64867f2f3348b3374b3e9671e810bbaf0674bacf"
+  }
  },
  "10.1016/j.ccell.2025.02.009": {
   "fig": "Fig. 4",
@@ -3225,7 +3335,18 @@ window.spatialGuides={
     "read": "D 对齐五期切片中的主要群。E 按细分类型逐列回查同一脑区。",
     "loss": "缺少判断「大区标签掩盖的局部差异」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#FCCC0C",
+   "#FCE454",
+   "#B49C54",
+   "#FC6C6C",
+   "#E4B49C"
+  ],
+  "hashes": {
+   "10.1016_j.cell.2023.11.016.jpg": "1bce20322012b3f38877760169801386c9fcf3461aa641953f1b2903fbed3daa",
+   "10.1016_j.cell.2023.11.016-thumb.jpg": "a5ce8bf1295f1d46f392c7e5dbbc3bccb6ee99c970a0e5fe23703a602015f2ce"
+  }
  },
  "10.1016/j.cell.2024.01.021": {
   "fig": "Fig. 3",
@@ -3765,7 +3886,18 @@ window.spatialGuides={
     "read": "J 随距离增加评分下降。K 检查两分布的重叠和偏移。L 配对箱图和局部地图，近中心熵较高。M 对照左侧热点与右侧逐样本占比。",
     "loss": "缺少判断「复查涵盖哪些组织」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#FCCC9C",
+   "#CC3C3C",
+   "#E4846C",
+   "#9C0C0C",
+   "#0C9CE4"
+  ],
+  "hashes": {
+   "10.1016_j.cell.2024.10.019.jpg": "cb821cb276f8dedd4ce8d926d03828ba386e25814a59c86125d71ff8ad2d02ba",
+   "10.1016_j.cell.2024.10.019-thumb.jpg": "df6f7c64526ec4e772556663026015cb1f76df8020cdadc4fae00220e96d043f"
+  }
  },
  "10.1016/j.cell.2025.08.008": {
   "fig": "Fig. 2",
@@ -5189,7 +5321,18 @@ window.spatialGuides={
     "read": "C 对照A持续升、B下降与C晚升及左侧GO条目。",
     "loss": "缺少判断「不同时间轨迹的功能指向」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#84B4CC",
+   "#FCB46C",
+   "#6CB46C",
+   "#E42424",
+   "#CC6C54"
+  ],
+  "hashes": {
+   "10.1016_j.devcel.2024.05.016.jpg": "01e257b82a8a4f537990949beaf4377dda2dc2244c27e843f077f4d83c213c49",
+   "10.1016_j.devcel.2024.05.016-thumb.jpg": "c07cb379a02cfa06ff17f698006c00fd151e2a164b19b72b66f0e5d385071758"
+  }
  },
  "10.1016/j.immuni.2022.02.001": {
   "fig": "Fig. 3",
@@ -5351,7 +5494,18 @@ window.spatialGuides={
     "read": "重链序列亲缘 → 共有家族的空间跨度",
     "loss": "共同家族是否跨越组织边界仍未知。"
    }
-  ]
+  ],
+  "palette": [
+   "#6C2454",
+   "#E4CC9C",
+   "#CC9C24",
+   "#B45454",
+   "#6C6C0C"
+  ],
+  "hashes": {
+   "10.1016_j.immuni.2022.02.001.jpg": "129871ae08acb242a2f4a5c8352a547de2272af12aba6baefd6fc0f61fb2cb70",
+   "10.1016_j.immuni.2022.02.001-thumb.jpg": "820471e531b90b83b4671c4a4d300cf5ff58356d1823b362297952b3bb39b0b4"
+  }
  },
  "10.1016/j.immuni.2022.11.002": {
   "fig": "Fig. 6",
@@ -5757,7 +5911,18 @@ window.spatialGuides={
     "read": "J 对齐GS、CYP2E1与增殖标志。K 分别核对恢复面积和增殖份额。",
     "loss": "缺少判断「中央区重建是否伴随增殖变化」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#CC84CC",
+   "#FCE4B4",
+   "#B4E49C",
+   "#6CB484",
+   "#6C0C24"
+  ],
+  "hashes": {
+   "10.1016_j.stem.2024.01.013.jpg": "aaa7209574fa75496b82936bdfe4dc68f526af5c1e2ff30c0005bdf5f2f575ba",
+   "10.1016_j.stem.2024.01.013-thumb.jpg": "e26469b725039c74514c3afa2509ffaa64c14707bfef17e8bd7ef6761d024658"
+  }
  },
  "10.1016/j.stem.2025.12.015": {
   "fig": "Fig. 5",
@@ -6227,7 +6392,18 @@ window.spatialGuides={
     "read": "m 按条件对齐正常壁与帽的同一行。n 对齐三种条件下的中膜和核心。",
     "loss": "缺少判断「核心特征是否随清除减弱」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#B4B4FC",
+   "#FCB4B4",
+   "#6C6CFC",
+   "#FC6C6C",
+   "#FC0C0C"
+  ],
+  "hashes": {
+   "10.1038_s43587-025-00889-z.jpg": "18173a59b1652d93d1bd1e346f350dd7153772595ed90bdaaf54a4c151ff7e8f",
+   "10.1038_s43587-025-00889-z-thumb.jpg": "1a42bb2d84a4e02f3506de3fa5fb87efa3627368b46ec595eb99281920e203a2"
+  }
  },
  "10.1038/s44161-022-00160-3": {
   "fig": "Fig. 1",
@@ -6459,7 +6635,18 @@ window.spatialGuides={
     "read": "边界局部结构 → 跨边界的分数剖面 → 相邻点位的组成",
     "loss": "整张切片的颜色不能区分缓慢过渡和突变。"
    }
-  ]
+  ],
+  "palette": [
+   "#54549C",
+   "#E4B4B4",
+   "#9C2454",
+   "#CC846C",
+   "#549C84"
+  ],
+  "hashes": {
+   "10.1038_s44161-022-00160-3.jpg": "5920306efb0365f50a5312cdcd0e3472f878241e8025d4d6efd36b052f7fec30",
+   "10.1038_s44161-022-00160-3-thumb.jpg": "76d4f7637a617a80da3000f1a673cef533a31ac227fe6d6cd277350e649b28d7"
+  }
  },
  "10.1126/science.adh1938": {
   "fig": "Fig. 1",
@@ -6589,7 +6776,18 @@ window.spatialGuides={
     "read": "算法域与人工层次",
     "loss": "配准效果只能靠视觉印象。"
    }
-  ]
+  ],
+  "palette": [
+   "#E49C6C",
+   "#B46C9C",
+   "#6C84B4",
+   "#6C3C84",
+   "#E45454"
+  ],
+  "hashes": {
+   "10.1126_science.adh1938.jpg": "d4b7c2f70eb269f01ec14108eaef93a8ef463389de0e8fa6146c33b27cb6b4d4",
+   "10.1126_science.adh1938-thumb.jpg": "5c5579d5ead9071e50922af0e19da9835e10bfadd3c6b1befd0be5c4f20a0105"
+  }
  },
  "10.1038/s41588-025-02225-y": {
   "fig": "Fig. 4",
@@ -6719,7 +6917,18 @@ window.spatialGuides={
     "read": "e 先看灰色共有部分，再读橙绿两侧。",
     "loss": "缺少判断「狭窄与非狭窄的相对份额」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#B4CCE4",
+   "#243C9C",
+   "#FCFCB4",
+   "#B484B4",
+   "#249CE4"
+  ],
+  "hashes": {
+   "10.1038_s41588-025-02225-y.jpg": "860e5241226f18c916b890654ee41eed660bbc7c567a34420861b5550d4aed08",
+   "10.1038_s41588-025-02225-y-thumb.jpg": "a7df1b5300b4fadec148ad02151f29a123d8e06d196320e7dd8e9b3649ec0086"
+  }
  },
  "10.1126/sciimmunol.abq7991": {
   "fig": "Fig. 1",
@@ -6935,7 +7144,18 @@ window.spatialGuides={
     "read": "I 换脂肪专门参考读第2簇。J 按KEGG条目检查脂肪区代谢特征。",
     "loss": "缺少判断「功能能否支持组织注释」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#6C549C",
+   "#B4E4FC",
+   "#6CB43C",
+   "#FCE4CC",
+   "#CC2424"
+  ],
+  "hashes": {
+   "10.1126_sciimmunol.abq7991.jpg": "495a28244c4bc7ec2bb33e7e79fe92332f20c00e9afc5bf558c362668bee1a67",
+   "10.1126_sciimmunol.abq7991-thumb.jpg": "98e1328cda19f4453317403761e4618cb3f0b92f5d602bc877b7ad649806abff"
+  }
  },
  "10.1016/j.cell.2024.03.029": {
   "fig": "Fig. 2",
@@ -7065,7 +7285,20 @@ window.spatialGuides={
     "read": "E 对照同一肿瘤ZH881的多张地图与比例柱。",
     "loss": "缺少判断「一片能否代表整瘤」的依据。"
    }
-  ]
+  ],
+  "license": "by/4.0",
+  "palette": [
+   "#FCB40C",
+   "#FCCCB4",
+   "#CC5454",
+   "#3C0C6C",
+   "#84B454"
+  ],
+  "hashes": {
+   "10.1016_j.cell.2024.03.029.jpg": "8ba20842658e22e38eec5871b981a4c5d2ceaed7d82c7500ac7f17215b96457a",
+   "10.1016_j.cell.2024.03.029-thumb.jpg": "9325b3083f0c372c84feda50dba1c2a4538ce9600a5778ff19c7267c1b9adab5"
+  },
+  "credit": "使用 BioRender 绘制部分示意图"
  },
  "10.1038/s41586-025-08927-x": {
   "fig": "Fig. 5",
@@ -7227,7 +7460,18 @@ window.spatialGuides={
     "read": "e 在84个视野中逐行核对表达来源。f 分开标注myCAF和iCAF，白框引向局部。g 在两个视野查找带转录本的相邻细胞。",
     "loss": "缺少判断「表达信号能否在细胞尺度相遇」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#E4E454",
+   "#546C9C",
+   "#E4243C",
+   "#6C0C0C",
+   "#24B454"
+  ],
+  "hashes": {
+   "10.1038_s41586-025-08927-x.jpg": "2f2ef7acc3cccf06feeb478f86f50c89994a9efd1ec1b601f63e330ecabf2400",
+   "10.1038_s41586-025-08927-x-thumb.jpg": "ccaa8f0e700bc1f740c198f08bda3408f8d181197cd0a989dee29f6181dbefcc"
+  }
  },
  "10.1016/j.cell.2022.06.007": {
   "fig": "Fig. 6",
@@ -7421,7 +7665,18 @@ window.spatialGuides={
     "read": "H 在ECM01依次核对MHC-I、TIMP1、干扰素和趋化程序。I MBM13中糖酵解与氧化磷酸化高分区错开。",
     "loss": "缺少判断「恶性细胞富集区内的代谢差异」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#9C8454",
+   "#CCB484",
+   "#843C3C",
+   "#FCFCB4",
+   "#3C546C"
+  ],
+  "hashes": {
+   "10.1016_j.cell.2022.06.007.jpg": "8b632e6049c9d2fa216d5e6c65dde97b787bdc71356895c49663b53b15841104",
+   "10.1016_j.cell.2022.06.007-thumb.jpg": "5c353b19522415448b656ee3537ab470c9f0aa8f5e9e72da58bb5665b30e5520"
+  }
  },
  "10.1016/j.cell.2023.11.006": {
   "fig": "Fig. 5",
@@ -7843,7 +8098,18 @@ window.spatialGuides={
     "read": "d 核对核染、上皮和免疫通道。e 沿橙框放大RNA点与细胞轮廓。",
     "loss": "缺少判断「转录本能否落实到细胞」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#B484B4",
+   "#0C0C6C",
+   "#0C6C0C",
+   "#54843C",
+   "#84CCCC"
+  ],
+  "hashes": {
+   "10.1038_s41588-024-01890-9.jpg": "90b48d8f57f0c6c710e0354b15105374c6e31449b02ee852500c4a53cfe24c92",
+   "10.1038_s41588-024-01890-9-thumb.jpg": "b2947ba09c3a4f8e1dc096da6d2795b423c1bf11a958c212c57c4d2009e5794a"
+  }
  },
  "10.1126/scitranslmed.ady7524": {
   "fig": "Fig. 1",
@@ -7919,7 +8185,18 @@ window.spatialGuides={
     "read": "B 逐列比较原始染色、CK阳性选择及最终轮廓。",
     "loss": "缺少判断「表达测自整个区域还是上皮部分」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#CC9CCC",
+   "#0C6C0C",
+   "#FCCCFC",
+   "#84549C",
+   "#6CB4B4"
+  ],
+  "hashes": {
+   "10.1126_scitranslmed.ady7524.jpg": "863cb2604d3409140076bdd1efedde76da86b648546bbc92114368656a9fd89f",
+   "10.1126_scitranslmed.ady7524-thumb.jpg": "cf17b97675e041bf3b59080a2d2695672168492f4a07dd61d9dfe140c0aaaa29"
+  }
  },
  "10.1016/j.ccell.2026.08.005": {
   "fig": "Fig. 1",
@@ -8049,7 +8326,20 @@ window.spatialGuides={
     "read": "E 以灰白质为参照对齐两张地图。",
     "loss": "缺少判断「两类程序在何处相接」的依据。"
    }
-  ]
+  ],
+  "license": "by/4.0",
+  "palette": [
+   "#54849C",
+   "#E45484",
+   "#9CCC9C",
+   "#FC9C9C",
+   "#243C6C"
+  ],
+  "hashes": {
+   "10.1016_j.ccell.2026.08.005.jpg": "73489314d9775e89d40926d76b30eb4e08ed4c9ef4716f82efb4a49dd3e2fb9a",
+   "10.1016_j.ccell.2026.08.005-thumb.jpg": "0a3ad909a1a393e7c98f3f171a3d07092ffc497705e073878e247e7640ebeb86"
+  },
+  "credit": "使用 BioRender 绘制部分示意图"
  },
  "10.1016/j.ccell.2024.11.005": {
   "fig": "Fig. 5",
@@ -8369,7 +8659,18 @@ window.spatialGuides={
     "read": "D 追踪中心点与周围点位的合并步骤。E 沿肺腺癌四栏对齐病理、富集点、分类和组成。",
     "loss": "缺少判断「点位分类是否贴合病理」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#FCE4B4",
+   "#246C3C",
+   "#CCB484",
+   "#FCE424",
+   "#24246C"
+  ],
+  "hashes": {
+   "10.1016_j.ccell.2025.03.004.jpg": "5ab9d3b8e0b3b58e7db3a97e2f113189bea4ea3ceeb5d989d3e2128bf69a206a",
+   "10.1016_j.ccell.2025.03.004-thumb.jpg": "9ac63834f545fbed7d095542f39e93c17aadb883bd0f15fe59dd5c9414ace9cd"
+  }
  },
  "10.1016/j.cell.2024.03.013": {
   "fig": "Fig. 1",
@@ -8681,7 +8982,18 @@ window.spatialGuides={
     "read": "M 拆分成纤维细胞亚型。N 逐行检查基质标志特异性。O 逐期比较各成纤维亚型份额。P 在相同肠壁方向核查基质位置。",
     "loss": "缺少判断「基质重排与损伤区的对应」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#CCB484",
+   "#548484",
+   "#9CCCE4",
+   "#CC6C6C",
+   "#FCE4B4"
+  ],
+  "hashes": {
+   "10.1016_j.cell.2024.03.013.jpg": "5f7e902203b2a867e4b2d2287e16d83f785023d94ef77d8b3b98c0a0cd0bc2fb",
+   "10.1016_j.cell.2024.03.013-thumb.jpg": "5138cab32d40e709b24d046c02717dadfdf5a76e512df206fc934f8f7dbfe7a9"
+  }
  },
  "10.1016/j.immuni.2026.05.002": {
   "fig": "Fig. 5",
@@ -8923,7 +9235,18 @@ window.spatialGuides={
     "read": "树突细胞的响应 → 配体表达来源 → 候选细胞对 → 治疗前后的近邻",
     "loss": "配体预测缺少治疗前后的局部依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#FC6C6C",
+   "#0CCC0C",
+   "#0C3C6C",
+   "#9CCCE4",
+   "#249CFC"
+  ],
+  "hashes": {
+   "10.1016_j.immuni.2026.05.002.jpg": "2268df8d97685a2e354296829d80945de32f655a5ce345bd5b929b920bb88e61",
+   "10.1016_j.immuni.2026.05.002-thumb.jpg": "3a8b733d1276623c22bd8b8b3283f0ce88dad2d6133387b30491e4b5aa4991ed"
+  }
  },
  "10.1126/sciimmunol.ads6820": {
   "fig": "Fig. 3",
@@ -9069,7 +9392,18 @@ window.spatialGuides={
     "read": "E 用CD4与初始B细胞定位免疫区。F 同尺度看六个亚群的高分区。",
     "loss": "缺少判断「包膜和髓质是否由同一亚群覆盖」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#84243C",
+   "#FC9C24",
+   "#E4B49C",
+   "#9C6C6C",
+   "#3C6C84"
+  ],
+  "hashes": {
+   "10.1126_sciimmunol.ads6820.jpg": "2bd3ede20c1d6a6f2fb46336490cb53c4b09dbf84ebee986916602bf6cffd36b",
+   "10.1126_sciimmunol.ads6820-thumb.jpg": "eec51f47ff23195a238d988f54322df53872e78131078ef929f3e567be65ac35"
+  }
  },
  "10.1038/s41588-024-01802-x": {
   "fig": "Fig. 2",
@@ -9145,7 +9479,18 @@ window.spatialGuides={
     "read": "b 按同一肾结构横读染色、基因和局部放大。",
     "loss": "缺少判断「预测能否匹配真实组织边界」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#CC84B4",
+   "#FCB4E4",
+   "#6C54CC",
+   "#9C5484",
+   "#CCCC84"
+  ],
+  "hashes": {
+   "10.1038_s41588-024-01802-x.jpg": "15b69cae3846e97aec96aee608fa2b56de0b7b4badd125c2dcacedaa2131084d",
+   "10.1038_s41588-024-01802-x-thumb.jpg": "71228f284799353fbd8ff0c1a686444223874c095331107de8f6bdae93d09beb"
+  }
  },
  "10.1038/s41586-024-08008-5": {
   "fig": "Fig. 4",
@@ -9409,7 +9754,18 @@ window.spatialGuides={
     "read": "j 区分假手术、刺激和条件缺失组。k 流式门内按成纤维总数读FAP阳性率。l 第28天三色染色配对面积统计。m 比较WGA圈出的单个心肌细胞面积。",
     "loss": "缺少判断「组织纤维化以外的肥大效应」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#FC549C",
+   "#242484",
+   "#B42424",
+   "#6C3C6C",
+   "#9CCCE4"
+  ],
+  "hashes": {
+   "10.1038_s41586-024-08008-5.jpg": "2a7d0fd550a804a5da8cc6a9e512dacfcf75df0ca81f356542e12668f25bb2e9",
+   "10.1038_s41586-024-08008-5-thumb.jpg": "486f91e3e964018ede1780900b6645ef4968fd26c4de66588671dfb26982a468"
+  }
  },
  "10.1016/j.devcel.2024.06.015": {
   "fig": "Fig. 1",
@@ -9673,7 +10029,18 @@ window.spatialGuides={
     "read": "K 上下比较内外侧通路曲线。L 定位脂肪、内皮、巨噬和平滑肌特征。M 沿相同轴追踪L的各类分数。",
     "loss": "缺少判断「细胞组成能否解释部分梯度」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#E42424",
+   "#B4CCE4",
+   "#B484B4",
+   "#6CCCCC",
+   "#FC6C54"
+  ],
+  "hashes": {
+   "10.1016_j.devcel.2024.06.015.jpg": "9aee35669f8d466301fd9e334fc85221f6ba1501aa3c2f1144c6263664e51425",
+   "10.1016_j.devcel.2024.06.015-thumb.jpg": "1ec512e9a6c7072d3154593f084edaebf82712701d4d78e164052142abbc95e9"
+  }
  },
  "10.1016/j.cell.2026.07.007": {
   "fig": "Fig. 2",
@@ -9961,7 +10328,18 @@ window.spatialGuides={
     "read": "e 对照Fn1、Spp1与C3、Pi16两端的邻域特征。",
     "loss": "缺少判断「促纤维化和消退程序的分子区别」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#6C549C",
+   "#FCE49C",
+   "#E484B4",
+   "#9CB4E4",
+   "#9CE49C"
+  ],
+  "hashes": {
+   "10.1038_s41586-025-08727-3.jpg": "e1a8ab233623e286c517527c7c7dd02c61721f43b1a4466681420c24078daa96",
+   "10.1038_s41586-025-08727-3-thumb.jpg": "331441cb5241393465e43e426976ae5389ab2665c25a4ab3eddec08d2a515312"
+  }
  },
  "10.1038/s44161-024-00428-w": {
   "fig": "Fig. 1",
@@ -10091,7 +10469,18 @@ window.spatialGuides={
     "read": "六类细胞参照 → 类型标志组合",
     "loss": "难以提出区域变化的候选细胞来源。"
    }
-  ]
+  ],
+  "palette": [
+   "#54549C",
+   "#E4B49C",
+   "#CC5454",
+   "#6C9CCC",
+   "#84B484"
+  ],
+  "hashes": {
+   "10.1038_s44161-024-00428-w.jpg": "906b1e1e0b245c3476880184dff2e056a77268ec0191e08c4b2ea14132be9747",
+   "10.1038_s44161-024-00428-w-thumb.jpg": "9b7522748bf02f5616db4d406dbf2f68c81988b8bbd57ae2d0fb130d919ec9d9"
+  }
  },
  "10.1038/s43587-024-00755-4": {
   "fig": "Fig. 1",
@@ -10339,7 +10728,18 @@ window.spatialGuides={
     "read": "同类型内表达差异",
     "loss": "差异可能来自群体构成。"
    }
-  ]
+  ],
+  "palette": [
+   "#FC6C6C",
+   "#E49C0C",
+   "#0C0C6C",
+   "#E49CB4",
+   "#6CB40C"
+  ],
+  "hashes": {
+   "10.1038_s43587-024-00755-4.jpg": "f42407a01bf17979bf0261575dd0596fea0560d8fa9a1d037c08012920b67732",
+   "10.1038_s43587-024-00755-4-thumb.jpg": "b34615194872a7e5beb4e3f0b91f0ba2b06a7ff649177db3e4d70105dc3d7898"
+  }
  },
  "10.1038/s41586-022-04571-x": {
   "fig": "Fig. 3",
@@ -10501,7 +10901,18 @@ window.spatialGuides={
     "read": "主动脉内细胞簇的位置 → 蛋白与组织形态 → 阶段模型",
     "loss": "转变模型缺少形态证据。"
    }
-  ]
+  ],
+  "palette": [
+   "#6C6C9C",
+   "#0C0C6C",
+   "#9C9CCC",
+   "#E4B49C",
+   "#E46C54"
+  ],
+  "hashes": {
+   "10.1038_s41586-022-04571-x.jpg": "7781ee7656dd9b186a59855d45290b5b91d458613f435c3cc211c4ae87ab9847",
+   "10.1038_s41586-022-04571-x-thumb.jpg": "1e1844586d7669a2a1d694fa12f6ff279756b549f48ac959d22bc5b9a7b9839d"
+  }
  },
  "10.1038/s41586-022-04953-1": {
   "fig": "Fig. 1",
@@ -10647,7 +11058,18 @@ window.spatialGuides={
     "read": "e 按阶段看单细胞与微区在嵌入中的关系，CS4未测序。f 按同一行读标准化标志热图。",
     "loss": "缺少判断「胚内外谱系的组合依据」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#B4E4FC",
+   "#FC0C0C",
+   "#0C9CCC",
+   "#6CCCFC",
+   "#FCB4B4"
+  ],
+  "hashes": {
+   "10.1038_s41586-022-04953-1.jpg": "b30bf3c23a6892ac0b4cb14907131b74602ac2fcb9d41f29e751dc9bf70e458d",
+   "10.1038_s41586-022-04953-1-thumb.jpg": "5a3b4d2932513c95c3e9a28d1b2b0df74cf048ecbaaabe94e2c15bd6d80ca0dc"
+  }
  },
  "10.1016/j.cell.2026.10.008": {
   "fig": "Fig. 5",
@@ -11155,7 +11577,18 @@ window.spatialGuides={
     "read": "F 把细胞类型投回切片。G 按区内总数比较堆叠比例。H 用PAX6和MKI67等核验增殖区。",
     "loss": "缺少判断「映射是否符合原始表达」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#E49C0C",
+   "#0C6CB4",
+   "#0C9C6C",
+   "#54B4E4",
+   "#9C0C0C"
+  ],
+  "hashes": {
+   "10.1126_science.adf9941.jpg": "0c06045dc2e5e5ec5362b6f51d0945412e9fbf62eef4b6e50f580222233f54c5",
+   "10.1126_science.adf9941-thumb.jpg": "867802236b5ff99cef34ee94f1f59806b096f5fd5f54723a088ee13189d914aa"
+  }
  },
  "10.1016/j.cell.2026.10.029": {
   "fig": "Fig. 6",
@@ -11853,7 +12286,18 @@ window.spatialGuides={
     "read": "D 核对标注后的12类与原编号。E 按供体重新着色查看混合。F 并读基因数、UMI与SNAP25的分布。",
     "loss": "缺少判断「检出量差异能否解释分群」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#9CB4E4",
+   "#FCE4B4",
+   "#846CB4",
+   "#CCB484",
+   "#CCFCFC"
+  ],
+  "hashes": {
+   "10.1126_scitranslmed.abj8186.jpg": "62b370236ea98e419716aaf878c369e979e1da2a2a3586d062e0ea9f72f6ef23",
+   "10.1126_scitranslmed.abj8186-thumb.jpg": "94418bbbb6177e908db1957f067055fd7070d0511296273b7be91348f9974602"
+  }
  },
  "10.1016/j.immuni.2023.12.001": {
   "fig": "Fig. 5",
@@ -11983,7 +12427,18 @@ window.spatialGuides={
     "read": "E 对齐淀粉样染色与Xenium的虚线区。",
     "loss": "缺少判断「高负荷区内能否见到TIM」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#3CFCFC",
+   "#246CCC",
+   "#B49C6C",
+   "#54B49C",
+   "#CC2424"
+  ],
+  "hashes": {
+   "10.1016_j.immuni.2023.12.001.jpg": "7a30674c582481e28fa749867448a1eaede9c8afafcd304b0df3db7e3ec90b62",
+   "10.1016_j.immuni.2023.12.001-thumb.jpg": "39a867bcf3969cb818c9aa860a35de526b21fde4dd722706f83e54878f67060b"
+  }
  },
  "10.1038/s41593-022-01030-8": {
   "fig": "Fig. 3",
@@ -12129,7 +12584,18 @@ window.spatialGuides={
     "read": "单受体的预测偏移 → 两条轴的误差",
     "loss": "总体拟合可能掩盖方向性偏差。"
    }
-  ]
+  ],
+  "palette": [
+   "#0C0C84",
+   "#84CC54",
+   "#3C9C6C",
+   "#54549C",
+   "#CCE484"
+  ],
+  "hashes": {
+   "10.1038_s41593-022-01030-8.jpg": "b20b6478d6d2aca6a8e9088a701792532df73e154d6b7f0e2377b3a5df6aba92",
+   "10.1038_s41593-022-01030-8-thumb.jpg": "477d45c0025cbad53575492900e6aa2c726df509d920199ba0e3523dc0ce6ba1"
+  }
  },
  "10.1016/j.cell.2026.04.036": {
   "fig": "Fig. 1",
@@ -12243,7 +12709,18 @@ window.spatialGuides={
     "read": "C 从横切面放大单个曲细精管。D 上下分开读生殖和体细胞标志。",
     "loss": "缺少判断「体细胞与生殖群的分子区别」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#FCE4B4",
+   "#CCB484",
+   "#B4B4FC",
+   "#FC9C24",
+   "#E43C24"
+  ],
+  "hashes": {
+   "10.1016_j.cell.2026.04.036.jpg": "35f8f0987c2418edf9fe2226e43408da2c146686b2a29854afd2c485f4f6b0b0",
+   "10.1016_j.cell.2026.04.036-thumb.jpg": "9918bc4ba8db611c1913d92739332d22b55bc62b249ac5916aabe9044b4cd867"
+  }
  },
  "10.1016/j.devcel.2022.07.004": {
   "fig": "Fig. 3",
@@ -12389,7 +12866,18 @@ window.spatialGuides={
     "read": "四个亚群的功能差别",
     "loss": "只能描述位置，不能提出分工假说。"
    }
-  ]
+  ],
+  "palette": [
+   "#543C84",
+   "#E4B424",
+   "#54B43C",
+   "#CCCC84",
+   "#6C849C"
+  ],
+  "hashes": {
+   "10.1016_j.devcel.2022.07.004.jpg": "48f0ea541f17d4e05de5554a6c17dc08c708afbea810130985ad0013e7ce1fcf",
+   "10.1016_j.devcel.2022.07.004-thumb.jpg": "5ed29399a02432ba22c40d4b0834075bccb500d0b453e9fb5338532fa2815b4f"
+  }
  },
  "10.1016/j.devcel.2026.03.010": {
   "fig": "Fig. 4",
@@ -12789,7 +13277,18 @@ window.spatialGuides={
     "read": "G 从76721个内皮细胞单独分群。H 逐病变类别比较毛细血管及肿瘤内皮比例。I 按内皮状态核对TEC标志。J 对齐病理区与内皮状态放大图。",
     "loss": "缺少判断「哪类血管紧邻病变」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#A26073",
+   "#E961C6",
+   "#E9AADE",
+   "#D42055",
+   "#2DD9FF"
+  ],
+  "hashes": {
+   "10.1126_science.aef4622.jpg": "c1e70fede23c7a4dc8d3693ce9efb3395113f94548bf7a423e1894f2477d299a",
+   "10.1126_science.aef4622-thumb.jpg": "76562c749b0b36ce90290914b9d992d3cc81b75e59b1e127d9ca2a550c419b98"
+  }
  },
  "10.1126/scitranslmed.ade4619": {
   "fig": "Fig. 4",
@@ -12951,7 +13450,18 @@ window.spatialGuides={
     "read": "完整肌腱功能 → 损伤区功能",
     "loss": "正常功能条目可能被当成损伤诱导。"
    }
-  ]
+  ],
+  "palette": [
+   "#30358C",
+   "#9F1C20",
+   "#F7E86E",
+   "#ED2024",
+   "#2FACD8"
+  ],
+  "hashes": {
+   "10.1126_scitranslmed.ade4619.jpg": "fae3f3a1129f2969426b21fdaf8feec6bbfe7ba299a889a56c94efd28c5f8288",
+   "10.1126_scitranslmed.ade4619-thumb.jpg": "271a4f4d5f3c6064c80592446a8924e0e63dbf156acc8ad22a6891b62bae6f4a"
+  }
  },
  "10.1126/science.aee5093": {
   "fig": "Fig. 1",
@@ -13081,7 +13591,18 @@ window.spatialGuides={
     "read": "发育分支的推断",
     "loss": "静态区域之间没有可检验的状态联系。"
    }
-  ]
+  ],
+  "palette": [
+   "#FCFEC9",
+   "#A73C38",
+   "#4189B1",
+   "#E78AC2",
+   "#E5C68F"
+  ],
+  "hashes": {
+   "10.1126_science.aee5093.jpg": "6b906136dcee2099d5ee20149583cd6661b0eba4c9550b779c4f339d782a8d86",
+   "10.1126_science.aee5093-thumb.jpg": "7827a65b6b4b5ca847c597af8529d6a40bddd65166916816c675376cb335dc12"
+  }
  },
  "10.1016/j.neuron.2025.03.002": {
   "fig": "Fig. 4",
@@ -13345,7 +13866,18 @@ window.spatialGuides={
     "read": "J 从白框到局部，核对同心距离带。K 按20微米一档比较单位面积密度。L 分开追两条胶质曲线，注意40微米附近的转折。M 用Iba1、GFAP和斑块共染复查。",
     "loss": "缺少判断「转录定位有无蛋白支持」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#F5C1C2",
+   "#D1F2F5",
+   "#A49FC6",
+   "#9B52A1",
+   "#6FC5A7"
+  ],
+  "hashes": {
+   "10.1016_j.neuron.2025.03.002.jpg": "2fb69059a67598f097def48eacf4979440d59023c4620a1853659be7fbe75093",
+   "10.1016_j.neuron.2025.03.002-thumb.jpg": "6c332e6f8f04476357f5f21f46f4fbd176d6a106aba3e2d2a4168246a2276682"
+  }
  },
  "10.1016/j.cell.2026.09.023": {
   "fig": "Fig. 4",
@@ -13631,7 +14163,18 @@ window.spatialGuides={
     "read": "M 将电镜印象换成粒径统计。N 沿同一重复的背腹配对线比较两个产地。",
     "loss": "缺少判断「谷蛋白不对称能否跨材料保留」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#ADA7E1",
+   "#ECCF84",
+   "#F2B242",
+   "#FBEBC2",
+   "#84BEC9"
+  ],
+  "hashes": {
+   "10.1016_j.cell.2026.09.023.jpg": "85d02519277cb2e70f0c6bfaa0bade0432005df10212ab17689c687d18efaf0b",
+   "10.1016_j.cell.2026.09.023-thumb.jpg": "1fb2ccc364fa98a62c58a08fa43aee9f5d7c01941ce5282561cfecbe1afa8dcd"
+  }
  },
  "10.1038/s44161-025-00639-9": {
   "fig": "Fig. 2",
@@ -13777,7 +14320,18 @@ window.spatialGuides={
     "read": "e 以整体测量重做区域对照。f 对齐前一套免疫功能条目。",
     "loss": "缺少判断「两种读出是否支持同一主题」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#F8CD7F",
+   "#84BEE8",
+   "#6B97B4",
+   "#C04C70",
+   "#AE9362"
+  ],
+  "hashes": {
+   "10.1038_s44161-025-00639-9.jpg": "b0458c68b1c20c664b4e3c52bd588c477c532cbf316bdf002bfb3cc2d19c9507",
+   "10.1038_s44161-025-00639-9-thumb.jpg": "453825f9a51c5e31fd92669149accae102bc68341053be1f9dd2b2778e337a5b"
+  }
  },
  "10.1038/s41586-024-07793-3": {
   "fig": "Fig. 1",
@@ -13977,7 +14531,18 @@ window.spatialGuides={
     "read": "通路层面的分区",
     "loss": "个别分子不能代表整条通路。"
    }
-  ]
+  ],
+  "palette": [
+   "#3E619D",
+   "#FBD2D3",
+   "#FCE81C",
+   "#7CC359",
+   "#20A181"
+  ],
+  "hashes": {
+   "10.1038_s41586-024-07793-3.jpg": "0103ee39e32f9b0b998332d2acef0c9dc11f2aa0e3314cd5e2288d089386ff11",
+   "10.1038_s41586-024-07793-3-thumb.jpg": "410732229b528328578e9dd059ec6114bb67b63c25d22d002e75b9fc8e1b7ded"
+  }
  },
  "10.1038/s41588-024-01914-4": {
   "fig": "Fig. 3",
@@ -14103,7 +14668,18 @@ window.spatialGuides={
     "read": "d 比较CC1、2、3、5的通路和细胞份额。",
     "loss": "缺少判断「代表区域的差别能否在多份组织看到」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#449F62",
+   "#60B9E0",
+   "#765332",
+   "#C939AA",
+   "#EE9F59"
+  ],
+  "hashes": {
+   "10.1038_s41588-024-01914-4.jpg": "fb153c50bdd757d5e0f1a7a7cc6793f7df0f0aadaa70c7343eba616803a3c1dd",
+   "10.1038_s41588-024-01914-4-thumb.jpg": "e7e594f32f7bf0df3cacafbac938c3fd39882af0c3ebbb3996ec1c90c8771a9b"
+  }
  },
  "10.1038/s41588-026-02723-7": {
   "fig": "Fig. 5",
@@ -14271,7 +14847,18 @@ window.spatialGuides={
     "read": "e 核心型到边界的平均距离更大。f 比较单位面积促肿瘤髓系数。g 从部分EMT细胞分别量到两类邻居。",
     "loss": "缺少判断「同一区域内谁更靠近」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#817931",
+   "#B01B1C",
+   "#80372B",
+   "#478690",
+   "#B74C47"
+  ],
+  "hashes": {
+   "10.1038_s41588-026-02723-7.jpg": "0a605493f0dd74d1e261ad4c759ea8af211f19f867a3d3ba8a37308eab7c1018",
+   "10.1038_s41588-026-02723-7-thumb.jpg": "d8de2befc02d4531b3266b1d0fdffd6f96bad19dca93e2a4d88bd4a093035b2d"
+  }
  },
  "10.1016/j.devcel.2022.04.011": {
   "fig": "Fig. 4",
@@ -14591,7 +15178,18 @@ window.spatialGuides={
     "read": "邻近点位的预测力",
     "loss": "无法区分点位混合和邻域关联。"
    }
-  ]
+  ],
+  "palette": [
+   "#CC3C24",
+   "#CCB4FC",
+   "#842484",
+   "#B46C84",
+   "#FC9C84"
+  ],
+  "hashes": {
+   "10.1038_s41586-022-05060-x.jpg": "b4c41cba4ef1ffc4530f5c8860678e894a35876d395a37329ce97daeed8f2f6e",
+   "10.1038_s41586-022-05060-x-thumb.jpg": "af9698b99a2f166d5a111a3d3475dc49e2196f93dcd54cf95d86e479f200c847"
+  }
  },
  "10.1038/s41586-023-06311-1": {
   "fig": "Fig. 2",
@@ -14753,7 +15351,20 @@ window.spatialGuides={
     "read": "右心室参照边界 → 两类心外膜环境 → 右室细胞组合",
     "loss": "无法识别不同组织环境的组合差别。"
    }
-  ]
+  ],
+  "license": "by/4.0",
+  "palette": [
+   "#E48484",
+   "#FCB4CC",
+   "#84B4CC",
+   "#546C84",
+   "#FCCC84"
+  ],
+  "hashes": {
+   "10.1038_s41586-023-06311-1.jpg": "c1bc8c98082af3b16e9d8f481223a3f66f9376ca60a932702b1d540ab09911d8",
+   "10.1038_s41586-023-06311-1-thumb.jpg": "957e7d9046929a27df7c849198f4fdf9e52dbe2740b5373b051304e36b5b62b9"
+  },
+  "credit": "BioRender · cell2location 插图来自 Springer Nature America（原文参考文献 11），CellPhoneDB 插图由 Wellcome Sanger Institute 提供"
  },
  "10.1038/s41586-024-07806-1": {
   "fig": "Fig. 3",
@@ -16449,7 +17060,20 @@ window.spatialGuides={
     "read": "d 区分新测与既有额叶单核样本。e 查看585042个细胞核中的主要群和稀有血管群。",
     "loss": "缺少判断「参照能否区分血管相关细胞」的依据。"
    }
-  ]
+  ],
+  "license": "by/4.0",
+  "palette": [
+   "#CC849C",
+   "#9CCCE4",
+   "#846CB4",
+   "#FCB4CC",
+   "#B4CC9C"
+  ],
+  "hashes": {
+   "10.1038_s41588-024-01961-x.jpg": "e74aab2fbf5156093a61a47d51e3850d8cfc62dfc8683dce6e63e27a57ce6a8c",
+   "10.1038_s41588-024-01961-x-thumb.jpg": "cfe79f3838c0cc47f8c181030438872e162d998bf2fbf31ea58d7472315034fe"
+  },
+  "credit": "使用 BioRender 绘制部分示意图"
  },
  "10.1038/s41586-024-08002-x": {
   "fig": "Fig. 3",
@@ -18607,7 +19231,20 @@ window.spatialGuides={
      ]
     ]
    }
-  ]
+  ],
+  "license": "by-nc-nd/4.0",
+  "palette": [
+   "#E4B4CC",
+   "#9C546C",
+   "#E4CC84",
+   "#CC6CB4",
+   "#9CCCE4"
+  ],
+  "hashes": {
+   "10.1038_s41588-025-02407-8.jpg": "e55d3918223b4b8d5af10d9df727ec615adcc77bdea518a44640b72a618f3198",
+   "10.1038_s41588-025-02407-8-thumb.jpg": "cf1bfbae17d19ea801364e9dc693dfd0942fcf221529de9fcdcb8bca4a761e4e"
+  },
+  "credit": "使用 BioRender 绘制部分示意图"
  },
  "10.1016/j.immuni.2024.01.006": {
   "fig": "Fig. 1",
@@ -19035,7 +19672,20 @@ window.spatialGuides={
     "read": "i 在不同切片定位汗腺附近的浆细胞。j 逐片比较浆细胞邻域组成。k 配对查看汗腺相关细胞与浆细胞的配体受体。l 将第二类候选关系画回汗腺结构。",
     "loss": "缺少判断「浆细胞支持模型涉及哪些区室」的依据。"
    }
-  ]
+  ],
+  "license": "by/4.0",
+  "palette": [
+   "#84B4CC",
+   "#E484B4",
+   "#E40CFC",
+   "#FCCCE4",
+   "#6C3C24"
+  ],
+  "hashes": {
+   "10.1038_s41591-026-04738-3.jpg": "f665b8265da6a7a3b736a0e8c9b73cff8f515c5d52287aba283bfc29c67b0da0",
+   "10.1038_s41591-026-04738-3-thumb.jpg": "bf7940e9bb09fb9b33b87de838103d6f9d5671d724ea74e256f117b7f717c1d9"
+  },
+  "credit": "BioRender · e、f、l 由 Admane, C. 绘制"
  },
  "10.1038/s41591-024-03215-z": {
   "fig": "Fig. 6",
@@ -19561,7 +20211,20 @@ window.spatialGuides={
     "read": "黑色素瘤的空间分类 → 结肠组织的分类 → 皮肤组织的前缘带 → 宫颈组织的区域混合",
     "loss": "百分比无法区分覆盖不足与真实区域混合。"
    }
-  ]
+  ],
+  "license": "by/4.0",
+  "palette": [
+   "#E43C24",
+   "#FCE484",
+   "#248484",
+   "#84549C",
+   "#6CCCE4"
+  ],
+  "hashes": {
+   "10.1038_s41467-023-40271-4.jpg": "99cd768fa0c0922e108fceadce3f23a475a4a65b2f22b1b6ed6a1496fff7dc14",
+   "10.1038_s41467-023-40271-4-thumb.jpg": "c0f687046d8e57d940c2282ff1f6c9469e8d7c02d8af0f41089f5d7bc4f1b6c1"
+  },
+  "credit": "使用 BioRender 绘制部分示意图"
  },
  "10.1038/s41467-024-54145-w": {
   "fig": "Fig. 4",
@@ -20116,7 +20779,20 @@ window.spatialGuides={
     "read": "f 看成熟肠细胞沿上皮分布。g 对照过渡扩增群与成熟群。h 追踪CD4阳性T细胞的预测热点。",
     "loss": "缺少判断「免疫群能否标出不同结构」的依据。"
    }
-  ]
+  ],
+  "license": "by/4.0",
+  "palette": [
+   "#E4CC84",
+   "#84CCB4",
+   "#9C5424",
+   "#E484B4",
+   "#2484B4"
+  ],
+  "hashes": {
+   "10.1038_s41698-023-00488-4.jpg": "84ec9db7282476ceb1fa33393dd5915933d9b9184f2daddfc239cb7584e8e876",
+   "10.1038_s41698-023-00488-4-thumb.jpg": "a529231b6dcc855c61758175da21b72449727533333917da8c2cdb41dae13638"
+  },
+  "credit": "使用 BioRender 绘制部分示意图"
  },
  "10.1038/s41467-023-40343-5": {
   "fig": "Fig. 1",
@@ -20890,7 +21566,20 @@ window.spatialGuides={
     "read": "d 在前三个主成分上辨认各区室。e 换用UMAP核对相近的区域类别。",
     "loss": "缺少判断「局部聚集是否仍按区室排列」的依据。"
    }
-  ]
+  ],
+  "license": "by/4.0",
+  "palette": [
+   "#CC849C",
+   "#24549C",
+   "#24B40C",
+   "#843C6C",
+   "#CC9C24"
+  ],
+  "hashes": {
+   "10.1038_s41467-022-33365-y.jpg": "b8f638056ad15739079e156b68d9891bd9befb3bc6453c1afcd43ed1aaced2e2",
+   "10.1038_s41467-022-33365-y-thumb.jpg": "a7b6d78fecb6cb8ced83c75b0a05e30984f2dea35cc8731fb7d5a8a1167b0527"
+  },
+  "credit": "使用 BioRender 绘制部分示意图"
  },
  "10.1038/s41467-024-48700-8": {
   "fig": "Fig. 3",
@@ -21770,7 +22459,20 @@ window.spatialGuides={
     "read": "细胞注释与形态对应 → 局部覆盖的复查 → 跨切片组成",
     "loss": "代表视野难以推广至整组切片。"
    }
-  ]
+  ],
+  "license": "by-nc-nd/4.0",
+  "palette": [
+   "#FC6C3C",
+   "#FCFCB4",
+   "#9C5484",
+   "#3C84B4",
+   "#FC6CCC"
+  ],
+  "hashes": {
+   "10.1038_s41467-025-58511-0.jpg": "6f73f878d31a17f7c74acd8870f7cbac4c62e3068b52391516a4b5949f8a0f51",
+   "10.1038_s41467-025-58511-0-thumb.jpg": "51f9207d857549f051ccd11289b127aafb9c3e6f0c9ea2a196f39770ad85fa9f"
+  },
+  "credit": "使用 BioRender 绘制部分示意图"
  },
  "10.1038/s41467-025-64981-z": {
   "fig": "Fig. 3",
@@ -23454,7 +24156,20 @@ window.spatialGuides={
     "read": "最近邻几何定义 → BC2周围细胞组成",
     "loss": "无法从区域炎症推到局部细胞组合。"
    }
-  ]
+  ],
+  "license": "by/4.0",
+  "palette": [
+   "#6CB484",
+   "#B4B46C",
+   "#84B4E4",
+   "#E4E43C",
+   "#3C549C"
+  ],
+  "hashes": {
+   "10.1038_s41590-025-02161-3.jpg": "2e487602bd0da19dc723334f227142451aa1ffc7bbddcd666867d1b58505739b",
+   "10.1038_s41590-025-02161-3-thumb.jpg": "6315fdce772015bec30494a275c1c0b22af59150d0b9881346330fdb5ac10624"
+  },
+  "credit": "使用 BioRender 绘制部分示意图"
  },
  "10.1126/sciadv.ady0080": {
   "fig": "Fig. 1",
@@ -24470,7 +25185,20 @@ window.spatialGuides={
     "read": "e 对照平滑肌和成纤维细胞等的标志。",
     "loss": "缺少判断「血管壁相近细胞如何辨别」的依据。"
    }
-  ]
+  ],
+  "license": "by/4.0",
+  "palette": [
+   "#3C546C",
+   "#5484B4",
+   "#FCE4B4",
+   "#E49C9C",
+   "#E43C3C"
+  ],
+  "hashes": {
+   "10.1038_s41593-026-02326-9.jpg": "e7ce5240dc1bb70a0dc1ca039011b9ceab50e310c3a058a7d126abd6ef9cde56",
+   "10.1038_s41593-026-02326-9-thumb.jpg": "da79472c696a17bbdcfa17a76f96fd9f4aa119d8747275d3ad9318c239ec188a"
+  },
+  "credit": "BioRender · a 由 Winkler, E. 绘制"
  },
  "10.1038/s44161-025-00739-6": {
   "fig": "Fig. 7",
@@ -27557,7 +28285,20 @@ window.spatialGuides={
     "read": "配体受体候选 → 血管生成程序 → 抗原呈递程序",
     "loss": "邻近不能指明哪种功能值得追查。"
    }
-  ]
+  ],
+  "license": "by/4.0",
+  "palette": [
+   "#FCE4B4",
+   "#84CCE4",
+   "#0C0CFC",
+   "#0C0C6C",
+   "#84549C"
+  ],
+  "hashes": {
+   "10.1038_s41556-026-02075-8.jpg": "77d0d61594e3f2beb1d5c75544b296227a92452dbf503d6f457ff38ff2f5cdf3",
+   "10.1038_s41556-026-02075-8-thumb.jpg": "7e5b4bd31b719774a9d1214afac8af45cd3add4d605a47b1ba90588d5196614e"
+  },
+  "credit": "BioRender · e 由 Dufva, O. 绘制"
  },
  "10.1016/j.stem.2023.09.003": {
   "fig": "Fig. 4",
@@ -28687,7 +29428,20 @@ window.spatialGuides={
     "read": "Rorb相关兴奋群 → 稀少的Ebf2相关群 → Fev相关群 → 分布较广的抑制群",
     "loss": "总体分布可能掩盖稀有群的局部偏差。"
    }
-  ]
+  ],
+  "license": "by/4.0",
+  "palette": [
+   "#FCE49C",
+   "#FC9CCC",
+   "#246C3C",
+   "#E49C84",
+   "#84CCB4"
+  ],
+  "hashes": {
+   "10.1038_s41586-023-06818-7.jpg": "9b9d71e566bd3613cf9cb4f5c386aac721c96198fb61faacd473ca4e816008d9",
+   "10.1038_s41586-023-06818-7-thumb.jpg": "c7a5e3bbb9b5a8648496b3c5ec3f663ed98a985aa18a8e9ecdff2cffdd835f71"
+  },
+  "credit": "Allen Institute · a 中部分插图改编自原文参考文献 5"
  },
  "10.1038/s41593-024-01796-z": {
   "fig": "Fig. 1",
@@ -29715,7 +30469,20 @@ window.spatialGuides={
     "read": "D 观察74个区域形成的六簇。E 读取165个区域形成的九簇。F 逐行核对预定类型与两组表达簇的交叉计数。",
     "loss": "缺少判断「哪些形态类别分散到多个簇」的依据。"
    }
-  ]
+  ],
+  "license": "by-nc/4.0",
+  "palette": [
+   "#E49CCC",
+   "#FCB484",
+   "#9CCCE4",
+   "#B454B4",
+   "#9CB40C"
+  ],
+  "hashes": {
+   "10.1126_sciadv.adm7506.jpg": "2460444575d71d215b088d3efafb98a79f41858b9755a822aeb0ace94fa1cab7",
+   "10.1126_sciadv.adm7506-thumb.jpg": "7f69d36cbececa7b57a5c8e9eb11e292109602566f78cc989348993ae33aa901"
+  },
+  "credit": "使用 BioRender 绘制部分示意图"
  },
  "10.1038/s41588-024-01873-w": {
   "fig": "Fig. 2",
@@ -31729,7 +32496,18 @@ window.spatialGuides={
     "read": "k 把评分相关基因放回统一坐标。l 按阶段比较吞噬及血管相关功能图。",
     "loss": "缺少判断「单基因的区域模式是否延伸到功能集合」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#E4CC84",
+   "#9CE4E4",
+   "#3C9C9C",
+   "#FCE4CC",
+   "#B4B40C"
+  ],
+  "hashes": {
+   "10.1038_s41586-024-07504-y.jpg": "cd7d55ec8b00bc2b0717190db781d0423c5fdd427fa3847a81f757c7eb3bbdaf",
+   "10.1038_s41586-024-07504-y-thumb.jpg": "3cb3395fb01657c9c44f518d8d1fba00d3a0ab457ec53524acafdbb9475ec243"
+  }
  },
  "10.1038/s41588-024-01709-7": {
   "fig": "Fig. 1",
@@ -31977,7 +32755,18 @@ window.spatialGuides={
     "read": "调控子的层均值 → 候选调控子的空间复查",
     "loss": "层均值会掩盖不同小叶的局部差异。"
    }
-  ]
+  ],
+  "palette": [
+   "#84B4CC",
+   "#CC9CB4",
+   "#84B46C",
+   "#CC6C3C",
+   "#6C246C"
+  ],
+  "hashes": {
+   "10.1038_s41588-024-01709-7.jpg": "1f56f362b4b9a0a00166e7d64acf7e8c9811387388f5a0f1c1c827dc26a74314",
+   "10.1038_s41588-024-01709-7-thumb.jpg": "6ee7b304ee07db046f19f3200630c53c4d8b3c6bcc31331b97ac0a025b39425c"
+  }
  },
  "10.1038/s41593-024-01765-6": {
   "fig": "Fig. 2",
@@ -32183,7 +32972,18 @@ window.spatialGuides={
      ]
     ]
    }
-  ]
+  ],
+  "palette": [
+   "#FCE49C",
+   "#3CB46C",
+   "#845484",
+   "#3C6C54",
+   "#FC8484"
+  ],
+  "hashes": {
+   "10.1038_s41593-024-01765-6.jpg": "bcbbb869889d8c8fe8ba00cb1024a20ce49673af8098c0e7e7636ca9068a6226",
+   "10.1038_s41593-024-01765-6-thumb.jpg": "6b43a26e684d11ae097c89708dc7174be807f41be09b225e91b21cd12a756e22"
+  }
  },
  "10.1016/j.cell.2022.04.003": {
   "fig": "Fig. 3",
@@ -32433,7 +33233,18 @@ window.spatialGuides={
     "read": "跨切面的层次复现",
     "loss": "单一切面无法代表各物种的取材范围。"
    }
-  ]
+  ],
+  "palette": [
+   "#B4CCE4",
+   "#0C0C6C",
+   "#6C0C0C",
+   "#0C84B4",
+   "#3CB454"
+  ],
+  "hashes": {
+   "10.1126_science.ado3927.jpg": "dbffd4d4f3cc7db876537580820098ed5ef0c27eeff5f81ad2ee60d7dbde9e80",
+   "10.1126_science.ado3927-thumb.jpg": "09c43537684be0607a0b434da934159a8608a02c1ed89d70d213bf3474b0169b"
+  }
  },
  "10.1038/s41590-024-01774-4": {
   "fig": "Fig. 6",
@@ -32649,7 +33460,18 @@ window.spatialGuides={
     "read": "独立活检的蛋白定量",
     "loss": "转录结果缺少缓解相关的组织参照。"
    }
-  ]
+  ],
+  "palette": [
+   "#3C5484",
+   "#249C84",
+   "#6CB46C",
+   "#E4CC3C",
+   "#CC0C6C"
+  ],
+  "hashes": {
+   "10.1038_s41590-024-01774-4.jpg": "42537e65c840638d5a5196c914b9de479515dcdfcb0a676478afdcc41160c869",
+   "10.1038_s41590-024-01774-4-thumb.jpg": "4544b0b6f8346c6ca12f1b2f968685bb434caab4c9880ba2eaa33166ebd496cf"
+  }
  },
  "10.1038/s41586-026-11301-0": {
   "fig": "Fig. 2",
@@ -33055,7 +33877,18 @@ window.spatialGuides={
     "read": "h 汇总基质群及伴随的造血群。",
     "loss": "缺少判断「模型如何对应前面的细胞共现关系」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#E4849C",
+   "#CC5454",
+   "#8484B4",
+   "#0C8484",
+   "#E4CC24"
+  ],
+  "hashes": {
+   "10.1038_s41590-026-02668-3.jpg": "22c36c2bae6c497cc17389cea3eb0cebd0c4c07ad8d6a78a34e3a4537765d152",
+   "10.1038_s41590-026-02668-3-thumb.jpg": "fe912bc9fdc009cc74544261fec82516f8bd5a8e67dc0d0b982e070236de20b4"
+  }
  },
  "10.1038/s43018-023-00672-2": {
   "fig": "Fig. 4",
@@ -33233,7 +34066,18 @@ window.spatialGuides={
     "read": "另一平台的取样设计 → 细胞坐标上的共定位",
     "loss": "相邻组合可能受单一平台影响。"
    }
-  ]
+  ],
+  "palette": [
+   "#545484",
+   "#E4B4B4",
+   "#B48484",
+   "#FC6C6C",
+   "#0C6C6C"
+  ],
+  "hashes": {
+   "10.1038_s43018-023-00672-2.jpg": "84ac4d91426130bd7cc583bb4c79474aa4966242b84c305175b37874a0cae2eb",
+   "10.1038_s43018-023-00672-2-thumb.jpg": "fe40f1f443ddbb5d26d8e88eee3bfc8e3b52316f778166db67c1fb1ca7c24e00"
+  }
  },
  "10.1038/s41593-026-02488-6": {
   "fig": "Fig. 1",
@@ -33601,7 +34445,18 @@ window.spatialGuides={
     "read": "从器官到亚结构",
     "loss": "器官标签无法说明内部组织分区。"
    }
-  ]
+  ],
+  "palette": [
+   "#E4B49C",
+   "#6C3C24",
+   "#6CB4B4",
+   "#243C6C",
+   "#E4E454"
+  ],
+  "hashes": {
+   "10.1038_s41586-026-10545-0.jpg": "51d33ef684753161a6df97db547d5066887c3e806ef2846a2ab2361e3f4f0230",
+   "10.1038_s41586-026-10545-0-thumb.jpg": "87dd8ba10d70ba226be151332d31f52f022ea6c5075400675c9d9b3075057af9"
+  }
  },
  "10.1016/j.cell.2024.03.041": {
   "fig": "Fig. 2",
@@ -33747,7 +34602,18 @@ window.spatialGuides={
     "read": "E 按连线宽度读脊索与各组织的配对数。F 将配对细分至WNT、IGF、FGF和BMP。",
     "loss": "缺少判断「总数背后涉及哪些信号家族」的依据。"
    }
-  ]
+  ],
+  "palette": [
+   "#842424",
+   "#0C5484",
+   "#B46C6C",
+   "#546C9C",
+   "#54B46C"
+  ],
+  "hashes": {
+   "10.1016_j.cell.2024.03.041.jpg": "cc94489ccbb285608e0115cc2a6cc037a1e4163a3098203aaac31f1da5f1f780",
+   "10.1016_j.cell.2024.03.041-thumb.jpg": "bb37fcdb2b167a7d95eaa1fa5601f022f2959162488947e627f8d7f494969f4b"
+  }
  },
  "10.1016/j.cell.2024.05.055": {
   "fig": "Fig. 3",
@@ -34813,7 +35679,18 @@ window.spatialGuides={
      ]
     ]
    }
-  ]
+  ],
+  "palette": [
+   "#24843C",
+   "#FC846C",
+   "#84CC9C",
+   "#B4CC54",
+   "#6CCCE4"
+  ],
+  "hashes": {
+   "10.1126_science.adz2742.jpg": "152fa7e6f64a1a1324f105584682d801a597f27d2b8705fb3128bd5aad9768ab",
+   "10.1126_science.adz2742-thumb.jpg": "a3e132505f73d1264fcfecda212f1292580776a5bc9b1e5a4e3f0ff33897152c"
+  }
  },
  "10.1038/s41588-025-02193-3": {
   "fig": "Fig. 4",
@@ -35199,7 +36076,18 @@ window.spatialGuides={
      ]
     ]
    }
-  ]
+  ],
+  "palette": [
+   "#E49CCC",
+   "#CCE49C",
+   "#54B4CC",
+   "#9CCCE4",
+   "#6C6CB4"
+  ],
+  "hashes": {
+   "10.1016_j.ccell.2025.03.011.jpg": "c4b23e2dd9a2e9cce2537a7935c4add4def04a90f28e09224e82901a67b43ef8",
+   "10.1016_j.ccell.2025.03.011-thumb.jpg": "db18efbb2d6b2970ef8e6152bb1b3e95458030b749464dc0286a6576b3d54fc6"
+  }
  },
  "10.1016/j.ccell.2026.09.008": {
   "fig": "Fig. 5",
@@ -35373,7 +36261,18 @@ window.spatialGuides={
      ]
     ]
    }
-  ]
+  ],
+  "palette": [
+   "#6C6CB4",
+   "#248484",
+   "#3C3C84",
+   "#B46C6C",
+   "#FC9C24"
+  ],
+  "hashes": {
+   "10.1016_j.ccell.2026.09.008.jpg": "2bddde0397bcb21fb5d931ada6acc656accacbc4d2466aa2c3aa8c44a71e4fb8",
+   "10.1016_j.ccell.2026.09.008-thumb.jpg": "ed7f83cd2c97ffbad8b2ac046f7b4d5cbc22ab5b39f92ec04e7af2a8cb7f4711"
+  }
  },
  "10.1016/j.ccell.2026.06.009": {
   "fig": "Fig. 6",
@@ -36701,7 +37600,18 @@ window.spatialGuides={
      ]
     ]
    }
-  ]
+  ],
+  "palette": [
+   "#FCE4B4",
+   "#FCCC0C",
+   "#CC0C84",
+   "#B43C24",
+   "#0C9C54"
+  ],
+  "hashes": {
+   "10.1038_s41593-026-02265-5.jpg": "f99916bf9b7cfa8afedcc933e1551f5b16af1ff18d3af1cb67e5b61503e1cd4a",
+   "10.1038_s41593-026-02265-5-thumb.jpg": "3760eecb911aed6fdc53423d595a799dfe0bd57ca12ec7affaea71254c605e75"
+  }
  },
  "10.1126/sciadv.aed0733": {
   "fig": "Fig. 2",

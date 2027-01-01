@@ -255,7 +255,7 @@ Each row links to the gallery entry, article DOI, original figure legend and art
 
 ## 空间转录组（Spatial Transcriptomics）
 
-正式收录 200 张，按 12 套模板归类。点图号查看逐格解读，点原文对照原始图注。面板示意只表示位置。
+正式收录 200 张，按 12 套模板归类。点图号查看论文原图和逐格解读，点原文对照图注与署名。
 
 ### 细胞定位 · 19 张
 

@@ -82,10 +82,11 @@ function readerFields(d){
  guide.templateCase=keys(d.templateCase,['plan','label','note','rank']);
  guide.steps=d.steps.map(s=>keys(s,['label','task','read','loss','why','alternative','rects']));
  if(d.overview)guide.overview=d.overview.map(s=>keys(s,['label','task','read','loss']));
- if(d.license){
-  assert.match(d.license,/^by(?:-nc(?:-nd)?)?\/4\.0$/);
+ // Only explicitly selected pairs are exported. Licence metadata is independent.
+ if(d.license)assert.match(d.license,/^by(?:-nc(?:-nd)?)?\/4\.0$/);
+ if(d.hashes){
   assert.ok(d.palette.every(c=>/^#[a-f0-9]{6}$/i.test(c)));
-  Object.assign(guide,{license:d.license,palette:d.palette,hashes:d.hashes,...keys(d,["credit"])});
+  Object.assign(guide,keys(d,['license','palette','hashes','credit']));
  }
  return guide;
 }
@@ -96,7 +97,7 @@ function validatePublic(p,g){
  assert.ok(g.question&&g.answer&&g.borrow&&g.limit&&g.reading.title);
  assert.match(g.source,/^https:\/\/(?:www\.(?:nature|sciencedirect)\.com|www\.science\.org|pmc\.ncbi\.nlm\.nih\.gov|doi\.org)\//);
  assert.doesNotMatch(JSON.stringify(g),/待复核|待人工|精修稿|精读稿|本机|\/Users\/|\.pdf\b|literature\/|file:|<script/i);
- if(g.license)assert.deepEqual(Object.keys(g.hashes).sort(),namesFor(p.doi).sort());
+ if(g.hashes)assert.deepEqual(Object.keys(g.hashes).sort(),namesFor(p.doi).sort());
  return count;
 }
 // Explicit editorial export only. Never infer redistribution from a downloaded file.
@@ -108,10 +109,11 @@ export function publishGuides(){
  for(const [i,p] of rows.entries()){
   const choice=decisions[p.doi];
   assert.equal(choice.fig,p.fig);
+  if(choice.hashes&&!choice.license)assert.ok(choice.display,'Missing explicit publication decision: '+p.doi);
   const g=guides[p.doi]=readerFields({...data.papers[i],...data.readings[p.doi],
    source:choice.source,license:choice.license,hashes:choice.hashes,credit:choice.credit});
   validatePublic(p,g);
-  if(g.license)for(const name of namesFor(p.doi)){
+  if(g.hashes)for(const name of namesFor(p.doi)){
    assert.equal(createHash('sha256').update(readFileSync(root(base+name))).digest('hex'),g.hashes[name]);
    names.push({name,g});
   }
@@ -141,7 +143,7 @@ export function publicEdition(rows=catalog()){
  for(const p of rows){
   const g=guides[p.doi];
   boxes+=validatePublic(p,g);
-  if(g.license)for(const name of namesFor(p.doi)){
+  if(g.hashes)for(const name of namesFor(p.doi)){
    const path=root(publicDir+name);
    const jpg=readFileSync(path);
    assert.equal(jpg.readUInt16BE(0),0xffd8);

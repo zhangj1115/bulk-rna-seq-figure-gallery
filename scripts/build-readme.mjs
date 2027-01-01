@@ -95,8 +95,8 @@ function statistics({bulk,spatial,rows,catalogRows},en){
   '| :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |',
   row(bulkName,'bulk.html',t('正式收录','Included'),bulk,false),
   row(spatialName,'spatial.html',t('正式收录','Included'),spatial,true),'',
-  t(`另有 **${spatial.demos.length} 个模拟教学示例**，不计入论文和组图。双馆索引包含全部收录记录。点击任一组图即可逐格阅读。空间馆有 ${catalogRows.filter(p=>p.license).length} 张原图可直接查看，其余可对照面板示意和原文图页。`,
-    `The spatial gallery also includes **${spatial.demos.length} simulated examples**, excluded from paper and figure counts. Both galleries are indexed. Every figure has a panel guide. The spatial gallery displays ${catalogRows.filter(p=>p.license).length} figures directly. The others include interactive panel maps and links to the published figures.`),'',
+  t(`另有 **${spatial.demos.length} 个模拟教学示例**，不计入论文和组图。双馆索引包含全部收录记录。点击任一组图即可逐格阅读。空间馆有 ${catalogRows.filter(p=>p.hasImage).length} 张论文原图可直接查看，点击面板即可定位对应解读。`,
+    `The spatial gallery also includes **${spatial.demos.length} simulated examples**, excluded from paper and figure counts. Both galleries are indexed. Every figure has a panel guide. The spatial gallery displays ${catalogRows.filter(p=>p.hasImage).length} original figures. Click a panel to find its reading guide.`),'',
   t('**分出版系列看组图**','**Figures by journal family**'),'',
   `| ${t('出版系列','Journal family')} | ${bulkName} | ${spatialName} |`,
   '| :--- | ---: | ---: |');
@@ -178,7 +178,7 @@ export function generateReadmes(){
  const rows=stories.map(s=>({...records[s.id],steps:s.steps.length,plan:assigned.get(s.id)}));
  assert.ok(rows.every(r=>r.plan)&&rows.length===assigned.size&&rows.length===Object.keys(records).length,'Bulk 案例与论文不一致');
  const {guides}=publicEdition();
- const catalogRows=catalog().map(p=>({...p,source:guides[p.doi].source,license:guides[p.doi].license}));
+ const catalogRows=catalog().map(p=>({...p,source:guides[p.doi].source,hasImage:!!guides[p.doi].hashes}));
  const bulk={plans,pairs,stats:summarize(rows,plans)};
  const spatial={plans:spatialPlans,pairs:comparisons,demos,stats:summarize(catalogRows,spatialPlans)};
  const data={bulk,spatial,rows,catalogRows,tag,preview,site};
@@ -256,7 +256,7 @@ ${entries}\n## 扩展对照\n\n[Wang 等，Fig. 1](https://pmc.ncbi.nlm.nih.gov/
 
 ## ${spatialName}
 
-正式收录 ${catalogRows.length} 张，按 ${spatial.plans.length} 套模板归类。点图号查看逐格解读，点原文对照原始图注。面板示意只表示位置。
+正式收录 ${catalogRows.length} 张，按 ${spatial.plans.length} 套模板归类。点图号查看论文原图和逐格解读，点原文对照图注与署名。
 
 ${sections}\n`};
 }

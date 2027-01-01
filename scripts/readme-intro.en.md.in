@@ -87,7 +87,7 @@ In [Wang et al., Fig. 1](bulk.html#fig-10.1126/science.ade0522), panel B highlig
 
 - Press `/` to search. Separate keywords with spaces. Use `←` and `→` to browse figures and `Esc` to close the viewer.
 - Select a color swatch to copy its HEX value or select `R` to copy the palette as an R vector. Colors are estimates sampled from the image.
-- [Download the project ZIP](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/heads/main.zip), extract it and open `index.html`. The public package includes panel guides for both galleries, figures cleared for display, templates and simulated examples. Publisher links require internet access.
+- [Download the project ZIP](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/heads/main.zip), extract it and open `index.html`. The public package includes panel guides for both galleries, original figures, templates and simulated examples. Publisher links require internet access.
 - See the [release history](CHANGELOG.md) or download a version from [GitHub Releases](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases). To build a standalone HTML file, install Node.js and run `node scripts/package-offline.mjs` from the repository root.
 
 </details>

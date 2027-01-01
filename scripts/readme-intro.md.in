@@ -85,7 +85,7 @@
 
 - 按 `/` 搜索，多个关键词用空格隔开。打开组图后，按 `←`、`→` 切换，按 `Esc` 关闭。
 - 点击色块复制 HEX，点击 `R` 复制整组配色向量。色值从原图像素近似提取。
-- [下载项目 ZIP](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/heads/main.zip)，解压后打开 `index.html`。公开包提供双馆逐格解读、可直接展示的原图、组图模板和模拟示例。查看期刊原文需要联网。
+- [下载项目 ZIP](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/heads/main.zip)，解压后打开 `index.html`。公开包提供双馆逐格解读、论文原图、组图模板和模拟示例。查看期刊原文需要联网。
 - 需要保留特定版本时，可查阅[更新记录](CHANGELOG.md)，从 [GitHub Releases](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases) 下载对应版本。要生成双馆单文件离线版，安装 Node.js 后在项目根目录运行 `node scripts/package-offline.mjs`。
 
 </details>

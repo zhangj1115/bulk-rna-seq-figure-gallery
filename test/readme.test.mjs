@@ -78,16 +78,18 @@ test('双语指南分别列出两馆模板、案例数、组图与工作台入�
  }
 });
 
-test('公开空间馆逐格解读覆盖所有 DOI，只有许可图像进入离线包',()=>{
+test('空间馆全部 DOI 都有原图和缩略图，展示与文章许可分别核对',()=>{
  const rows=catalog();
  const {guides,images,boxes}=publicEdition(rows);
  assert.ok(boxes>=rows.reduce((n,p)=>n+p.steps,0));
- assert.equal(images.length,2*rows.filter(p=>guides[p.doi].license).length);
+ assert.equal(images.length,2*rows.length);
  for(const {doi} of rows){
   const g=guides[doi];
   assert.ok(g.steps.every(s=>s.read&&s.task&&s.loss));
   assert.deepEqual(Object.keys(g.reading).sort(),['direction','title']);
   assert.match(g.source,/\/figures?\/|#(?:fig|F)\d+/);
-  if(!g.license)assert.ok(!g.hashes&&!g.palette);
+  const stem=doi.replace('/','_');
+  assert.ok(g.hashes[stem+'.jpg']&&g.hashes[stem+'-thumb.jpg']&&g.palette.length);
+  if(g.license)assert.match(g.license,/^by(?:-nc(?:-nd)?)?\/4\.0$/);
  }
 });

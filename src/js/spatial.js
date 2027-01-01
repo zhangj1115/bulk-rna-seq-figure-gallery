@@ -70,7 +70,7 @@ function spatialPaper(d){
  d={...d,id:d.doi};
  const [x,y,r,b]=d.crop,width=r-x,height=b-y;
  const fromLegend=d.how==='图注导读';
- const layout=d.published&&!d.license;
+ const layout=d.published&&!d.hashes;
  const diagram=layout?panelMap(d):fromLegend?readingDiagram(d):null;
  const regions=REGIONS[d.id]={};
  const steps=d.steps.map(step=>{
@@ -122,8 +122,8 @@ function paperArticle(it){
  const link=(href,text)=>'<a href="'+safe(href)+'" rel="noopener noreferrer" target="_blank">'+safe(text)+' ↗</a>';
  const note=it.originalURL?'<p class="sample">图中仅标出面板位置。'+link(it.source,'对照论文原图 Fig. '+it.fig)+'</p>':'';
  const credit=it.credit==='BioRender'?' · 面板 I 由 '+link('https://www.biorender.com/','BioRender')+' 绘制，适用 '+link('https://creativecommons.org/licenses/by-nc-nd/4.0/','CC BY-NC-ND 4.0'):
-  it.credit==='Servier'?' · 含 '+link('https://smart.servier.com/','Servier Medical Art')+' 素材，适用 '+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0'):'';
- const rights=it.published&&it.license?'<p>原图许可 · '+link('https://creativecommons.org/licenses/'+it.license+'/','CC '+it.license.toUpperCase().replace('/',' '))+credit+'</p>':'';
+  it.credit==='Servier'?' · 含 '+link('https://smart.servier.com/','Servier Medical Art')+' 素材，适用 '+link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0'):it.credit?' · '+safe(it.credit):'';
+ const rights=it.published&&it.license?'<p>文章许可 · '+link('https://creativecommons.org/licenses/'+it.license+'/','CC '+it.license.toUpperCase().replace('/',' '))+credit+'</p>':it.published?'<p>图片版权归原作者及相应权利人所有，转载条件见原文及图注。</p>':'';
  const archive=it.pmcFigure?' · '+link(it.pmcFigure,'PMC 图页'):'';
  const pdf='literature/spatial/pdfs/'+it.fileStem+'.pdf#page=';
  const continued=it.captionEnd>it.captionPage;
@@ -349,7 +349,7 @@ function startSpatial(records){
   $('spatialTotals').textContent='空间转录组（Spatial Transcriptomics）　·　'+summary;
   if($('spatialVersion'))$('spatialVersion').textContent='空间转录组（Spatial Transcriptomics） · '+summary+'。';
   $('spatialSummary').textContent=summary+'。'+(catalogOnly?'当前为题录模式。查看原图请打开论文。':
-   '共 '+papers.reduce((n,p)=>n+p.steps.length,0)+' 步解读。面板示意可配合原文图页阅读。')+'教学示例及对读均为模拟。';
+   '共 '+papers.reduce((n,p)=>n+p.steps.length,0)+' 步解读。点击原图或解读步骤，可定位对应面板。')+'教学示例及对读均为模拟。';
   $('scopeTitle').textContent='论文怎么选？';
   $('scopeText').textContent='按 DOI 核对正文、图号和空间面板。物种按所选组图的样本标注，研究背景可多选。联合组学按论文使用的数据标注，包含复用的参考数据，并不要求同一切片共测。未见明确联合表示暂未找到明确证据。';
   if(initialScope&&!records.guides&&(recent.length||captions.length||sets.added.length)){
