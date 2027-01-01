@@ -71,7 +71,28 @@ Together, these panels support a difference in *Snhg9* expression between groups
 
 **空间转录组（Spatial Transcriptomics）**
 
-[Explore the cell neighborhood template](spatial.html#templates/neighbours). If both cell types become more abundant, do they also cluster together? Mark their positions, define a neighborhood, compare against random placement and quantify enrichment. Without the random comparison, more neighboring pairs could simply reflect higher abundance.
+[**Explore the figures →**](spatial.html) Filter by tissue, research question or spatial platform. Open a figure and select a reading step to see how each panel connects cell identity to tissue location.
+
+**Why map the clusters back onto the tissue after showing a UMAP?**
+
+[![Eichin et al., Figure 3. Lymph node overview, endothelial subclusters on UMAP, tissue locations and marker genes. Open the panel guide.](https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-025-64981-z/MediaObjects/41467_2025_64981_Fig3_HTML.png)](spatial.html#fig-10.1038/s41467-025-64981-z)
+
+<sub>Eichin et al. · Nature Communications (2025) · Fig. 3 · [Paper](https://doi.org/10.1038/s41467-025-64981-z) · [Caption](https://pmc.ncbi.nlm.nih.gov/articles/PMC12623973/figure/Fig3/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Unmodified</sub>
+
+[Eichin et al., Fig. 3](spatial.html#fig-10.1038/s41467-025-64981-z) shows Visium HD data from two patients with breast cancer, each with one metastatic and one nonmetastatic lymph node. Cover **c** and look at the blue points in **b**. You can see a difference between groups. Can you tell which part of the node it affects?
+
+| Panel | What does the reader want to know? | What would you lose without it? |
+| :--- | :--- | :--- |
+| **a · Tissue overview** | In patient 5, where are the cancer cells in orange relative to the dotted capsule outline? | The anatomical landmarks needed to relate endothelial patterns to the tumor. |
+| **b · Subclustering** | After joint clustering of PROX1-positive lymphatic endothelial cells from all four samples, which subsets appear in each patient and condition? | A common classification for comparing the colors across sections. |
+| **c · Spatial mapping** | Follow the blue subcapsular sinus floor cells along the capsule and the orange medullary sinus cells deeper in the node. Which regions remain in each metastatic node? | UMAP distances reflect expression similarity. Panel b alone cannot locate the change beneath the capsule or in the medulla. |
+| **d · Marker genes** | How do TNFRSF9, NTS and CLEC4M support the floor, ceiling and medullary sinus labels, respectively? | A way to check the molecular evidence behind the labels. |
+
+**Check the legends.** Orange marks cancer cells in a and medullary sinus endothelial cells in b and c. Track a given subset between b and c.
+
+**How far can the title go?** Both metastatic nodes showed less subcapsular sinus floor signal. Patient 5 retained some medullary sinus signal. Comparing different nodes within each patient cannot establish which subset disappeared first.
+
+**For your own figure**, keep a tissue map like c in the main figure when the claim concerns a boundary. Mark the boundary and match the cluster colors to the UMAP. To claim a shift toward the boundary, compare distances across independent samples. Try the [cell localization template](spatial.html#templates/margin).
 
 <details>
 <summary>Keyboard shortcuts, color palettes and offline use</summary>
