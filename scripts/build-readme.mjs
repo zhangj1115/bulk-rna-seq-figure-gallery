@@ -81,14 +81,14 @@ export function totals(rows){
  return {papers:new Set(rows.map(r=>doi(r.doi))).size,figures:rows.length,journals:journals(rows)};
 }
 
-function statistics({bulk,spatial,rows,catalogRows,tag,preview},en){
+function statistics({bulk,spatial,rows,catalogRows},en){
  const t=(zh,eng)=>en?eng:zh;
  const summary=[];
  const {papers,figures,journals}=totals([...rows,...catalogRows]);
  const n=bulk.plans.length+spatial.plans.length;
  summary.push(t(
-   `**${preview||tag} ${preview?'本地预览':'正式版'}** · **${figures} 张组图**，来自 **${papers} 篇论文、${journals} 本期刊**，可按研究问题选择 **${n} 套模板**。`,
-   `**${preview||tag} ${preview?'local preview':'release'}** · **${figures} figures** from **${papers} papers in ${journals} journals**, with **${n} templates** to choose from.`),'',
+   `**${figures} 张组图**，来自 **${papers} 篇论文、${journals} 本期刊**，可按研究问题选择 **${n} 套模板**。`,
+   `**${figures} figures** from **${papers} papers in ${journals} journals**, with **${n} templates** to choose from.`),'',
    t('论文按 DOI 跨馆去重。同一篇论文在两个馆各选一张图时，计为一篇论文、两张组图。','Papers are deduplicated by DOI. A paper with one figure in each gallery counts as one paper and two figures.'),'');
  const row=(name,path,status,g,simulated)=>`| [${name}](${path}) | ${status} | ${g.stats?.years??'—'} | ${g.stats?.journals??'—'} | ${g.stats?.figures??'—'} | ${g.stats?.steps??'—'} | [${g.plans.length}](${path}#templates) | [${g.pairs.length}](${path}#pairs)${simulated?t(' 模拟',' simulated'):''} |`;
  summary.push(t('| 分馆 | 论文状态 | 发表年份 | 期刊 | 组图 | 解读步骤 | 模板 | 对读 |','| Gallery | Papers | Years | Journals | Figures | Reading steps | Templates | Comparisons |'),

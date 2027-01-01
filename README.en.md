@@ -26,7 +26,7 @@ The interactive guide and downloadable outlines are in **Simplified Chinese**. T
 
 Start with **常规转录组（Bulk RNA-seq）** to compare expression across samples. Choose **空间转录组（Spatial Transcriptomics）** to locate changes in tissue and examine which cells are neighbors.
 
-**v0.5.0 local preview** · **350 figures** from **349 papers in 34 journals**, with **24 templates** to choose from.
+**350 figures** from **349 papers in 34 journals**, with **24 templates** to choose from.
 
 Papers are deduplicated by DOI. A paper with one figure in each gallery counts as one paper and two figures.
 
