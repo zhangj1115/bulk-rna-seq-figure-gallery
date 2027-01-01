@@ -32,7 +32,7 @@ export function publishedDescription(html,readme,galleries){
     const templates=bulk.plans+spatial.plans;
     assert.ok(readme.includes('[Figures '+(bulk.figures+spatial.figures)+']')&&readme.includes('[Templates '+templates+']')&&
       readme.includes('[Comparisons '+bulk.pairs+']')&&readme.includes('[Simulated '+spatial.pairs+']'),'徽章不一致');
-    return {version,...facts,description:'Omics Figure Gallery · 用组学数据讲好科研故事 · Bulk RNA-seq '+bulk.figures+' 张 · 空间转录组 '+spatial.figures+' 张 · '+templates+' 套组图模板'};
+    return {version,...facts,description:'Omics Figure Gallery · 用组学数据讲好科研故事 · 常规转录组（Bulk RNA-seq） '+bulk.figures+' 张 · 空间转录组（Spatial Transcriptomics） '+spatial.figures+' 张 · '+templates+' 套组图模板'};
   }
   assert.doesNotMatch(html,/release preview-note|本地预览/,'预览内容不能写入 About');
   const version=html.match(/id="versionTag">(v\d+\.\d+\.\d+)</)?.[1];

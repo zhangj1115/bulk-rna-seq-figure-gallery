@@ -207,3 +207,12 @@ test('featured reading links and captions agree with the actual gallery records'
     else assert.ok(html.includes(PAPERS[id].journal)&&html.includes('Fig. '+PAPERS[id].fig));
   }
 });
+
+test('总入口、分馆标题和切换导航统一使用中文（英文）',()=>{
+ for(const [page,label] of [[bulk,'常规转录组（Bulk RNA-seq）'],[spatial,'空间转录组（Spatial Transcriptomics）']]){
+  const plain=html=>html.replace(/<[^>]+>/g,'');
+  assert.ok(plain(home).includes(label));
+  assert.equal(plain(page.match(/<h1>.*?<\/h1>/)[0]),label);
+  for(const gallery of [bulk,spatial])assert.ok(plain(gallery.match(/<nav class="omics-nav"[^]*?<\/nav>/)[0]).includes(label));
+ }
+});

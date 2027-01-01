@@ -66,8 +66,8 @@ export function synchronizePages(pages,releases,counts,builtAt=new Date()){
   let html=pages[name];
   if(!preview)html=html.replace(/<span class="local-version">[^<]+<\/span>/,'')
    .replace(/ <section class="release preview-note">[\s\S]*?<\/section>\s*/,' ');
-  html=applyReleases(html,releases,date).replace(/双馆正式收录 Bulk \d+ 张、空间转录组 \d+ 张/,
-   '双馆正式收录 Bulk '+counts.bulk.figures+' 张、空间转录组 '+counts.spatial.figures+' 张');
+  html=applyReleases(html,releases,date).replace(/双馆正式收录[^。]+。/,
+   '双馆正式收录常规转录组（Bulk RNA-seq） '+counts.bulk.figures+' 张、空间转录组（Spatial Transcriptomics） '+counts.spatial.figures+' 张。');
   const {figures,plans,pairs}=counts[name];
   for(const [id,n] of Object.entries({wallBtn:figures,plansBtn:plans,pairsBtn:pairs})){
    const re=new RegExp('(<button id="'+id+'"[^>]*>[^<]*?(?:<i [^>]*></i>)?[^<]*<b>)\\d+(</b>)');

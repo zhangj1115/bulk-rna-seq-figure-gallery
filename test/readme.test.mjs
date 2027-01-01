@@ -34,6 +34,14 @@ test('两种语言和双馆索引只依赖正式目录，同文跨馆保留两�
  assert.ok(zh.includes('| 出版系列 | 常规转录组（Bulk RNA-seq） | 空间转录组（Spatial Transcriptomics） |'));
  for(const name of ['README.md','README.en.md']){
   const text=files[name];
+  const header=text.split('</div>')[0];
+  for(const label of ['常规转录组（Bulk RNA-seq）','空间转录组（Spatial Transcriptomics）'])
+   assert.ok(header.includes(label));
+  assert.doesNotMatch(header,/### Omics Figure Gallery|线上正式版|本地预览|Online release|local preview|[{][{]/);
+  const counts=[...header.matchAll(/\.html\) · (\d+) (?:张|figures)/g)].map(m=>Number(m[1]));
+  assert.equal(counts.length,2);
+  assert.ok(header.includes('[Figures '+(counts[0]+counts[1])+']'));
+  assert.match(header,/\[Papers \d+\]/);
   assert.match(text,/^# Omics Figure Gallery$/m);
   assert.ok(text.includes(' | '+catalog().length+' | '+catalog().reduce((n,r)=>n+r.steps,0)+' | '));
   assert.match(text,/\(bulk.html#templates\)/);

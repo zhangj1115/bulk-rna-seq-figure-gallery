@@ -8,8 +8,6 @@
 
 **A gallery of figure ideas to help you tell a compelling scientific story with omics data.**
 
-[**Open the local gallery**](index.html) · [Bulk RNA-seq](bulk.html) · [Spatial transcriptomics](spatial.html)
-
 ### 💖 Sponsorship and resources
 
 **Help keep the figures, panel guides and templates free for everyone.**
@@ -18,11 +16,11 @@ We welcome **financial sponsorship, access to AI models or API credits, and clou
 
 [❤️ Ways to help](#support) · [Offer resources](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new?title=Resource%20support)
 
-**<!-- release -->**
+<!-- galleries -->
 
 <!-- badges -->
 
-[**🌐 Open the gallery**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) · [**🧩 Choose a template**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) · [**🔍 Compare figures**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) · [**📚 Paper index**](docs/figures.md) · [**❤️ Support the author**](#support)
+[**🏠 Home**](index.html) · [**🌐 Open the gallery**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) · [**🧩 Choose a template**](#templates) · [**🔍 Compare figures**](#comparisons) · [**📚 Paper index**](docs/figures.html) · [**❤️ Support the author**](#support)
 
 </div>
 
@@ -34,7 +32,7 @@ The interactive guide and downloadable outlines are in **Simplified Chinese**. T
 
 ## 📊 Inside the collection
 
-Start with **Bulk RNA-seq** to compare expression across samples. Choose **spatial transcriptomics** to locate changes in tissue and examine which cells are neighbors.
+Start with **{{bulkName}}** to compare expression across samples. Choose **{{spatialName}}** to locate changes in tissue and examine which cells are neighbors.
 
 <!-- stats -->
 
@@ -42,9 +40,9 @@ Bulk samples include tissues, sorted cells and cultured cell populations. For st
 
 ## 🌐 Open the gallery
 
-**Spatial transcriptomics · local preview** — [Explore the cell neighborhood template](spatial.html#templates/neighbours). If both cell types become more abundant, do they also cluster together? Mark their positions, define a neighborhood, compare against random placement and quantify enrichment. Without the random comparison, more neighboring pairs could simply reflect higher abundance.
+**{{spatialName}} · local preview** — [Explore the cell neighborhood template](spatial.html#templates/neighbours). If both cell types become more abundant, do they also cluster together? Mark their positions, define a neighborhood, compare against random placement and quantify enrichment. Without the random comparison, more neighboring pairs could simply reflect higher abundance.
 
-**Bulk RNA-seq · online gallery**
+**{{bulkName}} · online gallery**
 
 [**Explore the figures →**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) Filter by research question, plot type, journal or publication year. Expand **更多筛选** (more filters) to narrow the results by species, disease context or study design. Open a figure and select a reading step to zoom in on the relevant panels.
 
@@ -74,11 +72,13 @@ Together, these panels support a difference in *Snhg9* expression between groups
 
 </details>
 
+<a id="templates"></a>
+
 ## 🧩 Choose a figure template
 
 [**Start with a research question →**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) Try the **four-panel layout** (核心版, A–D) for the main conclusion. Switch to **six panels** (扩展版, A–F) to add independent validation or explain divergent results. Select any panel to see its question, the data it needs and when you could leave it out.
 
-### Bulk RNA-seq
+### {{bulkName}}
 
 | Research question | Template | Suggested order | Examples |
 | :--- | :--- | :--- | ---: |
@@ -97,7 +97,7 @@ Together, these panels support a difference in *Snhg9* expression between groups
 
 Each figure belongs to one template according to the step that readers can learn most from. The counts reflect the selection of examples in this gallery.
 
-### Spatial transcriptomics
+### {{spatialName}}
 
 [Browse spatial templates](spatial.html#templates) · [Compare simulated examples](spatial.html#pairs) · [Open the spatial workspace](spatial.html#studio). For the full list of spatial templates and case counts, see the [Chinese guide](README.md#空间转录组).
 
@@ -120,6 +120,8 @@ Flag any claims in the title that need more evidence. Do not invent experiments,
 ```
 
 </details>
+
+<a id="comparisons"></a>
 
 ## 🔍 Compare the same plot type across papers
 

@@ -34,7 +34,7 @@ function label(it,full=false){
  return '<span class="jname '+it.family+'" title="'+it.journal+'"><span>'+name+'</span></span><span class="date">'+it.date.slice(0,7)+'</span>'
 }
 const figTag=it=>'<span class="figTag">Fig. '+it.fig+'</span>';
-const bulkTag=it=>'<span class="bulkTag right" title="Bulk RNA-seq · '+it.bulk+'">Bulk '+it.bulk+'</span>';
+const bulkTag=it=>'<span class="bulkTag right" title="常规转录组（Bulk RNA-seq） · '+it.bulk+'">Bulk '+it.bulk+'</span>';
 const meta=it=>'<div class="meta">'+label(it)+bulkTag(it)+figTag(it)+favorite(it)+'</div>';
 const defaultPair='volcano';
 const pairSlugs={WGCNA:'wgcna','火山图':'volcano','热图':'heatmap',PCA:'pca','富集分析':'enrichment','交集图':'overlap','双重参照':'reference','时间轨迹':'time','验证队列':'validation'};
@@ -42,7 +42,7 @@ $('shareGallery').onclick=()=>{
  const hash=mode==='plan'?guideHash():mode==='pair'?pairHash():'';
  copyText(publicLink(hash),'分享链接');
 };
-const scopeLabel=it=>it.companion?'人肝表达芯片与小鼠单细胞':'Bulk RNA-seq · '+it.bulk;
+const scopeLabel=it=>it.companion?'人肝表达芯片与小鼠单细胞':'常规转录组（Bulk RNA-seq） · '+it.bulk;
 function source(it){
  const link=(label,href)=>'<a target="_blank" rel="noopener" href="'+safe(href)+'">'+safe(label)+' ↗</a>';
  const caption=it.caption||'https://pmc.ncbi.nlm.nih.gov/articles/'+it.pmc+'/#'+it.anchor;

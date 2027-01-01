@@ -2,13 +2,15 @@
 
 [返回项目首页](../README.md) · [English](../README.en.md) · [在线画廊](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) · [组图模板](../bulk.html#templates)
 
-[搜索双馆索引](figures.html) · [Bulk RNA-seq](#bulk-rna-seq) · [空间转录组](#空间转录组)
+[搜索双馆索引](figures.html) · [常规转录组（Bulk RNA-seq）](#bulk-rna-seq) · [空间转录组（Spatial Transcriptomics）](#空间转录组)
 
 按 DOI 去重共 349 篇论文、350 张组图、34 本期刊。扩展对照与模拟示例单列。
 
-## Bulk RNA-seq
+<a id="bulk-rna-seq"></a>
 
-共 150 篇 bulk RNA-seq 论文，按 12 套组图模板归类。点研究问题看逐格解读，点图号查原始图注。Bulk 一栏标出相关面板，包括由 bulk RNA-seq 数据派生的结果。原图未改动，第三方素材的使用条件以各图注及权利人说明为准。
+## 常规转录组（Bulk RNA-seq）
+
+共 150 篇论文，按 12 套组图模板归类。点研究问题看逐格解读，点图号查原始图注。Bulk 一栏标出相关面板，包括由 bulk RNA-seq 数据派生的结果。原图未改动，第三方素材的使用条件以各图注及权利人说明为准。
 
 Each row links to the gallery entry, article DOI, original figure legend and article license. Figures are unmodified. Check the caption for separate third-party credits and terms.
 
@@ -249,7 +251,9 @@ Each row links to the gallery entry, article DOI, original figure legend and art
 
 [Wang 等，Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13830796/#Fig1) · [组图解读](../bulk.html#fig-10.1038/s41540-026-00817-w) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · 人肝表达芯片与小鼠单细胞，不计入 bulk RNA-seq。
 
-## 空间转录组
+<a id="空间转录组"></a>
+
+## 空间转录组（Spatial Transcriptomics）
 
 正式收录 200 张，按 12 套模板归类。题录链接指向原文或原始图注。原图与逐格解读仅本机可见，原图公开展示待确认。
 

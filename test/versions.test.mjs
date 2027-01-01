@@ -11,7 +11,12 @@ test('published files agree with the changelog',()=>{
  const html=read('bulk.html');
  const previewDate=html.match(/class="release preview-note">.*?<time datetime="([\d-]+)"/)?.[1];
  assert.equal(applyReleases(html,releases,previewDate),html);
- assert.ok(read('README.md').includes('/releases/tag/'+releases[0].tag+')'));
+ const readme=read('README.md');
+ const preview=html.match(/class="release preview-note"><h3>(v[0-9.]+)</)?.[1];
+ if(preview){
+  assert.ok(readme.includes('**'+preview+' 本地预览**'));
+  assert.doesNotMatch(readme.split('</div>')[0],/releases\/tag\//);
+ }else assert.ok(readme.includes('/releases/tag/'+releases[0].tag+')'));
  for(const {tag} of releases)assert.ok(html.includes('/archive/refs/tags/'+tag+'.zip'));
 });
 

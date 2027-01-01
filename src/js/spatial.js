@@ -165,7 +165,7 @@ const figurePanel=([kind,label,question,note,loss])=>({kind,label,question,note,
 const practice={index:0,omitted:new Set()};
 function useSpatialPlan(p,omitted){
   createFigureDoc({title:p.name,question:p.ask,plan:p.id,limit:p.limit,
-    context:'空间转录组 · 按已有结果组图，示意不含实验数据。',
+    context:'空间转录组（Spatial Transcriptomics） · 按已有结果组图，示意不含实验数据。',
     panels:p.panels.filter(([kind])=>!omitted.has(kind)).map(figurePanel),
     gaps:p.panels.filter(([kind])=>omitted.has(kind)).map(([,name,,,loss])=>name+' · '+loss)});
 }
@@ -214,7 +214,7 @@ function drawExercise(){
   drawSelection();
 }
 startStudio({
-  name:'Spatial Transcriptomics Figure Gallery',setup:setupExercises,design:drawExercise,
+  name:'空间转录组（Spatial Transcriptomics）',setup:setupExercises,design:drawExercise,
   cases:()=>PLAN_CASES[mode==='design'?PLANS[practice.index].id:currentDoc()?.plan]||[],
   references:d=>d.plan?`<button class="planFromPaper" data-plan="${safe(d.plan)}">查看组图模板 →</button>`:''
 });
@@ -325,8 +325,8 @@ function startSpatial(records){
  }
  if(papers.length){
   const summary='正式收录 '+papers.length+' 张组图 · 教学示例 '+examples.length+' 个';
-  $('spatialTotals').textContent='Spatial Transcriptomics Figure Gallery　·　'+summary;
-  if($('spatialVersion'))$('spatialVersion').textContent='空间转录组馆'+summary+'。';
+  $('spatialTotals').textContent='空间转录组（Spatial Transcriptomics）　·　'+summary;
+  if($('spatialVersion'))$('spatialVersion').textContent='空间转录组（Spatial Transcriptomics） · '+summary+'。';
   $('spatialSummary').textContent=summary+'。'+(catalogOnly?'当前为题录模式。查看原图请打开论文。':
    '本机显示原图与 '+papers.reduce((n,p)=>n+p.steps.length,0)+' 格解读。原图公开展示待确认，精修稿待人工复核。')+'教学示例及对读均为模拟。';
   $('scopeTitle').textContent='论文怎么选？';

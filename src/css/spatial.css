@@ -1,13 +1,9 @@
 /* Only content-specific exceptions. Grid, tools and reader use gallery.css. */
-@media(min-width:666px) and (max-width:1190px){[data-gallery=spatial] .wordmark h1{font-size:21px}}
-[data-gallery=spatial] .wordmark {flex-wrap:wrap}
 
 [data-gallery=spatial] :is(.publication-filters .chip,#journal):disabled {cursor:default;opacity:1;-webkit-text-fill-color:currentColor}
 .publication-note {color:var(--soft);font-size:11.5px}
 @media(max-width:1160px) {[data-gallery=spatial] .wordmark .codebadge{display:none}}
 @media(max-width:665px) {
- [data-gallery=spatial] .wordmark h1{font-size:clamp(14px,4vw,22px);line-height:clamp(21.6px,6.48vw,26.4px);letter-spacing:-.55px}
- [data-gallery=spatial] .wordmark h1{text-wrap:balance}
  [data-gallery=spatial] .mast .tagline p{font-size:clamp(10px,2.63vw,12px);letter-spacing:-.12px}
 }
 /* Paper annotations reuse the shared reader and journal colours. */

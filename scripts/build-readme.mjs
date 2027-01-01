@@ -7,6 +7,8 @@ import {fileURLToPath} from 'node:url';
 import {catalog} from './spatial-edition.mjs';
 import {parseReleases} from './versions.mjs';
 
+const bulkName='常规转录组（Bulk RNA-seq）';
+const spatialName='空间转录组（Spatial Transcriptomics）';
 const file=name=>new URL('../'+name,import.meta.url);
 const read=name=>readFileSync(file(name),'utf8');
 const load=(files,names)=>runInNewContext(files.map(read).join('\n')+';['+names+']');
@@ -22,7 +24,7 @@ function banner(sketch){
   return `<g transform="translate(${576+i%3*211} ${27+Math.floor(i/3)*143})">
     <rect width="196" height="128" rx="12" fill="#fff" stroke="#cedeDB" stroke-width="1.5"/>
     <text x="13" y="24" font-size="18" font-weight="bold" fill="#213c41">${'ABCDEF'[i]}</text>
-    <text x="39" y="23" font-size="13" fill="#08756a" font-weight="bold">${i===0?'Bulk RNA-seq':i===3?'Spatial':''}</text>
+    <text x="34" y="22" font-size="${i===3?8.5:10.5}" fill="#08756a" font-weight="bold">${i===0?bulkName:i===3?spatialName:''}</text>
     ${chart}
   </g>`;
  }).join('\n');
@@ -81,8 +83,6 @@ export function totals(rows){
 
 function statistics({bulk,spatial,rows,catalogRows,tag,preview},en){
  const t=(zh,eng)=>en?eng:zh;
- const bulkName=t('常规转录组（Bulk RNA-seq）','Bulk RNA-seq');
- const spatialName=t('空间转录组（Spatial Transcriptomics）','Spatial transcriptomics');
  const summary=[];
  const {papers,figures,journals}=totals([...rows,...catalogRows]);
  const n=bulk.plans.length+spatial.plans.length;
@@ -95,7 +95,7 @@ function statistics({bulk,spatial,rows,catalogRows,tag,preview},en){
   '| :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |',
   row(bulkName,'bulk.html',t('正式收录','Included'),bulk,false),
   row(spatialName,'spatial.html',t('正式收录','Included'),spatial,true),'',
-  t(`空间馆另有 **${spatial.demos.length} 个模拟教学示例**，不计入论文和组图。双馆索引包含全部收录记录。空间原图与逐格解读仅在本机提供，精修稿待人工复核。`,
+  t(`另有 **${spatial.demos.length} 个模拟教学示例**，不计入论文和组图。双馆索引包含全部收录记录。空间组图的原图与逐格解读仅在本机提供，精修稿待人工复核。`,
     `The spatial gallery also includes **${spatial.demos.length} simulated examples**, excluded from paper and figure counts. Both galleries are indexed. Spatial plates and detailed readings are local only. Revised drafts await human review.`),'',
   t('**分出版系列看组图**','**Figures by journal family**'),'',
   `| ${t('出版系列','Journal family')} | ${bulkName} | ${spatialName} |`,
@@ -114,22 +114,30 @@ function statistics({bulk,spatial,rows,catalogRows,tag,preview},en){
 }
 
 function badges({bulk,spatial,site,tag,preview,rows,catalogRows}){
- const badge=(label,value,color,href)=>`[![${label} ${value}](https://img.shields.io/badge/${label}-${value}-${color})](${href})`;
+ const {figures,papers,journals}=totals([...rows,...catalogRows]);
+ const index=preview?'docs/figures.html':site+'docs/figures.html';
+ const badge=(label,value,color,href=index)=>`[![${label} ${value}](https://img.shields.io/badge/${label}-${value}-${color})](${href})`;
  return [
-  badge('Release',tag,'314555','https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/'+tag),
-  badge('Figures',bulk.stats.figures+(preview?0:spatial.stats.figures),'0c766d',site),
-  badge('Templates',bulk.plans.length+(preview?0:spatial.plans.length),'366caa',site+'#templates'),
-  badge('Comparisons',bulk.pairs.length,'a15a27',site+'#pairs'),
-  ...(preview?[]:[badge('Simulated',spatial.pairs.length,'6f5395',site+'spatial.html#pairs')]),
-  badge('Journals',preview?bulk.stats.journals:journals([...rows,...catalogRows]),'7652a4','docs/figures.md'),
+  ...(preview?[]:[badge('Release',tag,'314555','https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/'+tag)]),
+  badge('Figures',figures,'0c766d'),
+  badge('Papers',papers,'314555'),
+  badge('Templates',bulk.plans.length+spatial.plans.length,'366caa','#templates'),
+  badge('Journals',journals,'7652a4'),
+  badge('Comparisons',bulk.pairs.length,'a15a27',preview?'bulk.html#pairs':site+'bulk.html#pairs'),
+  badge('Simulated',spatial.pairs.length,'6f5395',preview?'spatial.html#pairs':site+'spatial.html#pairs'),
   '[![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)'
  ].join(' ');
 }
 
 function render(data,en){
- const {bulk,spatial,site}=data;
+ const {bulk,spatial,site,preview}=data;
  let intro=read('scripts/readme-intro'+(en?'.en':'')+'.md.in');
- const slots={release:data.preview?(en?'Online release · Bulk RNA-seq':'线上正式版 · Bulk RNA-seq'):(en?'Online release · Omics Figure Gallery':'线上正式版 · Omics Figure Gallery'),badges:badges(data),stats:statistics(data,en)};
+ const total=g=>en?g.stats.figures+' figures':g.stats.figures+' 张';
+ const gallery=(name,key,g)=>`[**${name}**](${preview?'':site}${key}.html) · ${total(g)}`;
+ const slots={
+  galleries:[gallery(bulkName,'bulk',bulk),gallery(spatialName,'spatial',spatial)].join('　·　'),
+  badges:badges(data),stats:statistics(data,en)
+ };
  if(en){
   const translated=[];
   intro=intro.replace(/<!-- cases:([\w-]+) -->/g,(_,id)=>{
@@ -147,7 +155,7 @@ function render(data,en){
   assert.equal(intro.split(mark).length,2,'README slot '+slot);
   intro=intro.replace(mark,()=>text);
  }
- return intro;
+ return intro.replaceAll('{{bulkName}}',bulkName).replaceAll('{{spatialName}}',spatialName);
 }
 
 export function generateReadmes(){
@@ -191,12 +199,12 @@ function indexes({records,stories,plans,examples,site,spatial,catalogRows,rows,p
  const nameOf=(list,id)=>list.find(p=>p.id===id).name;
  const paper=({doi,author,journal,title,year})=>({doi,author,journal,title,year});
  const index=[
-  ...rows.map(r=>({...paper(r),plan:nameOf(plans,r.plan),gallery:'bulk',fig:'Fig. '+r.fig,extra:'Bulk · '+stories.find(s=>s.id===r.doi).bulk,
+  ...rows.map(r=>({...paper(r),plan:nameOf(plans,r.plan),gallery:'bulk',fig:'Fig. '+r.fig,extra:'面板 · '+stories.find(s=>s.id===r.doi).bulk,
     source:r.caption||`https://pmc.ncbi.nlm.nih.gov/articles/${r.pmc}/#${r.anchor}`})),
   ...catalogRows.map(r=>({...paper(r),plan:nameOf(spatial.plans,r.plan),gallery:'spatial',fig:r.fig,extra:r.platform+' · '+r.panel,source:r.source}))
  ].sort((a,b)=>b.year-a.year||a.doi.localeCompare(b.doi,'en'));
  const summary=totals(index);
- const html=read('scripts/figure-index.html.in').replace('/* records */',()=>JSON.stringify(index).replaceAll('<','\\u003c'));
+ const html=read('scripts/figure-index.html.in').replaceAll('{{bulkName}}',bulkName).replaceAll('{{spatialName}}',spatialName).replace('/* records */',()=>JSON.stringify(index).replaceAll('<','\\u003c'));
  const sections=spatial.plans.map(plan=>{
   const group=catalogRows.filter(p=>p.plan===plan.id);
   return [`### ${plan.name} · ${group.length} 张\n`,
@@ -224,19 +232,23 @@ function indexes({records,stories,plans,examples,site,spatial,catalogRows,rows,p
 
 [返回项目首页](../README.md) · [English](../README.en.md) · [在线画廊](${site}) · [组图模板](${bulkURL}#templates)
 
-[搜索双馆索引](figures.html) · [Bulk RNA-seq](#bulk-rna-seq) · [空间转录组](#空间转录组)
+[搜索双馆索引](figures.html) · [${bulkName}](#bulk-rna-seq) · [${spatialName}](#空间转录组)
 
 按 DOI 去重共 ${summary.papers} 篇论文、${summary.figures} 张组图、${summary.journals} 本期刊。扩展对照与模拟示例单列。
 
-## Bulk RNA-seq
+<a id="bulk-rna-seq"></a>
 
-共 ${stories.length} 篇 bulk RNA-seq 论文，按 ${plans.length} 套组图模板归类。点研究问题看逐格解读，点图号查原始图注。Bulk 一栏标出相关面板，包括由 bulk RNA-seq 数据派生的结果。原图未改动，第三方素材的使用条件以各图注及权利人说明为准。
+## ${bulkName}
+
+共 ${stories.length} 篇论文，按 ${plans.length} 套组图模板归类。点研究问题看逐格解读，点图号查原始图注。Bulk 一栏标出相关面板，包括由 bulk RNA-seq 数据派生的结果。原图未改动，第三方素材的使用条件以各图注及权利人说明为准。
 
 Each row links to the gallery entry, article DOI, original figure legend and article license. Figures are unmodified. Check the caption for separate third-party credits and terms.
 
 ${entries}\n## 扩展对照\n\n[Wang 等，Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13830796/#Fig1) · [组图解读](${bulkURL}#fig-10.1038/s41540-026-00817-w) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · 人肝表达芯片与小鼠单细胞，不计入 bulk RNA-seq。\n`;
  return {'docs/figures.html':html,'docs/figures.md':sources+`
-## 空间转录组
+<a id="空间转录组"></a>
+
+## ${spatialName}
 
 正式收录 ${catalogRows.length} 张，按 ${spatial.plans.length} 套模板归类。题录链接指向原文或原始图注。原图与逐格解读仅本机可见，原图公开展示待确认。
 

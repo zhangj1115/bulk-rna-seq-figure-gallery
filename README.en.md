@@ -8,8 +8,6 @@
 
 **A gallery of figure ideas to help you tell a compelling scientific story with omics data.**
 
-[**Open the local gallery**](index.html) · [Bulk RNA-seq](bulk.html) · [Spatial transcriptomics](spatial.html)
-
 ### 💖 Sponsorship and resources
 
 **Help keep the figures, panel guides and templates free for everyone.**
@@ -18,11 +16,11 @@ We welcome **financial sponsorship, access to AI models or API credits, and clou
 
 [❤️ Ways to help](#support) · [Offer resources](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new?title=Resource%20support)
 
-**Online release · Bulk RNA-seq**
+[**常规转录组（Bulk RNA-seq）**](bulk.html) · 150 figures　·　[**空间转录组（Spatial Transcriptomics）**](spatial.html) · 200 figures
 
-[![Release v0.4.0](https://img.shields.io/badge/Release-v0.4.0-314555)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/v0.4.0) [![Figures 150](https://img.shields.io/badge/Figures-150-0c766d)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) [![Templates 12](https://img.shields.io/badge/Templates-12-366caa)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) [![Comparisons 9](https://img.shields.io/badge/Comparisons-9-a15a27)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) [![Journals 27](https://img.shields.io/badge/Journals-27-7652a4)](docs/figures.md) [![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)
+[![Figures 350](https://img.shields.io/badge/Figures-350-0c766d)](docs/figures.html) [![Papers 349](https://img.shields.io/badge/Papers-349-314555)](docs/figures.html) [![Templates 24](https://img.shields.io/badge/Templates-24-366caa)](#templates) [![Journals 34](https://img.shields.io/badge/Journals-34-7652a4)](docs/figures.html) [![Comparisons 9](https://img.shields.io/badge/Comparisons-9-a15a27)](bulk.html#pairs) [![Simulated 3](https://img.shields.io/badge/Simulated-3-6f5395)](spatial.html#pairs) [![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)
 
-[**🌐 Open the gallery**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) · [**🧩 Choose a template**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) · [**🔍 Compare figures**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) · [**📚 Paper index**](docs/figures.md) · [**❤️ Support the author**](#support)
+[**🏠 Home**](index.html) · [**🌐 Open the gallery**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) · [**🧩 Choose a template**](#templates) · [**🔍 Compare figures**](#comparisons) · [**📚 Paper index**](docs/figures.html) · [**❤️ Support the author**](#support)
 
 </div>
 
@@ -34,7 +32,7 @@ The interactive guide and downloadable outlines are in **Simplified Chinese**. T
 
 ## 📊 Inside the collection
 
-Start with **Bulk RNA-seq** to compare expression across samples. Choose **spatial transcriptomics** to locate changes in tissue and examine which cells are neighbors.
+Start with **常规转录组（Bulk RNA-seq）** to compare expression across samples. Choose **空间转录组（Spatial Transcriptomics）** to locate changes in tissue and examine which cells are neighbors.
 
 **v0.5.0 local preview** · **350 figures** from **349 papers in 34 journals**, with **24 templates** to choose from.
 
@@ -42,14 +40,14 @@ Papers are deduplicated by DOI. A paper with one figure in each gallery counts a
 
 | Gallery | Papers | Years | Journals | Figures | Reading steps | Templates | Comparisons |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
-| [Bulk RNA-seq](bulk.html) | Included | 2019–2026 | 27 | 150 | 494 | [12](bulk.html#templates) | [9](bulk.html#pairs) |
-| [Spatial transcriptomics](spatial.html) | Included | 2022–2026 | 24 | 200 | 1620 | [12](spatial.html#templates) | [3](spatial.html#pairs) simulated |
+| [常规转录组（Bulk RNA-seq）](bulk.html) | Included | 2019–2026 | 27 | 150 | 494 | [12](bulk.html#templates) | [9](bulk.html#pairs) |
+| [空间转录组（Spatial Transcriptomics）](spatial.html) | Included | 2022–2026 | 24 | 200 | 1620 | [12](spatial.html#templates) | [3](spatial.html#pairs) simulated |
 
 The spatial gallery also includes **4 simulated examples**, excluded from paper and figure counts. Both galleries are indexed. Spatial plates and detailed readings are local only. Revised drafts await human review.
 
 **Figures by journal family**
 
-| Journal family | Bulk RNA-seq | Spatial transcriptomics |
+| Journal family | 常规转录组（Bulk RNA-seq） | 空间转录组（Spatial Transcriptomics） |
 | :--- | ---: | ---: |
 | Cell | **60** (3 flagship, 57 other) | **57** (25 flagship, 32 other) |
 | Nature | **59** (6 flagship, 53 other) | **110** (32 flagship, 78 other) |
@@ -59,9 +57,9 @@ Bulk samples include tissues, sorted cells and cultured cell populations. For st
 
 ## 🌐 Open the gallery
 
-**Spatial transcriptomics · local preview** — [Explore the cell neighborhood template](spatial.html#templates/neighbours). If both cell types become more abundant, do they also cluster together? Mark their positions, define a neighborhood, compare against random placement and quantify enrichment. Without the random comparison, more neighboring pairs could simply reflect higher abundance.
+**空间转录组（Spatial Transcriptomics） · local preview** — [Explore the cell neighborhood template](spatial.html#templates/neighbours). If both cell types become more abundant, do they also cluster together? Mark their positions, define a neighborhood, compare against random placement and quantify enrichment. Without the random comparison, more neighboring pairs could simply reflect higher abundance.
 
-**Bulk RNA-seq · online gallery**
+**常规转录组（Bulk RNA-seq） · online gallery**
 
 [**Explore the figures →**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) Filter by research question, plot type, journal or publication year. Expand **更多筛选** (more filters) to narrow the results by species, disease context or study design. Open a figure and select a reading step to zoom in on the relevant panels.
 
@@ -91,11 +89,13 @@ Together, these panels support a difference in *Snhg9* expression between groups
 
 </details>
 
+<a id="templates"></a>
+
 ## 🧩 Choose a figure template
 
 [**Start with a research question →**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) Try the **four-panel layout** (核心版, A–D) for the main conclusion. Switch to **six panels** (扩展版, A–F) to add independent validation or explain divergent results. Select any panel to see its question, the data it needs and when you could leave it out.
 
-### Bulk RNA-seq
+### 常规转录组（Bulk RNA-seq）
 
 | Research question | Template | Suggested order | Examples |
 | :--- | :--- | :--- | ---: |
@@ -114,7 +114,7 @@ Together, these panels support a difference in *Snhg9* expression between groups
 
 Each figure belongs to one template according to the step that readers can learn most from. The counts reflect the selection of examples in this gallery.
 
-### Spatial transcriptomics
+### 空间转录组（Spatial Transcriptomics）
 
 [Browse spatial templates](spatial.html#templates) · [Compare simulated examples](spatial.html#pairs) · [Open the spatial workspace](spatial.html#studio). For the full list of spatial templates and case counts, see the [Chinese guide](README.md#空间转录组).
 
@@ -137,6 +137,8 @@ Flag any claims in the title that need more evidence. Do not invent experiments,
 ```
 
 </details>
+
+<a id="comparisons"></a>
 
 ## 🔍 Compare the same plot type across papers
 

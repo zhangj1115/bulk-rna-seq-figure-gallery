@@ -42,7 +42,7 @@
       <form method="dialog"><button class="ico x" aria-label="关闭版本记录" autofocus><i data-icon="x"></i></button></form>
       <h2 id="previewTitle">版本记录</h2>
       <section class="release"><h3>${tag}<small>${preview?'本地预览':'当前版本'}</small><time datetime="${date}">${date}</time></h3>
-        <p>常规转录组 · ${count('bulk')}　空间转录组 · ${count('spatial')}</p>
+        <p>常规转录组（Bulk RNA-seq） · ${count('bulk')}<br>空间转录组（Spatial Transcriptomics） · ${count('spatial')}</p>
         <p>同一篇论文在不同分馆分别选图。教学示例单列，空间原图与详细解读仅在配有本机资料时显示。</p>
         ${preview?'<p>线上正式版 '+stable+'</p>':''}
         <a href="https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases" target="_blank" rel="noopener">查看全部发布记录 ↗</a>

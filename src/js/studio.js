@@ -541,7 +541,7 @@ function figureMarkdown(d){
   ...d.panels.flatMap((p,i)=>['### '+figureLetter(i)+' · '+(p.label||'未命名面板'),p.question,p.basis&&'依据　'+p.basis,p.note,p.loss&&'移出后　'+p.loss]),
   d.suggestions?.length&&'## 补图与备选结果',...(d.suggestions||[]).map(p=>'- '+p.label+'　'+p.reason),
   d.recheck&&'编辑提示　'+d.recheck,d.gaps?.length&&'## 导入时的证据缺口',...(d.gaps||[]),d.limit&&'## 原模板的结论边界',d.limit,
-  refs.length&&'## 参考组图',refs.join('\n'),(studioAdapter?.name||'Bulk RNA-seq Figure Gallery')+' · 排版示意，未使用实验数据。'
+  refs.length&&'## 参考组图',refs.join('\n'),(studioAdapter?.name||'常规转录组（Bulk RNA-seq）')+' · 排版示意，未使用实验数据。'
  ].filter(Boolean).join('\n\n')
 }
 function studioSVG(d){
