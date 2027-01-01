@@ -28,21 +28,22 @@ Start with **{{bulkName}}** to compare expression across samples. Choose **{{spa
 
 <!-- stats -->
 
-Bulk samples include tissues, sorted cells and cultured cell populations. For studies that combine methods, the index identifies the panels that use bulk RNA-seq. Bulk counts exclude figures based solely on aggregated single-cell measurements.
+- **{{bulkName}}** includes tissue, sorted cells and cultured cell populations. The index identifies the panels based on bulk RNA-seq. Aggregated single-cell data alone do not qualify.
+- **{{spatialName}}** includes figures that link expression or cell identity to tissue coordinates. The index lists the platform and a focal panel. Simulated examples are counted separately.
 
 ## 🌐 Open the gallery
 
 **{{bulkName}}**
 
-[**Explore the figures →**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) Filter by research question, plot type, journal or publication year. Expand **更多筛选** (more filters) to narrow the results by species, disease context or study design. Open a figure and select a reading step to zoom in on the relevant panels.
+[**Explore the figures →**](bulk.html) Filter by research question, plot type, journal or publication year. Expand **更多筛选** (more filters) to narrow the results by species, disease context or study design. Open a figure and select a reading step to zoom in on the relevant panels.
 
 **Why put the volcano plot in the middle?**
 
-[![Wang et al., Science, Figure 1. Gene categories, a volcano plot highlighting Snhg9, and qPCR measurements in three groups of mice.](data/figures/10.1126_science.ade0522.jpg)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-snhg9)
+[![Wang et al., Science, Figure 1. Gene categories, a volcano plot highlighting Snhg9, and qPCR measurements in three groups of mice.](data/figures/10.1126_science.ade0522.jpg)](bulk.html#fig-10.1126/science.ade0522)
 
 <sub>Wang et al. · Science (2023) · Fig. 1 · [Paper](https://doi.org/10.1126/science.ade0522) · [Caption](https://pmc.ncbi.nlm.nih.gov/articles/PMC10688608/#F1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Unmodified</sub>
 
-In [Wang et al., Fig. 1](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-snhg9), panel B highlights *Snhg9*. Cover the panels on either side. Which questions does that single point leave unanswered?
+In [Wang et al., Fig. 1](bulk.html#fig-10.1126/science.ade0522), panel B highlights *Snhg9*. Cover the panels on either side. Which questions does that single point leave unanswered?
 
 | Panel | What does the reader want to know? | What would you lose without it? |
 | :--- | :--- | :--- |
@@ -50,7 +51,11 @@ In [Wang et al., Fig. 1](https://zhangj1115.github.io/bulk-rna-seq-figure-galler
 | **B · Volcano plot** | Where does *Snhg9* fall among the candidates? | A comparison of its effect size and statistical significance with those of the other candidates. |
 | **C · qPCR** | Does another method show the same direction of change? | An independent measurement and a view of the variation among mice within each group. |
 
-Together, these panels support a difference in *Snhg9* expression between groups. A title that makes a claim about its function would need evidence from functional experiments.
+**Check the labels.** Follow *Snhg9* from the highlighted point in B to the qPCR measurement in C. Check which groups are compared before interpreting the direction of change.
+
+**How far can the title go?** These panels support a difference in *Snhg9* expression between groups. A claim about its function requires functional evidence.
+
+**For your own figure**, show how you narrowed the candidates, highlight the gene you followed up and place the independent measurement next to it. Try the [candidate selection template](bulk.html#templates/candidate).
 
 **{{spatialName}}**
 
@@ -82,7 +87,7 @@ Together, these panels support a difference in *Snhg9* expression between groups
 
 - Press `/` to search. Separate keywords with spaces. Use `←` and `→` to browse figures and `Esc` to close the viewer.
 - Select a color swatch to copy its HEX value or select `R` to copy the palette as an R vector. Colors are estimates sampled from the image.
-- [Download the project ZIP](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/heads/main.zip), extract it and open `index.html`. Links to original papers require an internet connection.
+- [Download the project ZIP](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/heads/main.zip), extract it and open `index.html`. The public package includes bulk figures and guides, plus the spatial catalog, templates and simulated examples. Publisher links require internet access.
 - See the [release history](CHANGELOG.md) or download a version from [GitHub Releases](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases). To build a standalone HTML file, install Node.js and run `node scripts/package-offline.mjs` from the repository root.
 
 </details>
@@ -91,36 +96,58 @@ Together, these panels support a difference in *Snhg9* expression between groups
 
 ## 🧩 Choose a figure template
 
-[**Start with a research question →**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates) Try the **four-panel layout** (核心版, A–D) for the main conclusion. Switch to **six panels** (扩展版, A–F) to add independent validation or explain divergent results. Select any panel to see its question, the data it needs and when you could leave it out.
+Start with **four panels (A–D)** for the central claim. Expand to **six (A–F)** when you have supporting evidence. Select a panel to see its question, required inputs and what you lose by removing it.
 
 ### {{bulkName}}
 
+[**Browse templates →**](bulk.html#templates) Decide whether the main claim concerns a group difference, a candidate gene or a result that holds across cohorts.
+
 | Research question | Template | Suggested order | Examples |
 | :--- | :--- | :--- | ---: |
-| Which functions differ between groups? | [From differential expression to pathways](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/pathway) | Define the contrast → identify changes → interpret function | <!-- cases:pathway --> |
-| Why focus on one gene? | [Candidate selection](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/candidate) | Define the pool → narrow the list → check the candidate | <!-- cases:candidate --> |
-| Which changes recur across contrasts? | [Shared and distinct responses](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/shared) | Align directions → compare overlaps → inspect effect sizes | <!-- cases:shared --> |
-| Does the treatment effect depend on context? | [Two factors and interactions](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/context) | Fix the reference → compare within groups → test the difference in effects | <!-- cases:context --> |
-| How far does expression return toward baseline? | [Intervention and recovery](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/rescue) | Define the abnormality → look for reversal → measure recovery | <!-- cases:rescue --> |
-| When does a response start and how long does it last? | [Time courses](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/time) | Order time points → separate trajectories → identify turning points | <!-- cases:time --> |
-| Which expression changes might explain a phenotype? | [From phenotype to function](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/phenotype) | Measure the phenotype → look for an explanation → revisit function | <!-- cases:phenotype --> |
-| Which genes or modules are associated with a trait? | [Trait associations](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/trait) | Match individuals → measure associations → examine individual features | <!-- cases:trait --> |
-| Which cell types might contribute to a tissue signal? | [Cellular origin](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/origin) | Locate the tissue signal → propose a cell type → check within groups | <!-- cases:origin --> |
-| How closely does a model resemble a reference tissue? | [Identity and maturity](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/identity) | Choose a reference → compare overall profiles → identify gaps | <!-- cases:identity --> |
-| Does another measurement support the RNA result? | [Connecting molecular layers](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/omics) | Follow the RNA signal → match measurements → compare directions | <!-- cases:omics --> |
-| Does a result hold in other samples? | [Replication across cohorts](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#templates/replicate) | Define the finding → check another cohort → describe where it holds | <!-- cases:replicate --> |
+| Which functions differ between groups? | [From differential expression to pathways](bulk.html#templates/pathway) | Define the contrast → identify changes → interpret function | <!-- cases:bulk:pathway --> |
+| Why focus on one gene? | [Candidate selection](bulk.html#templates/candidate) | Define the pool → narrow the list → check the candidate | <!-- cases:bulk:candidate --> |
+| Which changes recur across contrasts? | [Shared and distinct responses](bulk.html#templates/shared) | Align directions → compare overlaps → inspect effect sizes | <!-- cases:bulk:shared --> |
+| Does the treatment effect depend on context? | [Two factors and interactions](bulk.html#templates/context) | Fix the reference → compare within groups → test the difference in effects | <!-- cases:bulk:context --> |
+| How far does expression return toward baseline? | [Intervention and recovery](bulk.html#templates/rescue) | Define the abnormality → look for reversal → measure recovery | <!-- cases:bulk:rescue --> |
+| When does a response start and how long does it last? | [Time courses](bulk.html#templates/time) | Order time points → separate trajectories → identify turning points | <!-- cases:bulk:time --> |
+| Which expression changes might explain a phenotype? | [From phenotype to function](bulk.html#templates/phenotype) | Measure the phenotype → look for an explanation → revisit function | <!-- cases:bulk:phenotype --> |
+| Which genes or modules are associated with a trait? | [Trait associations](bulk.html#templates/trait) | Match individuals → measure associations → examine individual features | <!-- cases:bulk:trait --> |
+| Which cell types might contribute to a tissue signal? | [Cellular origin](bulk.html#templates/origin) | Locate the tissue signal → propose a cell type → check within groups | <!-- cases:bulk:origin --> |
+| How closely does a model resemble a reference tissue? | [Identity and maturity](bulk.html#templates/identity) | Choose a reference → compare overall profiles → identify gaps | <!-- cases:bulk:identity --> |
+| Does another measurement support the RNA result? | [Connecting molecular layers](bulk.html#templates/omics) | Follow the RNA signal → match measurements → compare directions | <!-- cases:bulk:omics --> |
+| Does a result hold in other samples? | [Replication across cohorts](bulk.html#templates/replicate) | Define the finding → check another cohort → describe where it holds | <!-- cases:bulk:replicate --> |
 
-Each figure belongs to one template according to the step that readers can learn most from. The counts reflect the selection of examples in this gallery.
+<a id="空间转录组"></a>
 
 ### {{spatialName}}
 
-[Browse spatial templates](spatial.html#templates) · [Compare simulated examples](spatial.html#pairs) · [Open the spatial workspace](spatial.html#studio). For the full list of spatial templates and case counts, see the [Chinese guide](README.md#空间转录组).
+[**Browse templates →**](spatial.html#templates) Decide whether the claim concerns a location, a neighborhood or a gradient. Choose the spatial reference that makes the comparison meaningful.
 
-**Plan a figure with your own results in Bulk.** Open [我要组图 (Plan a figure)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#design). Use **一句话填入** to describe your design and results in one sentence in Chinese. Check the suggested panels for the main figure and supplement, then review the draft title.
+| Research question | Template | Suggested order | Examples |
+| :--- | :--- | :--- | ---: |
+| Where are the target cells enriched? | [Cell localization](spatial.html#templates/margin) | Mark the tissue → locate cells → compare regional densities | <!-- cases:spatial:margin --> |
+| Do expression domains follow anatomical boundaries? | [Tissue domains](spatial.html#templates/layers) | Set landmarks → align domains → check boundaries | <!-- cases:spatial:layers --> |
+| Which cells contribute to a mixed spot? | [Mixed signals](spatial.html#templates/mixture) | Define a reference → resolve contributions → check the tissue | <!-- cases:spatial:mixture --> |
+| Do two cell types occur together more often than expected? | [Cell neighborhoods](spatial.html#templates/neighbours) | Locate both types → define neighbors → compare with chance | <!-- cases:spatial:neighbours --> |
+| How does a signal change with distance from a lesion or vessel? | [Spatial gradients](spatial.html#templates/vessel) | Set the origin → map the signal → compare distance curves | <!-- cases:spatial:vessel --> |
+| Which putative signals warrant further study? | [Signaling hypotheses](spatial.html#templates/signals) | Identify neighbors → check molecules → look for a response | <!-- cases:spatial:signals --> |
+| Where is the treatment effect strongest? | [Matched regions](spatial.html#templates/conditions) | Align samples → compare within regions → contrast effects | <!-- cases:spatial:conditions --> |
+| Where does the change appear first and how does it spread? | [Space and time](spatial.html#templates/dynamics) | Select time points → fix landmarks → compare regional trends | <!-- cases:spatial:dynamics --> |
+| Does an inferred differentiation path fit the tissue? | [Developmental trajectories](spatial.html#templates/development) | Label states → infer a path → map it back | <!-- cases:spatial:development --> |
+| Where do reference populations map in a new section? | [Atlas mapping](spatial.html#templates/atlas) | Align labels → map populations → check landmarks | <!-- cases:spatial:atlas --> |
+| Does the pattern persist with another method? | [Cross-platform checks](spatial.html#templates/validation) | Match specimens → align scales → check agreement | <!-- cases:spatial:validation --> |
+| Does a local pattern track individual phenotypes? | [Phenotype associations](spatial.html#templates/outcome) | Define a feature → summarize per individual → test the association | <!-- cases:spatial:outcome --> |
 
-Try moving the GSEA panel to the supplement in the default example. Watch the title change, then open **证据检查** (evidence check) to see which evidence could support the pathway claim. The tool uses your selections. It does not analyze expression matrices or assess statistical significance.
+Each figure counts once in its gallery, under the template that best illustrates its most useful step.
 
-Select **带入工作台** to edit the title and panel order in [我的工作台 (My workspace)](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#studio). Export a Markdown outline or an SVG sketch. Your browser stores your plans and favorites locally.
+### Plan your own figure
+
+| Gallery | Plan a figure | My workspace |
+| :--- | :--- | :--- |
+| {{bulkName}} | [Describe your design and results](bulk.html#design) in Chinese. Check which panels support the main claim and which belong in the supplement. | [Edit the outline](bulk.html#studio). Keep the candidate and its validation together, then review the title. |
+| {{spatialName}} | [Choose a question and available results](spatial.html#design). Deselect the region boundary and check which comparison loses its reference. | [Edit the outline](spatial.html#studio). Place the tissue overview before the close-up and the density comparison. |
+
+Select **带入工作台** to transfer the plan. Both workspaces support panel ordering, title editing and export to Markdown or SVG. Each gallery saves its plans and favorites separately in this browser. The tools use your selections and do not analyze raw data.
 
 <details>
 <summary>Example prompt for reviewing a figure with AI</summary>
@@ -138,28 +165,38 @@ Flag any claims in the title that need more evidence. Do not invent experiments,
 
 <a id="comparisons"></a>
 
-## 🔍 Compare the same plot type across papers
+## 🔍 Compare the same plot type
 
-[**Compare two volcano plots →**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs) Ask what each volcano plot needs to establish. Then look at the authors’ choice of the next panel.
+### {{bulkName}}
+
+[**Compare two volcano plots →**](bulk.html#pairs/volcano) Ask what each volcano plot needs to establish. Then look at the authors’ choice of the next panel.
 
 | Paper | Role of the volcano plot | What comes next? |
 | :--- | :--- | :--- |
-| [Wang et al., Science 2023, Fig. 1](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-snhg9) | Highlight *Snhg9* among candidate long noncoding RNAs. | **qPCR** checks the expression change for this candidate. |
-| [Hoagland et al., Science 2025, Fig. 4](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#fig-osm) | Compare expression changes after OSM loss and restoration. | A **clustered heatmap** distinguishes genes that return to baseline from those that increase only after OSM is restored. |
+| [Wang et al., Science 2023, Fig. 1](bulk.html#fig-10.1126/science.ade0522) | Highlight *Snhg9* among candidate long noncoding RNAs. | **qPCR** checks the expression change for this candidate. |
+| [Hoagland et al., Science 2025, Fig. 4](bulk.html#fig-10.1126/science.adi8828) | Compare expression changes after OSM loss and restoration. | A **clustered heatmap** distinguishes genes that return to baseline from those that increase only after OSM is restored. |
 
-Explore [how authors choose heatmap rows](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs/heatmap), [when enrichment plots reveal or test a pathway](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs/enrichment), or [why two WGCNA analyses lead to different next steps](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/#pairs/wgcna).
+Explore [how authors choose heatmap rows](bulk.html#pairs/heatmap) and [when enrichment plots reveal or test a pathway](bulk.html#pairs/enrichment).
+
+### {{spatialName}}
+
+[**Compare two spatial expression maps →**](spatial.html#pairs/expression) These simulated examples show how the same kind of map leads to different next panels.
+
+| Simulated example | What the map establishes | What comes next |
+| :--- | :--- | :--- |
+| [Brain layers](spatial.html#fig-example-layers) | Locate a marker relative to the boundaries of adjacent layers. | A **heatmap** shows whether several markers distinguish the same layers. |
+| [Liver tissue around a vessel](spatial.html#fig-example-vessel) | Locate the signal relative to the vessel. | A **distance curve** shows how expression changes with distance from the vessel. |
+
+Also compare [how regions are defined](spatial.html#pairs/domains) and [when to count cells or neighboring pairs](spatial.html#pairs/cells).
 
 ## 📚 Paper index
 
-[**Search both galleries →**](docs/figures.html) by DOI, title, author, journal, template or year. Open a figure to visit its gallery.
+[**Search both galleries →**](docs/figures.html) by gallery, year, title, author, journal, template or DOI. Select a figure number to open the entry. The [grouped index](docs/figures.md) organizes papers by template.
 
-[**Open the full paper and figure index →**](docs/figures.md) The index groups papers by template. Use `Ctrl + F` or `⌘ + F` to search for a DOI, author or journal.
-
-- Select a **research question** to return to the panel guide.
-- Select the **DOI** to open the paper or the **figure number** to read the original caption.
-- Check the **Bulk panels** and **license and credits** columns to identify the RNA-seq results and any separate terms for the images.
-
-For example, the index lists only **A–B** as bulk panels in Wang et al., Fig. 1. Panel C uses qPCR to check the finding.
+| Gallery | How to read the index | Example |
+| :--- | :--- | :--- |
+| [{{bulkName}}](docs/figures.md#bulk-rna-seq) | Select the question for the guide and the figure number for the caption. Check the bulk panels and credits. | [Wang et al., Fig. 1](bulk.html#fig-10.1126/science.ade0522) lists **A–B**. Panel C uses qPCR. |
+| [{{spatialName}}](docs/figures.md#空间转录组) | Start with the platform and focal panel. Follow the figure number to the gallery or the source link to the paper. | [Eichin et al., Fig. 3](spatial.html#fig-10.1038/s41467-025-64981-z) highlights **c**. It maps the clusters in b back onto the tissue. |
 
 <a id="support"></a>
 
@@ -176,6 +213,6 @@ When referring to an original figure or research finding, cite the paper and spe
 
 > [zhangj1115](https://github.com/zhangj1115). *Omics Figure Gallery*. Version [version], accessed [date]. [Online gallery](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)
 
-**Copyright and licensing.** Original figures remain the property of their respective rights holders. The gallery displays unmodified figures with optional panel highlights. Check the [figure licenses and third-party credits](docs/figures.md) before reuse. The panel guides, layout suggestions and discussions of what the evidence supports are intended for noncommercial learning.
+**Copyright and licensing.** Original figures remain the property of their respective rights holders. The gallery displays unmodified figures with optional panel highlights. Before reuse, check the [{{bulkName}} credits](docs/figures.md#bulk-rna-seq) or follow the [{{spatialName}} source links](docs/figures.md#空间转录组) to the paper for its caption and license. The panel guides, layout suggestions and discussions of what the evidence supports are intended for noncommercial learning.
 
 **Acknowledgments.** Thanks to the paper authors, [PubMed Central](https://pmc.ncbi.nlm.nih.gov/), [Europe PMC](https://europepmc.org/) and [daydayup-xq’s CNS Paper Figure Gallery](https://github.com/daydayup-xq/cns-paper-figure-gallery), which inspired the interface and README layout.

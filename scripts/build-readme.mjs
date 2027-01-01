@@ -95,8 +95,8 @@ function statistics({bulk,spatial,rows,catalogRows},en){
   '| :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |',
   row(bulkName,'bulk.html',t('正式收录','Included'),bulk,false),
   row(spatialName,'spatial.html',t('正式收录','Included'),spatial,true),'',
-  t(`另有 **${spatial.demos.length} 个模拟教学示例**，不计入论文和组图。双馆索引包含全部收录记录。空间组图的原图与逐格解读仅在本机提供，精修稿待人工复核。`,
-    `The spatial gallery also includes **${spatial.demos.length} simulated examples**, excluded from paper and figure counts. Both galleries are indexed. Spatial plates and detailed readings are local only. Revised drafts await human review.`),'',
+  t(`另有 **${spatial.demos.length} 个模拟教学示例**，不计入论文和组图。双馆索引包含全部收录记录。下文用一张公开论文组图演示空间读图方法，空间馆完整图文仅在本机提供，精修稿待人工复核。`,
+    `The spatial gallery also includes **${spatial.demos.length} simulated examples**, excluded from paper and figure counts. Both galleries are indexed. A published spatial figure illustrates the method below. The full spatial collection of images and panel guides is available only in the local edition. Revised drafts await human review.`),'',
   t('**分出版系列看组图**','**Figures by journal family**'),'',
   `| ${t('出版系列','Journal family')} | ${bulkName} | ${spatialName} |`,
   '| :--- | ---: | ---: |');
@@ -132,23 +132,28 @@ function badges({bulk,spatial,site,tag,preview,rows,catalogRows}){
 function render(data,en){
  const {bulk,spatial,site,preview}=data;
  let intro=read('scripts/readme-intro'+(en?'.en':'')+'.md.in');
+ const page=key=>(preview?'':site)+key+'.html';
+ intro=intro.replace(/\]\((bulk|spatial)\.html(?=[#)])/g,(_,key)=>']('+page(key));
  const total=g=>en?g.stats.figures+' figures':g.stats.figures+' 张';
- const gallery=(name,key,g)=>`[**${name}**](${preview?'':site}${key}.html) · ${total(g)}`;
+ const gallery=(name,key,g)=>`[**${name}**](${page(key)}) · ${total(g)}`;
  const slots={
   galleries:[gallery(bulkName,'bulk',bulk),gallery(spatialName,'spatial',spatial)].join('　·　'),
   badges:badges(data),stats:statistics(data,en)
  };
  if(en){
-  const translated=[];
-  intro=intro.replace(/<!-- cases:([\w-]+) -->/g,(_,id)=>{
-   translated.push(id);
-   return bulk.stats.cases.get(id);
+  const galleries={bulk,spatial};
+  const translated={bulk:[],spatial:[]};
+  intro=intro.replace(/<!-- cases:(bulk|spatial):([\w-]+) -->/g,(_,key,id)=>{
+   translated[key].push(id);
+   return galleries[key].stats.cases.get(id);
   });
-  assert.deepEqual(translated.sort(),[...bulk.stats.cases.keys()].sort(),'英文模板与 Bulk 不一致');
+  for(const [key,g] of Object.entries(galleries)){
+   assert.deepEqual(translated[key].sort(),[...g.stats.cases.keys()].sort(),'英文模板与分馆不一致 '+key);
+  }
  }else{
   const table=(g,href)=>g.plans.map(p=>`| ${p.ask} | [${p.name}](${href}#templates/${p.id}) | ${p.route} | ${g.stats?.cases.get(p.id)??'—'} |`).join('\n');
-  slots.plans=table(bulk,site);
-  slots.spatialPlans=table(spatial,'spatial.html');
+  slots.plans=table(bulk,page('bulk'));
+  slots.spatialPlans=table(spatial,page('spatial'));
  }
  for(const [slot,text] of Object.entries(slots)){
   const mark=`<!-- ${slot} -->`;

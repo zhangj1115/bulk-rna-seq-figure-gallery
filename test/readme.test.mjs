@@ -54,3 +54,26 @@ test('两种语言和双馆索引只依赖正式目录，同文跨馆保留两�
  assert.doesNotMatch(index,/spatialEdition|data\/spatial|output\/releases|literature\//);
  assert.match(files['src/assets/banner.svg'],/<title>Omics Figure Gallery<\/title>/);
 });
+
+test('双语指南分别列出两馆模板、案例数、组图与工作台入口及对读示例',()=>{
+ const files=generateReadmes();
+ const guides=['README.md','README.en.md'].map(key=>files[key]);
+ const records=JSON.parse(files['docs/figures.html'].match(/const records=(.*);/)[1]);
+ for(const gallery of ['bulk','spatial']){
+  const rows=records.filter(r=>r.gallery===gallery);
+  const tables=guides.map(text=>{
+   const links=[...text.matchAll(/\]\(([^)]+)\)/g)].map(m=>m[1]);
+   for(const route of ['design','studio','templates',gallery==='bulk'?'pairs/volcano':'pairs/expression'])
+    assert.ok(links.some(link=>link.endsWith(gallery+'.html#'+route)),gallery+' '+route);
+   const table=text.split('\n').filter(line=>line.startsWith('| ')&&line.includes(gallery+'.html#templates/'));
+   const counts=table.map(line=>{
+    const id=line.match(/#templates\/([\w-]+)\)/)[1];
+    return [id,Number(line.split('|').at(-2))];
+   });
+   assert.equal(new Set(counts.map(([id])=>id)).size,new Set(rows.map(r=>r.plan)).size);
+   assert.equal(counts.reduce((total,[,n])=>total+n,0),rows.length);
+   return counts.sort();
+  });
+  assert.deepEqual(tables[0],tables[1]);
+ }
+});
