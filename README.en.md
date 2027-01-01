@@ -49,9 +49,7 @@ Bulk samples include tissues, sorted cells and cultured cell populations. For st
 
 ## 🌐 Open the gallery
 
-**空间转录组（Spatial Transcriptomics） · local preview** — [Explore the cell neighborhood template](spatial.html#templates/neighbours). If both cell types become more abundant, do they also cluster together? Mark their positions, define a neighborhood, compare against random placement and quantify enrichment. Without the random comparison, more neighboring pairs could simply reflect higher abundance.
-
-**常规转录组（Bulk RNA-seq） · online gallery**
+**常规转录组（Bulk RNA-seq）**
 
 [**Explore the figures →**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) Filter by research question, plot type, journal or publication year. Expand **更多筛选** (more filters) to narrow the results by species, disease context or study design. Open a figure and select a reading step to zoom in on the relevant panels.
 
@@ -70,6 +68,10 @@ In [Wang et al., Fig. 1](https://zhangj1115.github.io/bulk-rna-seq-figure-galler
 | **C · qPCR** | Does another method show the same direction of change? | An independent measurement and a view of the variation among mice within each group. |
 
 Together, these panels support a difference in *Snhg9* expression between groups. A title that makes a claim about its function would need evidence from functional experiments.
+
+**空间转录组（Spatial Transcriptomics）**
+
+[Explore the cell neighborhood template](spatial.html#templates/neighbours). If both cell types become more abundant, do they also cluster together? Mark their positions, define a neighborhood, compare against random placement and quantify enrichment. Without the random comparison, more neighboring pairs could simply reflect higher abundance.
 
 <details>
 <summary>Keyboard shortcuts, color palettes and offline use</summary>
