@@ -118,14 +118,14 @@ function badges({bulk,spatial,site,tag,preview,rows,catalogRows}){
  const index=preview?'docs/figures.html':site+'docs/figures.html';
  const badge=(label,value,color,href=index)=>`[![${label} ${value}](https://img.shields.io/badge/${label}-${value}-${color})](${href})`;
  return [
-  ...(preview?[]:[badge('Release',tag,'314555','https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases/tag/'+tag)]),
+  ...(preview?[]:[badge('Release',tag,'314555','https://github.com/zhangj1115/omics-figure-gallery/releases/tag/'+tag)]),
   badge('Figures',figures,'0c766d'),
   badge('Papers',papers,'314555'),
   badge('Templates',bulk.plans.length+spatial.plans.length,'366caa','#templates'),
   badge('Journals',journals,'7652a4'),
   badge('Comparisons',bulk.pairs.length,'a15a27',preview?'bulk.html#pairs':site+'bulk.html#pairs'),
   badge('Simulated',spatial.pairs.length,'6f5395',preview?'spatial.html#pairs':site+'spatial.html#pairs'),
-  '[![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/bulk-rna-seq-figure-gallery?style=social)](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery)'
+  '[![GitHub Stars](https://img.shields.io/github/stars/zhangj1115/omics-figure-gallery?style=social)](https://github.com/zhangj1115/omics-figure-gallery)'
  ].join(' ');
 }
 

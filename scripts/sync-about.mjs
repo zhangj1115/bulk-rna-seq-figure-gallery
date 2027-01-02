@@ -4,8 +4,8 @@ import {resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import assert from 'node:assert/strict';
 
-const repo='zhangj1115/bulk-rna-seq-figure-gallery';
-const site='https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/';
+const repo='zhangj1115/omics-figure-gallery';
+const site='https://zhangj1115.github.io/omics-figure-gallery/';
 const api=(...args)=>execFileSync('gh',['api','repos/'+repo+args.shift(),...args],{encoding:'utf8'});
 const info=()=>JSON.parse(api(''));
 

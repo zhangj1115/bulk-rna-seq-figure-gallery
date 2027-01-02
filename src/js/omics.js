@@ -22,7 +22,7 @@
       ${version}
       <div class="site-tools"><button class="btn support-btn" id="support" aria-label="支持作者" aria-haspopup="dialog" aria-controls="supportDialog"><i data-icon="heart"></i>支持作者</button>
  <button class="btn square" id="theme" title="切换深浅色" aria-label="切换深浅色"><i data-icon="moon"></i></button>
- <a class="btn github" href="https://github.com/zhangj1115/bulk-rna-seq-figure-gallery" target="_blank" rel="noopener noreferrer" aria-label="GitHub · 打开 zhangj1115 的组图指南仓库" title="zhangj1115 / bulk-rna-seq-figure-gallery">
+ <a class="btn github" href="https://github.com/zhangj1115/omics-figure-gallery" target="_blank" rel="noopener noreferrer" aria-label="GitHub · 打开 zhangj1115 的组图指南仓库" title="zhangj1115 / omics-figure-gallery">
  <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.56 11.56 0 0 0-3.66 22.52c.58.11.79-.25.79-.55v-2.15c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.41-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.48.12-3.07 0 0 .98-.31 3.19 1.19a11.17 11.17 0 0 1 5.8 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.59.24 2.77.12 3.07.75.81 1.2 1.84 1.2 3.11 0 4.45-2.72 5.43-5.31 5.72.42.36.79 1.07.79 2.15v3.17c0 .31.21.67.8.55A11.56 11.56 0 0 0 12 .7Z"/></svg>GitHub</a></div>
     </div>`;
   document.body.insertAdjacentHTML('beforeend',`<dialog id="supportDialog" aria-labelledby="supportTitle" aria-describedby="supportText">
@@ -32,10 +32,10 @@
  <a class="maintainer" href="https://github.com/zhangj1115" target="_blank" rel="noopener noreferrer">@zhangj1115</a>
  <p id="supportText">如果这份指南帮你理清了组图思路，欢迎到 GitHub 点一颗 Star，或把它分享给正在写论文的同学。</p>
  <div class="support-actions">
-  <a class="btn primary" href="https://github.com/zhangj1115/bulk-rna-seq-figure-gallery" target="_blank" rel="noopener noreferrer"><i data-icon="star"></i>去 GitHub 点 Star <i data-icon="external"></i></a>
+  <a class="btn primary" href="https://github.com/zhangj1115/omics-figure-gallery" target="_blank" rel="noopener noreferrer"><i data-icon="star"></i>去 GitHub 点 Star <i data-icon="external"></i></a>
   <button class="btn" id="shareGallery"><i data-icon="copy"></i>复制分享链接</button>
  </div>
- <p class="support-note">发现错误，或想推荐一张组图？<a href="https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new" target="_blank" rel="noopener noreferrer">提交反馈 ↗</a></p>
+ <p class="support-note">发现错误，或想推荐一张组图？<a href="https://github.com/zhangj1115/omics-figure-gallery/issues/new" target="_blank" rel="noopener noreferrer">提交反馈 ↗</a></p>
 </dialog>
 
     <dialog id="previewDialog" class="info-dialog" aria-labelledby="previewTitle">
@@ -45,7 +45,7 @@
         <p>常规转录组（Bulk RNA-seq） · ${count('bulk')}<br>空间转录组（Spatial Transcriptomics） · ${count('spatial')}</p>
         <p>同一篇论文在不同分馆分别选图。两馆均可逐格阅读。教学示例单独计数。</p>
         ${preview?'<p>线上正式版 '+stable+'</p>':''}
-        <a href="https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases" target="_blank" rel="noopener">查看全部发布记录 ↗</a>
+        <a href="https://github.com/zhangj1115/omics-figure-gallery/releases" target="_blank" rel="noopener">查看全部发布记录 ↗</a>
       </section>
     </dialog>`);
   document.querySelectorAll('[data-icon]').forEach(el=>el.outerHTML=icon(el.dataset.icon));
@@ -55,7 +55,7 @@
   $('supportDialog').onclose=()=>$('shareGallery').innerHTML=icon('copy')+'复制正式版链接';
   $('shareGallery').innerHTML=icon('copy')+'复制正式版链接';
   $('shareGallery').onclick=async()=>{
-    const link='https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/';
+    const link='https://zhangj1115.github.io/omics-figure-gallery/';
     try{
       await navigator.clipboard.writeText(link);
       $('shareGallery').innerHTML=icon('check')+'已复制正式版链接';

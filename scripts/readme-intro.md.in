@@ -2,7 +2,7 @@
 
 🌐 **简体中文** · [English](README.en.md)
 
-<a href="https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/"><img src="src/assets/banner.svg" alt="Omics Figure Gallery，点击进入在线画廊。右侧为六格组图示意。" width="920"></a>
+<a href="https://zhangj1115.github.io/omics-figure-gallery/"><img src="src/assets/banner.svg" alt="Omics Figure Gallery，点击进入在线画廊。右侧为六格组图示意。" width="920"></a>
 
 # Omics Figure Gallery
 
@@ -12,7 +12,7 @@
 
 <!-- badges -->
 
-[**🏠 组学总首页**](index.html)　·　[**🌐 打开在线画廊**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)　·　[**🧩 选组图模板**](#templates)　·　[**🔍 同图型对读**](#comparisons)　·　[**📚 论文索引**](docs/figures.html)　·　[**❤️ 支持作者**](#support)
+[**🏠 组学总首页**](index.html)　·　[**🌐 打开在线画廊**](https://zhangj1115.github.io/omics-figure-gallery/)　·　[**🧩 选组图模板**](#templates)　·　[**🔍 同图型对读**](#comparisons)　·　[**📚 论文索引**](docs/figures.html)　·　[**❤️ 支持作者**](#support)
 
 </div>
 
@@ -85,8 +85,8 @@
 
 - 按 `/` 搜索，多个关键词用空格隔开。打开组图后，按 `←`、`→` 切换，按 `Esc` 关闭。
 - 点击色块复制 HEX，点击 `R` 复制整组配色向量。色值从原图像素近似提取。
-- [下载项目 ZIP](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/heads/main.zip)，解压后打开 `index.html`。公开包提供双馆逐格解读、论文原图、组图模板和模拟示例。查看期刊原文需要联网。
-- 需要保留特定版本时，可查阅[更新记录](CHANGELOG.md)，从 [GitHub Releases](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases) 下载对应版本。要生成双馆单文件离线版，安装 Node.js 后在项目根目录运行 `node scripts/package-offline.mjs`。
+- [下载项目 ZIP](https://github.com/zhangj1115/omics-figure-gallery/archive/refs/heads/main.zip)，解压后打开 `index.html`。公开包提供双馆逐格解读、论文原图、组图模板和模拟示例。查看期刊原文需要联网。
+- 需要保留特定版本时，可查阅[更新记录](CHANGELOG.md)，从 [GitHub Releases](https://github.com/zhangj1115/omics-figure-gallery/releases) 下载对应版本。要生成双馆单文件离线版，安装 Node.js 后在项目根目录运行 `node scripts/package-offline.mjs`。
 
 </details>
 
@@ -178,16 +178,16 @@
 
 ## ❤️ 支持作者
 
-- **收藏与分享**　到 [GitHub 仓库](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery) 点亮 **Star**，或用画廊里的「支持作者」复制链接，分享给课题组。
-- **推荐论文**　[推荐一张好图](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new?title=Figure%20suggestion)，附上 DOI、图号和你最想让大家看懂的两格图。也欢迎推荐值得长期关注的期刊。
-- **反馈纠错**　[指出解读或标注问题](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new?title=Figure%20correction)，请注明论文、图号和面板字母，方便逐格核对。
-- **赞助与资源合作**　个人或机构可通过 [GitHub Issues 联系作者](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new?title=Resource%20support)，简要说明愿意提供的支持。Issue 公开可见，请勿填写 API 密钥、支付信息或私人联系方式。
+- **收藏与分享**　到 [GitHub 仓库](https://github.com/zhangj1115/omics-figure-gallery) 点亮 **Star**，或用画廊里的「支持作者」复制链接，分享给课题组。
+- **推荐论文**　[推荐一张好图](https://github.com/zhangj1115/omics-figure-gallery/issues/new?title=Figure%20suggestion)，附上 DOI、图号和你最想让大家看懂的两格图。也欢迎推荐值得长期关注的期刊。
+- **反馈纠错**　[指出解读或标注问题](https://github.com/zhangj1115/omics-figure-gallery/issues/new?title=Figure%20correction)，请注明论文、图号和面板字母，方便逐格核对。
+- **赞助与资源合作**　个人或机构可通过 [GitHub Issues 联系作者](https://github.com/zhangj1115/omics-figure-gallery/issues/new?title=Resource%20support)，简要说明愿意提供的支持。Issue 公开可见，请勿填写 API 密钥、支付信息或私人联系方式。
 
 ## 📌 引用、版权与致谢
 
 **引用原图或研究结论**时，请引用原论文并注明图号及面板字母。引用本项目的中文解读或组图模板时，可按下面的格式填写实际使用的版本和访问日期。
 
-> [zhangj1115](https://github.com/zhangj1115). *Omics Figure Gallery · 组学论文组图指南*. 版本号，访问日期。[在线画廊](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)
+> [zhangj1115](https://github.com/zhangj1115). *Omics Figure Gallery · 组学论文组图指南*. 版本号，访问日期。[在线画廊](https://zhangj1115.github.io/omics-figure-gallery/)
 
 **版权与许可**　原图版权归原作者及相应权利人所有。画廊保留原图，定位框是网页上的可关闭标记。使用图片前，请核对[{{bulkName}}逐图许可与署名](docs/figures.md#bulk-rna-seq)，或从[{{spatialName}}来源索引](docs/figures.md#空间转录组)回到原文查看图注及许可。组图顺序、取舍建议和证据边界由本项目整理，供非商业学习交流。
 

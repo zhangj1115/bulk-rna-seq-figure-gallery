@@ -2,7 +2,7 @@
 
 🌐 [简体中文](README.md) · **English**
 
-<a href="https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/"><img src="src/assets/banner.svg" width="920" alt="Open the Omics Figure Gallery. The six panels illustrate a possible layout."></a>
+<a href="https://zhangj1115.github.io/omics-figure-gallery/"><img src="src/assets/banner.svg" width="920" alt="Open the Omics Figure Gallery. The six panels illustrate a possible layout."></a>
 
 # Omics Figure Gallery
 
@@ -12,7 +12,7 @@
 
 <!-- badges -->
 
-[**🏠 Home**](index.html) · [**🌐 Open the gallery**](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) · [**🧩 Choose a template**](#templates) · [**🔍 Compare figures**](#comparisons) · [**📚 Paper index**](docs/figures.html) · [**❤️ Support the author**](#support)
+[**🏠 Home**](index.html) · [**🌐 Open the gallery**](https://zhangj1115.github.io/omics-figure-gallery/) · [**🧩 Choose a template**](#templates) · [**🔍 Compare figures**](#comparisons) · [**📚 Paper index**](docs/figures.html) · [**❤️ Support the author**](#support)
 
 </div>
 
@@ -87,8 +87,8 @@ In [Wang et al., Fig. 1](bulk.html#fig-10.1126/science.ade0522), panel B highlig
 
 - Press `/` to search. Separate keywords with spaces. Use `←` and `→` to browse figures and `Esc` to close the viewer.
 - Select a color swatch to copy its HEX value or select `R` to copy the palette as an R vector. Colors are estimates sampled from the image.
-- [Download the project ZIP](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/archive/refs/heads/main.zip), extract it and open `index.html`. The public package includes panel guides for both galleries, original figures, templates and simulated examples. Publisher links require internet access.
-- See the [release history](CHANGELOG.md) or download a version from [GitHub Releases](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases). To build a standalone HTML file, install Node.js and run `node scripts/package-offline.mjs` from the repository root.
+- [Download the project ZIP](https://github.com/zhangj1115/omics-figure-gallery/archive/refs/heads/main.zip), extract it and open `index.html`. The public package includes panel guides for both galleries, original figures, templates and simulated examples. Publisher links require internet access.
+- See the [release history](CHANGELOG.md) or download a version from [GitHub Releases](https://github.com/zhangj1115/omics-figure-gallery/releases). To build a standalone HTML file, install Node.js and run `node scripts/package-offline.mjs` from the repository root.
 
 </details>
 
@@ -202,16 +202,16 @@ Also compare [how regions are defined](spatial.html#pairs/domains) and [when to 
 
 ## ❤️ Support the author
 
-- **Star and share.** [Star the repository](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery) or use **支持作者** in the gallery to copy a link for your lab.
-- **Recommend a paper.** [Suggest a figure](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new?title=Figure%20suggestion) with the DOI, figure number and two panels you would like us to explain. Journal suggestions are welcome too.
-- **Report a correction.** [Flag an issue](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new?title=Figure%20correction) with the paper, figure number and panel letters.
-- **Sponsor the project.** [Contact the author through GitHub Issues](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/issues/new?title=Resource%20support) and briefly describe what you can offer. Issues are public. Please keep API keys, payment details and private contact information out of your post.
+- **Star and share.** [Star the repository](https://github.com/zhangj1115/omics-figure-gallery) or use **支持作者** in the gallery to copy a link for your lab.
+- **Recommend a paper.** [Suggest a figure](https://github.com/zhangj1115/omics-figure-gallery/issues/new?title=Figure%20suggestion) with the DOI, figure number and two panels you would like us to explain. Journal suggestions are welcome too.
+- **Report a correction.** [Flag an issue](https://github.com/zhangj1115/omics-figure-gallery/issues/new?title=Figure%20correction) with the paper, figure number and panel letters.
+- **Sponsor the project.** [Contact the author through GitHub Issues](https://github.com/zhangj1115/omics-figure-gallery/issues/new?title=Resource%20support) and briefly describe what you can offer. Issues are public. Please keep API keys, payment details and private contact information out of your post.
 
 ## 📌 Citation, copyright and acknowledgments
 
 When referring to an original figure or research finding, cite the paper and specify the figure number and panel letters. When citing the gallery’s panel guides or templates, include the version and access date.
 
-> [zhangj1115](https://github.com/zhangj1115). *Omics Figure Gallery*. Version [version], accessed [date]. [Online gallery](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/)
+> [zhangj1115](https://github.com/zhangj1115). *Omics Figure Gallery*. Version [version], accessed [date]. [Online gallery](https://zhangj1115.github.io/omics-figure-gallery/)
 
 **Copyright and licensing.** Original figures remain the property of their respective rights holders. The gallery displays unmodified figures with optional panel highlights. Before reuse, check the [{{bulkName}} credits](docs/figures.md#bulk-rna-seq) or follow the [{{spatialName}} source links](docs/figures.md#空间转录组) to the paper for its caption and license. The panel guides, layout suggestions and discussions of what the evidence supports are intended for noncommercial learning.
 

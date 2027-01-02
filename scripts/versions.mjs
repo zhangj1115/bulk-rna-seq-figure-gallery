@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 
-const repo='https://github.com/zhangj1115/bulk-rna-seq-figure-gallery';
+const repo='https://github.com/zhangj1115/omics-figure-gallery';
 const escapeText=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 
 // Only stable tags and plain-text list items belong in release sections.

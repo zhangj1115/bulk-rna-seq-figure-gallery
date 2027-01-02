@@ -216,3 +216,17 @@ test('总入口、分馆标题和切换导航统一使用中文（英文）',()=
   for(const gallery of [bulk,spatial])assert.ok(plain(gallery.match(/<nav class="omics-nav"[^]*?<\/nav>/)[0]).includes(label));
  }
 });
+
+test('both galleries and all public entry points use the same Pages and repository URLs',()=>{
+ const base='https://zhangj1115.github.io/omics-figure-gallery/';
+ const repo='https://github.com/zhangj1115/omics-figure-gallery';
+ for(const [html,part] of [[home,''],[bulk,'bulk.html'],[spatial,'spatial.html']]){
+  assert.ok(html.includes('rel="canonical" href="'+base+part+'"'));
+  assert.ok(html.includes(repo+'/'));
+ }
+ for(const path of ['src/js/omics.js','scripts/sync-about.mjs','README.md','README.en.md','docs/figures.md']){
+  const source=read(path);
+  assert.ok(source.includes(base),path);
+  assert.doesNotMatch(source,/zhangj1115(?:\.github\.io)?\/bulk-rna-seq-figure-gallery\b/);
+ }
+});

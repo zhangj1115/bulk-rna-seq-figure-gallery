@@ -1,8 +1,14 @@
 # 版本记录
 
-[在线画廊](https://zhangj1115.github.io/bulk-rna-seq-figure-gallery/) · [下载各版快照](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/releases) · [逐次提交记录](https://github.com/zhangj1115/bulk-rna-seq-figure-gallery/commits/main/)
+[在线画廊](https://zhangj1115.github.io/omics-figure-gallery/) · [下载各版快照](https://github.com/zhangj1115/omics-figure-gallery/releases) · [逐次提交记录](https://github.com/zhangj1115/omics-figure-gallery/commits/main/)
 
 版本按发布时间倒序排列。项目从 `v0.1.0` 起步。初期新增功能或扩充案例时递增次版本号（例如 `v0.2.0`），修复和勘误递增补丁号（例如 `v0.1.1`）。
+
+## v0.5.3 (2027-01-02)
+
+- GitHub 仓库更名为 omics-figure-gallery，保留原仓库的 Star、提交历史和已有版本。
+- 画廊迁至 https://zhangj1115.github.io/omics-figure-gallery/ 。旧首页、两个分馆、论文索引和交互示例自动跳转，保留查询参数及组图、模板、对读、工作台等定位信息。
+- 更新双语 README、论文索引、分享链接与版本下载地址。本次未增删组图。
 
 ## v0.5.2 (2027-01-02)
 
